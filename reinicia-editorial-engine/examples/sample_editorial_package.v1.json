@@ -1,0 +1,525 @@
+{
+  "contract_version": "reinicia_editorial_package.v1",
+  "metadata": {
+    "episode_slug": "agenda_perfecta_miedo_a_elegir",
+    "tema": "La trampa de optimizar tu agenda cuando el problema es el miedo a elegir",
+    "language": "es-419",
+    "channel": "REINICIA",
+    "created_at": "2026-12-01T21:45:00-03:00",
+    "generated_with": "reinicia-editorial-engine-v1",
+    "tool_capabilities": {
+      "web_search_used": false,
+      "python_validator_executed": true,
+      "limitations_declared": "Ejemplo offline sin búsqueda web en vivo; métricas externas y timestamps finales dependen de F13 TTS."
+    }
+  },
+  "target_duration": {
+    "target_duration_min": 8.5,
+    "voice_provider": "edge-tts",
+    "calibrated_wpm": 148.0,
+    "wpm_source": "automation_policy.voice_wpm_estimates['edge-tts']",
+    "target_words": 1258,
+    "min_words": 1006,
+    "max_words": 1635,
+    "estimated_duration_sec": 505.9
+  },
+  "sources": {
+    "verified_sources": [
+      {
+        "id": "S1",
+        "kind": "brand_and_catalog_internal",
+        "title": "Brand Core REINICIA + Catálogo F13",
+        "url": "local://reinicia-editorial-engine/knowledge/",
+        "notes": "Contrato verificado localmente sin afirmaciones clínicas."
+      }
+    ],
+    "unverified_or_pending": [
+      "No se consultaron métricas YouTube en vivo en este ejemplo offline."
+    ],
+    "audience_questions": [
+      "¿Por qué siento que trabajo todo el día ordenando tareas pero nunca avanzo en lo importante?",
+      "¿Cómo dejo de procrastinar cambiando de app de productividad?"
+    ]
+  },
+  "packaging": {
+    "selected_id": "M1",
+    "selection_reason": "M1 combina tensión directa sin duplicar palabras entre título y miniatura y refleja el conflicto identitario central.",
+    "description": "Descubre por qué pulir tu calendario alimenta la parálisis de decisión y aplica la regla del corte único en 25 minutos reales.",
+    "tags": [
+      "productividad",
+      "miedo a elegir",
+      "procrastinacion",
+      "reinicia",
+      "foco"
+    ],
+    "selected_hook_id": "H1",
+    "hook_candidates": [
+      {
+        "hook_id": "H1",
+        "formula": "F04_Direct_Callout_Mirror",
+        "opening_line": "Tienes cuatro aplicaciones de productividad abiertas...",
+        "score": 9.4
+      },
+      {
+        "hook_id": "H2",
+        "formula": "F07_Counter_Intuitive_Truth",
+        "opening_line": "Ordenar tu agenda es la forma más elegante de esconderte.",
+        "score": 8.9
+      },
+      {
+        "hook_id": "H3",
+        "formula": "F11_Hidden_Cost_Reveal",
+        "opening_line": "Cada etiqueta nueva te cobra en silencio tu proyecto real.",
+        "score": 8.6
+      }
+    ],
+    "candidates": [
+      {
+        "id": "M1",
+        "title": "Por qué optimizar tu agenda te mantiene paralizado (y cómo elegir hoy)",
+        "text": "ORDENAR ES ESCONDERSE",
+        "concept": "Tablero impecable frente a proyecto principal bloqueado.",
+        "action": "EL_AHORA puliendo tarjetas mientras el reloj avanza.",
+        "composition": "Contraste diagonal con foco en botón sin presionar.",
+        "emotion": "Tensión lúcida",
+        "characters": [
+          "EL_AHORA"
+        ],
+        "reason": "Complementa título y miniatura sin repetir palabras.",
+        "evidence_ids": [
+          "S1"
+        ],
+        "hypothesis": "Atrae a audiencia cansada de sistemas vacíos."
+      },
+      {
+        "id": "M2",
+        "title": "El engaño de la agenda perfecta que frena tus proyectos reales",
+        "text": "TEATRO DE CONTROL",
+        "concept": "Calendario de colores funcionando como anestesia.",
+        "action": "Persona ajustando bloques infinitos.",
+        "composition": "Primer plano oscuro con acento amarillo.",
+        "emotion": "Incomodidad productiva",
+        "characters": [
+          "EL_AHORA",
+          "EL_HOY"
+        ],
+        "reason": "Enfatiza el autoengaño administrativo.",
+        "evidence_ids": [
+          "S1"
+        ],
+        "hypothesis": "Buen CTR en público con fatiga de apps."
+      },
+      {
+        "id": "M3",
+        "title": "No te falta disciplina: le tienes miedo a una sola decisión",
+        "text": "ELIGE UNO HOY",
+        "concept": "Bifurcación simple frente a exceso de opciones.",
+        "action": "EL_HOY descartando ruido para tomar un camino.",
+        "composition": "Minimalista con flecha única en cian.",
+        "emotion": "Claridad firme",
+        "characters": [
+          "EL_HOY"
+        ],
+        "reason": "Ángulo directo orientado a la salida.",
+        "evidence_ids": [
+          "S1"
+        ],
+        "hypothesis": "Fuerte en búsquedas sobre bloqueo de acción."
+      }
+    ]
+  },
+  "continuity_ledger": {
+    "central_thesis": "Optimizar obsesivamente la agenda funciona como escudo identitario para evitar el costo emocional de elegir un solo camino.",
+    "open_promises": [
+      "Explicar por qué pulir la agenda paraliza",
+      "Mostrar el mecanismo entre costo logístico e identitario",
+      "Entregar regla práctica para elegir en menos de diez minutos"
+    ],
+    "resolved_promises": [
+      "Explicación en B03 del miedo a elegir disfrazado de rigor",
+      "Mecanismo costo logístico vs identitario en B04",
+      "Regla del corte único en B06 y payoff en B08"
+    ],
+    "explained_concepts": [
+      "pseudoproductividad",
+      "costo logístico vs costo identitario",
+      "regla del corte único"
+    ],
+    "characters_arc": {
+      "EL_AHORA": "Pasa de refugiarse en 20 microtareas a reconocer su postergación elegante.",
+      "EL_MANANA": "Enmarca la trampa del rigor y anticipa la incomodidad realista inicial.",
+      "EL_HOY": "Entrega la distinción de costos, la regla del corte único y el cierre."
+    },
+    "visual_metaphors": [
+      "cinta caminadora administrativa",
+      "cabina de piloto lustrando relojes",
+      "llave maestra antes del tablero"
+    ],
+    "pending_payoffs": []
+  },
+  "spoken_narration": {
+    "structure_name": "Arquitectura REINICIA 8 bloques — Tensión a Agencia",
+    "narration_locked": true,
+    "narration_sha256": "edc3ddf9cf92739c9999d1868a942c0fbf7d1c75fbc564a87db8589f19bb734d",
+    "total_words": 1248,
+    "blocks": [
+      {
+        "block_id": "B01",
+        "beat_type": "HOOK_AND_MIRROR",
+        "personaje": "EL_AHORA",
+        "narracion_exacta": "Tienes cuatro aplicaciones de productividad abiertas, dieciocho etiquetas de colores en tu calendario y una lista de tareas tan limpia que parece diseñada por un arquitecto suizo. Sin embargo, son las cuatro de la tarde y no moviste ni un milímetro el único proyecto que de verdad te importa. No te falta disciplina ni te falta otro método japonés de organización. Lo que estás haciendo con esa agenda impecable es esconderte. Optimizar tu sistema se volvió la forma más elegante y socialmente aplaudida de evitar una decisión que te da miedo tomar. Porque mientras ordenas bloques de quince minutos, sigues sintiendo que avanzas sin arriesgarte a fallar en lo único que cuenta. Hoy vas a ver por qué pulir tu agenda alimenta tu parálisis, qué mecanismo psicológico se activa cada vez que reordenas tus pendientes y cuál es la regla exacta para volver a elegir en menos de diez minutos sin destruir tu calma.",
+        "proposito_narrativo": "Confirmar la promesa del título en la primera frase, abrir el bucle central entre organización impecable y parálisis real, y establecer la regla de salida.",
+        "objetivo_emocional": "Reconocimiento incómodo y curiosidad inmediata.",
+        "texto_pantalla": "Agenda perfecta, avance cero",
+        "transicion": "impact_cut"
+      },
+      {
+        "block_id": "B02",
+        "beat_type": "SCENE_DIAGNOSIS",
+        "personaje": "EL_AHORA",
+        "narracion_exacta": "Piensa en tu lunes por la mañana. Te sientas frente a la pantalla con café caliente y la intención genuina de trabajar. Pero antes de abrir el documento difícil, notas que tu bandeja tiene correos sin archivar y que tu tablero de tareas podría tener mejores prioridades. Entonces dedicas cuarenta minutos a mover tarjetas de una columna a otra, renombrar carpetas y ajustar recordatorios. Cuando terminas ese ritual, tu cerebro siente una descarga limpia de alivio porque completaste veinte microacciones sin ninguna fricción emocional. Ese es el truco silencioso de la pseudoproductividad: confunde movimiento administrativo con dirección vital. Cada etiqueta nueva te regala la sensación de control sin cobrarte el precio de exponerte a un resultado incierto. Y como nadie te critica por ordenar tu escritorio digital, puedes repetir el mismo teatro durante meses enteros convencido de que solo necesitas un sistema un poco más fino para despegar de verdad.",
+        "proposito_narrativo": "Mostrar la escena cotidiana reconocible donde la organización estética reemplaza el trabajo central.",
+        "objetivo_emocional": "Lucidez y ligera tensión por verse reflejado.",
+        "texto_pantalla": "Movimiento no es dirección",
+        "transicion": "dissolve"
+      },
+      {
+        "block_id": "B03",
+        "beat_type": "REFRAME_CONCEPT",
+        "personaje": "EL_MANANA",
+        "narracion_exacta": "Aquí es donde conviene frenar y mirar qué está protegiendo realmente ese exceso de planificación. Cuando una tarea es ambigua, tiene consecuencias visibles o pone a prueba tu criterio, elegirla implica renunciar a todas las demás opciones y aceptar que puedes equivocarte. En cambio, diseñar una agenda perfecta mantiene todas las posibilidades abiertas en el papel. Mientras sigues calibrando horarios, todavía eres la persona con un plan brillante y no alguien que ya publicó un borrador imperfecto o tuvo una conversación incómoda. El miedo a elegir no aparece con cara de pánico; aparece disfrazado de rigor profesional. Te susurra que todavía falta investigar un detalle más, comparar dos herramientas nuevas o esperar el bloque de energía ideal. Incluso te hace sentir responsable por no improvisar, cuando en realidad estás comprando tiempo para no someter tu idea al veredicto del mundo real. En psicología conductual se conoce bien ese alivio inmediato de la evitación experiencial: cada vez que pospones una elección incómoda mediante una tarea neutra, refuerzas el hábito de evitarla la próxima vez. Pero la verdad es más simple y más exigente: la claridad rara vez llega antes de la elección; casi siempre nace después de comprometerte con un solo camino.",
+        "proposito_narrativo": "Introducir el núcleo psicológico del miedo a elegir disfrazado de rigor.",
+        "objetivo_emocional": "Comprensión profunda sin culpa moral.",
+        "texto_pantalla": "Rigor como escudo",
+        "transicion": "slide"
+      },
+      {
+        "block_id": "B04",
+        "beat_type": "MECHANISM_AND_METAPHOR",
+        "personaje": "EL_HOY",
+        "narracion_exacta": "Imagina una cabina de piloto llena de relojes brillantes donde pasas el día lustrando los indicadores en lugar de empujar la palanca de despegue. Cada vez que reordenas tu calendario ocurre un intercambio invisible entre dos costos distintos. El costo logístico de hacer una tarea suele ser bajo: abrir un archivo, escribir tres párrafos o enviar una propuesta toma menos de media hora. El costo identitario, en cambio, es alto: si entregas eso, el mundo puede juzgar tu trabajo real. Por eso tu mente negocia un atajo. Cambia una acción de alto costo identitario por diez acciones de cero riesgo reputacional. Responder mensajes menores, ajustar fuentes tipográficas y rediseñar plantillas mantienen el tablero ocupado y protegen tu autoestima intacta. Pero ese alivio dura poco, porque al caer la noche sabes exactamente qué seguiste evitando, y mañana necesitarás una agenda todavía más sofisticada para anestesiar esa incomodidad.",
+        "proposito_narrativo": "Diferenciar costo logístico vs costo identitario mediante metáfora visual concreta.",
+        "objetivo_emocional": "Claridad estructural sobre el autoengaño.",
+        "texto_pantalla": "Costo logístico vs identitario",
+        "transicion": "wipe"
+      },
+      {
+        "block_id": "B05",
+        "beat_type": "CONTRAST_DIALOGUE",
+        "personaje": "EL_AHORA",
+        "narracion_exacta": "Escucha cómo suena esa conversación interna cuando intentas sentarte a crear algo importante. Una parte de ti dice: necesito dejar toda la semana resuelta antes de empezar este informe, si no me voy a dispersar. Otra voz, más honesta, responde: la semana pasada ya ordenaste todo el trimestre y tampoco abriste ese archivo hasta el viernes por la noche. Fíjate en la trampa lingüística: llamas preparación a lo que en realidad es postergación con buena caligrafía. Cuando crees que te falta orden, buscas más estructura; pero si el bloqueo viene del miedo a elegir mal, agregar más estructura solo construye una jaula más cómoda. No necesitas cuarenta casilleros para saber cuál es tu prioridad. En el fondo ya la conoces desde hace días: es exactamente aquella tarea que te da un nudo leve en el estómago cada vez que la miras en la lista.",
+        "proposito_narrativo": "Dramatizar el diálogo interno entre la voz planificadora y la lucidez presente.",
+        "objetivo_emocional": "Confrontación amable y desbloqueo mental.",
+        "texto_pantalla": "Preparación vs postergación",
+        "transicion": "blur_slide"
+      },
+      {
+        "block_id": "B06",
+        "beat_type": "ACTIONABLE_PROTOCOL",
+        "personaje": "EL_HOY",
+        "narracion_exacta": "Entonces, ¿cómo rompes este ciclo sin tirar tu calendario a la basura ni caer en el caos? La salida no es abandonar el orden, sino invertir el orden en que decides. Aplica la regla del corte único antes de mirar cualquier aplicación de tareas. Paso uno: toma una hoja en blanco o una nota simple y escribe una sola pregunta: si hoy solo pudiera terminar una cosa que cambie mi semana, ¿cuál sería? Paso dos: prohíbete abrir el calendario hasta haber trabajado veinticinco minutos seguidos en esa única elección, aunque el borrador sea torpe o incompleto. Paso tres: acepta explícitamente qué dos cosas vas a dejar sin hacer hoy para comprar ese foco, porque elegir de verdad siempre implica dejar algo afuera. No lo dejes implícito en tu cabeza; escríbelo debajo de tu prioridad principal para quitarle culpa a tu tarde. Si elegiste avanzar en tu propuesta comercial o en el guion que vienes pateando hace semanas, entonces responder correos no urgentes y ajustar automatizaciones queda deliberadamente en pausa hasta después del primer bloque. Cuando reduces el día a una decisión visible y un primer bloque imperfecto, el ruido administrativo pierde su poder sobre tu atención.",
+        "proposito_narrativo": "Entregar el protocolo accionable de tres pasos con criterio verificable hoy.",
+        "objetivo_emocional": "Alivio práctico y agencia inmediata.",
+        "texto_pantalla": "Regla del corte único",
+        "transicion": "push"
+      },
+      {
+        "block_id": "B07",
+        "beat_type": "REALISTIC_INTEGRATION",
+        "personaje": "EL_MANANA",
+        "narracion_exacta": "Ahora seamos realistas: el primer día que apliques esto no vas a sentir una epifanía cinematográfica. Al contrario, durante los primeros diez minutos vas a notar una urgencia extraña por revisar el correo, cambiar el tamaño del texto o volver a tu tablero de colores. Esa incomodidad no significa que el método falló; significa que por primera vez soltaste el anestésico y estás frente a la decisión real. Con el tiempo, tu agenda vuelve a ocupar su lugar sano: deja de ser un refugio para esconder dudas y se convierte en un mapa modesto al servicio de elecciones claras. Un sistema simple con una decisión valiente supera siempre a un sistema brillante diseñado para no comprometerse con nada. Tu energía mental deja de fugarse en mantenimiento cosmético y empieza a acumularse en obra concreta, imperfecta y terminada.",
+        "proposito_narrativo": "Anticipar la fricción realista de los primeros diez minutos y consolidar la nueva relación con el calendario.",
+        "objetivo_emocional": "Serenidad madura y convicción sostenible.",
+        "texto_pantalla": "Sistema simple, elección valiente",
+        "transicion": "fade"
+      },
+      {
+        "block_id": "B08",
+        "beat_type": "PAYOFF_AND_CLOSING",
+        "personaje": "EL_HOY",
+        "narracion_exacta": "Al principio vimos la paradoja de tener una agenda impecable y avanzar cero en lo importante. Ahora tienes la explicación completa: no estabas desorganizado, estabas protegiendo tu identidad del riesgo de elegir un solo camino y probarlo en la realidad. Hoy no cierres este video buscando otra plantilla para mejorar tu semana. Haz algo más incómodo y mucho más libre: escribe en un papel cuál es la única decisión que llevas días rodeando con tareas menores, pon un temporizador de veinticinco minutos y da el primer golpe imperfecto antes de volver a tocar tu calendario. Cuéntame en los comentarios qué tarea estuviste disfrazando de organización esta semana, así la sacamos a la luz juntos. Nos vemos en el próximo reinicio.",
+        "proposito_narrativo": "Cerrar todas las promesas abiertas del hook, entregar payoff memorable y llamada a la reflexión en comentarios.",
+        "objetivo_emocional": "Cierre firme, cercano y orientado a la acción.",
+        "texto_pantalla": "Elige hoy antes de ordenar",
+        "transicion": "fade"
+      }
+    ]
+  },
+  "visual_direction": {
+    "style_id": "08_hybrid_signature",
+    "timing_note": "Tiempos exactos por escena se calculan en F13 tras síntesis TTS.",
+    "scenes": [
+      {
+        "block_id": "B01",
+        "narrative_unit": "HOOK",
+        "characters": [
+          "EL_AHORA"
+        ],
+        "component": "SceneImpact",
+        "engine": "remotion",
+        "camera": "push_in",
+        "transition": "impact_cut",
+        "element_animation": "raise",
+        "screen_text": "Agenda perfecta, avance cero",
+        "visual_concept": "Contraste entre tablero de productividad impecable y barra real de avance en cero.",
+        "metaphor": "Vitrina ordenada con motor apagado.",
+        "properties": {
+          "impactWord": "ESCONDERTE",
+          "title": "Agenda perfecta, avance cero",
+          "accentColor": "#FFD400"
+        }
+      },
+      {
+        "block_id": "B02",
+        "narrative_unit": "PROBLEMA",
+        "characters": [
+          "EL_AHORA"
+        ],
+        "component": "SceneMetaphor",
+        "engine": "remotion",
+        "camera": "pan_right",
+        "transition": "dissolve",
+        "element_animation": "fade",
+        "screen_text": "Movimiento no es dirección",
+        "visual_concept": "Tarjetas moviéndose en círculo mientras la aguja de progreso principal permanece inmóvil.",
+        "metaphor": "Cinta caminadora administrativa.",
+        "properties": {
+          "beforeText": "20 microtareas ordenadas",
+          "afterText": "0 avance en el proyecto real",
+          "nodes": [
+            "Archivar",
+            "Etiquetar",
+            "Reordenar",
+            "Postergar"
+          ]
+        }
+      },
+      {
+        "block_id": "B03",
+        "narrative_unit": "EXPLICACION",
+        "characters": [
+          "EL_MANANA"
+        ],
+        "component": "FlipMythCard",
+        "engine": "remotion",
+        "camera": "static",
+        "transition": "slide",
+        "element_animation": "mask",
+        "screen_text": "Rigor como escudo",
+        "visual_concept": "Tarjeta que gira del mito de falta de método hacia la verdad del miedo a elegir.",
+        "metaphor": "Armadura de calendario.",
+        "properties": {
+          "myth": "Me falta un mejor sistema de organización",
+          "truth": "Uso la agenda para evitar elegir un solo camino"
+        }
+      },
+      {
+        "block_id": "B04",
+        "narrative_unit": "METAFORA",
+        "characters": [
+          "EL_HOY"
+        ],
+        "component": "SceneComparison",
+        "engine": "remotion",
+        "camera": "zoom_pulse",
+        "transition": "wipe",
+        "element_animation": "raise",
+        "screen_text": "Costo logístico vs identitario",
+        "visual_concept": "Comparación en dos columnas entre fricción operativa baja y exposición emocional alta.",
+        "metaphor": "Cabina de piloto lustrando relojes sin despegar.",
+        "properties": {
+          "leftTitle": "Costo logístico (bajo)",
+          "rightTitle": "Costo identitario (alto)",
+          "leftItems": [
+            "Abrir documento",
+            "Escribir 3 párrafos"
+          ],
+          "rightItems": [
+            "Exponer tu criterio",
+            "Aceptar juicio real"
+          ]
+        }
+      },
+      {
+        "block_id": "B05",
+        "narrative_unit": "CONTRASTE",
+        "characters": [
+          "EL_AHORA",
+          "EL_HOY"
+        ],
+        "component": "SceneCharacterDialogue",
+        "engine": "remotion",
+        "camera": "handheld_subtle",
+        "transition": "blur_slide",
+        "element_animation": "fade",
+        "screen_text": "Preparación vs postergación",
+        "visual_concept": "Diálogo en pantalla entre la voz planificadora de EL_AHORA y la lucidez directa de EL_HOY.",
+        "metaphor": "Postergación con buena caligrafía.",
+        "properties": {
+          "speaker": "EL_HOY",
+          "dialogue": "Llamas preparación a lo que ya es postergación elegante.",
+          "character": "EL_HOY"
+        }
+      },
+      {
+        "block_id": "B06",
+        "narrative_unit": "RESOLUCION",
+        "characters": [
+          "EL_HOY"
+        ],
+        "component": "BlueprintStepLayout",
+        "engine": "remotion",
+        "camera": "push_in",
+        "transition": "push",
+        "element_animation": "raise",
+        "screen_text": "Regla del corte único",
+        "visual_concept": "Plano técnico de tres pasos secuenciales antes de abrir cualquier app de calendario.",
+        "metaphor": "Llave maestra antes del tablero.",
+        "properties": {
+          "title": "Regla del corte único",
+          "nodes": [
+            "1. Una sola pregunta en hoja simple",
+            "2. 25 minutos antes de abrir calendario",
+            "3. Elegir qué 2 cosas quedan fuera hoy"
+          ]
+        }
+      },
+      {
+        "block_id": "B07",
+        "narrative_unit": "CONSECUENCIA",
+        "characters": [
+          "EL_MANANA"
+        ],
+        "component": "SceneBeforeAfter",
+        "engine": "remotion",
+        "camera": "pull_out",
+        "transition": "fade",
+        "element_animation": "fade",
+        "screen_text": "Sistema simple, elección valiente",
+        "visual_concept": "Transformación de tablero saturado como refugio a mapa simple al servicio de una decisión.",
+        "metaphor": "Soltar el anestésico en los primeros 10 minutos.",
+        "properties": {
+          "beforeTitle": "Agenda como refugio",
+          "afterTitle": "Agenda al servicio de elegir"
+        }
+      },
+      {
+        "block_id": "B08",
+        "narrative_unit": "PAYOFF",
+        "characters": [
+          "EL_HOY"
+        ],
+        "component": "OutroEndScreen",
+        "engine": "remotion",
+        "camera": "static",
+        "transition": "fade",
+        "element_animation": "fade",
+        "screen_text": "Elige hoy antes de ordenar",
+        "visual_concept": "Cierre limpio con pregunta directa a la audiencia y llamado a 25 minutos imperfectos.",
+        "metaphor": "Primer golpe antes del calendario.",
+        "properties": {
+          "question": "¿Qué tarea estuviste disfrazando de organización esta semana?",
+          "cta": "25 minutos imperfectos hoy"
+        }
+      }
+    ]
+  },
+  "audio_direction": {
+    "voice_provider": "edge-tts",
+    "timing_is_provisional_until_f13_tts": true,
+    "music_acts": {
+      "act_1_tension": "music_acts/act1_tension.mp3",
+      "act_2_analysis": "music_acts/act2_analysis.mp3",
+      "act_3_resolution": "music_acts/act3_resolution.mp3"
+    },
+    "cues": [
+      {
+        "block_id": "B01",
+        "moment": "entry",
+        "sfx": "sfx/f13p312_hit.wav",
+        "purpose": "Golpe de entrada al contraste inicial."
+      },
+      {
+        "block_id": "B03",
+        "moment": "flip",
+        "sfx": "sfx/card_flip.wav",
+        "purpose": "Giro conceptual de mito a verdad."
+      },
+      {
+        "block_id": "B06",
+        "moment": "steps",
+        "sfx": "sfx/domino_click.wav",
+        "purpose": "Acento rítmico en los 3 pasos."
+      },
+      {
+        "block_id": "B08",
+        "moment": "closing",
+        "sfx": "sfx/camera_servo_whoosh.wav",
+        "purpose": "Transición limpia al cierre."
+      }
+    ]
+  },
+  "evaluations": {
+    "rubric_version": 1,
+    "total_score": 94,
+    "target_score": 90,
+    "approved": true,
+    "critical_defects": [],
+    "revision_rounds": 1,
+    "criteria_scores": {
+      "potencial_idea": {
+        "score": 7,
+        "evidence": "Conflicto cotidiano de alta identificación en B01–B02 sin clichés."
+      },
+      "titulo_miniatura_promesa": {
+        "score": 7,
+        "evidence": "M1 complementa título (70 chars) y miniatura (21 chars) sin duplicar términos."
+      },
+      "hook_inicial": {
+        "score": 9,
+        "evidence": "B01 confirma la promesa desde la primera frase y fija 1 sola regla de salida."
+      },
+      "retencion_narrativa": {
+        "score": 12,
+        "evidence": "Progresión continua desde síntoma (B02) a mecanismo (B04) y protocolo (B06)."
+      },
+      "storytelling": {
+        "score": 8,
+        "evidence": "Escena del lunes por la mañana en B02 y diálogo interno en B05."
+      },
+      "progresion_emocional": {
+        "score": 8,
+        "evidence": "Curva tensión -> lucidez -> alivio práctico -> agencia firme."
+      },
+      "coherencia_continuidad": {
+        "score": 9,
+        "evidence": "Todas las promesas abiertas cerradas y pending_payoffs vacío."
+      },
+      "originalidad": {
+        "score": 7,
+        "evidence": "Metáfora original de cabina de piloto y costo identitario en B04."
+      },
+      "rigor_veracidad": {
+        "score": 8,
+        "evidence": "Cero afirmaciones clínicas ni estudios inventados; límites declarados."
+      },
+      "valor_practico": {
+        "score": 5,
+        "evidence": "Regla del corte único en 3 pasos ejecutables hoy en B06."
+      },
+      "duracion_ritmo": {
+        "score": 5,
+        "evidence": "1248 palabras dentro de rango 8–20 min (8.43 min a 148 WPM)."
+      },
+      "direccion_audiovisual": {
+        "score": 5,
+        "evidence": "8 escenas 1:1 con componentes y SFX verificados en f13_catalogs.json."
+      },
+      "payoff_cierre": {
+        "score": 4,
+        "evidence": "B08 retoma la paradoja inicial y cierra con llamado concreto a la acción."
+      }
+    }
+  },
+  "readable_script": "# La trampa de optimizar tu agenda cuando el problema es el miedo a elegir\n\n- Canal: REINICIA | Idioma: es-419 | Palabras: 1248 | Duración estimada: 8.43 min (148.0 WPM edge-tts)\n\n## B01 — HOOK_AND_MIRROR (EL_AHORA)\n**Texto en pantalla:** `Agenda perfecta, avance cero` | **Transición:** `impact_cut`\n\nTienes cuatro aplicaciones de productividad abiertas, dieciocho etiquetas de colores en tu calendario y una lista de tareas tan limpia que parece diseñada por un arquitecto suizo. Sin embargo, son las cuatro de la tarde y no moviste ni un milímetro el único proyecto que de verdad te importa. No te falta disciplina ni te falta otro método japonés de organización. Lo que estás haciendo con esa agenda impecable es esconderte. Optimizar tu sistema se volvió la forma más elegante y socialmente aplaudida de evitar una decisión que te da miedo tomar. Porque mientras ordenas bloques de quince minutos, sigues sintiendo que avanzas sin arriesgarte a fallar en lo único que cuenta. Hoy vas a ver por qué pulir tu agenda alimenta tu parálisis, qué mecanismo psicológico se activa cada vez que reordenas tus pendientes y cuál es la regla exacta para volver a elegir en menos de diez minutos sin destruir tu calma.\n\n## B02 — SCENE_DIAGNOSIS (EL_AHORA)\n**Texto en pantalla:** `Movimiento no es dirección` | **Transición:** `dissolve`\n\nPiensa en tu lunes por la mañana. Te sientas frente a la pantalla con café caliente y la intención genuina de trabajar. Pero antes de abrir el documento difícil, notas que tu bandeja tiene correos sin archivar y que tu tablero de tareas podría tener mejores prioridades. Entonces dedicas cuarenta minutos a mover tarjetas de una columna a otra, renombrar carpetas y ajustar recordatorios. Cuando terminas ese ritual, tu cerebro siente una descarga limpia de alivio porque completaste veinte microacciones sin ninguna fricción emocional. Ese es el truco silencioso de la pseudoproductividad: confunde movimiento administrativo con dirección vital. Cada etiqueta nueva te regala la sensación de control sin cobrarte el precio de exponerte a un resultado incierto. Y como nadie te critica por ordenar tu escritorio digital, puedes repetir el mismo teatro durante meses enteros convencido de que solo necesitas un sistema un poco más fino para despegar de verdad.\n\n## B03 — REFRAME_CONCEPT (EL_MANANA)\n**Texto en pantalla:** `Rigor como escudo` | **Transición:** `slide`\n\nAquí es donde conviene frenar y mirar qué está protegiendo realmente ese exceso de planificación. Cuando una tarea es ambigua, tiene consecuencias visibles o pone a prueba tu criterio, elegirla implica renunciar a todas las demás opciones y aceptar que puedes equivocarte. En cambio, diseñar una agenda perfecta mantiene todas las posibilidades abiertas en el papel. Mientras sigues calibrando horarios, todavía eres la persona con un plan brillante y no alguien que ya publicó un borrador imperfecto o tuvo una conversación incómoda. El miedo a elegir no aparece con cara de pánico; aparece disfrazado de rigor profesional. Te susurra que todavía falta investigar un detalle más, comparar dos herramientas nuevas o esperar el bloque de energía ideal. Incluso te hace sentir responsable por no improvisar, cuando en realidad estás comprando tiempo para no someter tu idea al veredicto del mundo real. En psicología conductual se conoce bien ese alivio inmediato de la evitación experiencial: cada vez que pospones una elección incómoda mediante una tarea neutra, refuerzas el hábito de evitarla la próxima vez. Pero la verdad es más simple y más exigente: la claridad rara vez llega antes de la elección; casi siempre nace después de comprometerte con un solo camino.\n\n## B04 — MECHANISM_AND_METAPHOR (EL_HOY)\n**Texto en pantalla:** `Costo logístico vs identitario` | **Transición:** `wipe`\n\nImagina una cabina de piloto llena de relojes brillantes donde pasas el día lustrando los indicadores en lugar de empujar la palanca de despegue. Cada vez que reordenas tu calendario ocurre un intercambio invisible entre dos costos distintos. El costo logístico de hacer una tarea suele ser bajo: abrir un archivo, escribir tres párrafos o enviar una propuesta toma menos de media hora. El costo identitario, en cambio, es alto: si entregas eso, el mundo puede juzgar tu trabajo real. Por eso tu mente negocia un atajo. Cambia una acción de alto costo identitario por diez acciones de cero riesgo reputacional. Responder mensajes menores, ajustar fuentes tipográficas y rediseñar plantillas mantienen el tablero ocupado y protegen tu autoestima intacta. Pero ese alivio dura poco, porque al caer la noche sabes exactamente qué seguiste evitando, y mañana necesitarás una agenda todavía más sofisticada para anestesiar esa incomodidad.\n\n## B05 — CONTRAST_DIALOGUE (EL_AHORA)\n**Texto en pantalla:** `Preparación vs postergación` | **Transición:** `blur_slide`\n\nEscucha cómo suena esa conversación interna cuando intentas sentarte a crear algo importante. Una parte de ti dice: necesito dejar toda la semana resuelta antes de empezar este informe, si no me voy a dispersar. Otra voz, más honesta, responde: la semana pasada ya ordenaste todo el trimestre y tampoco abriste ese archivo hasta el viernes por la noche. Fíjate en la trampa lingüística: llamas preparación a lo que en realidad es postergación con buena caligrafía. Cuando crees que te falta orden, buscas más estructura; pero si el bloqueo viene del miedo a elegir mal, agregar más estructura solo construye una jaula más cómoda. No necesitas cuarenta casilleros para saber cuál es tu prioridad. En el fondo ya la conoces desde hace días: es exactamente aquella tarea que te da un nudo leve en el estómago cada vez que la miras en la lista.\n\n## B06 — ACTIONABLE_PROTOCOL (EL_HOY)\n**Texto en pantalla:** `Regla del corte único` | **Transición:** `push`\n\nEntonces, ¿cómo rompes este ciclo sin tirar tu calendario a la basura ni caer en el caos? La salida no es abandonar el orden, sino invertir el orden en que decides. Aplica la regla del corte único antes de mirar cualquier aplicación de tareas. Paso uno: toma una hoja en blanco o una nota simple y escribe una sola pregunta: si hoy solo pudiera terminar una cosa que cambie mi semana, ¿cuál sería? Paso dos: prohíbete abrir el calendario hasta haber trabajado veinticinco minutos seguidos en esa única elección, aunque el borrador sea torpe o incompleto. Paso tres: acepta explícitamente qué dos cosas vas a dejar sin hacer hoy para comprar ese foco, porque elegir de verdad siempre implica dejar algo afuera. No lo dejes implícito en tu cabeza; escríbelo debajo de tu prioridad principal para quitarle culpa a tu tarde. Si elegiste avanzar en tu propuesta comercial o en el guion que vienes pateando hace semanas, entonces responder correos no urgentes y ajustar automatizaciones queda deliberadamente en pausa hasta después del primer bloque. Cuando reduces el día a una decisión visible y un primer bloque imperfecto, el ruido administrativo pierde su poder sobre tu atención.\n\n## B07 — REALISTIC_INTEGRATION (EL_MANANA)\n**Texto en pantalla:** `Sistema simple, elección valiente` | **Transición:** `fade`\n\nAhora seamos realistas: el primer día que apliques esto no vas a sentir una epifanía cinematográfica. Al contrario, durante los primeros diez minutos vas a notar una urgencia extraña por revisar el correo, cambiar el tamaño del texto o volver a tu tablero de colores. Esa incomodidad no significa que el método falló; significa que por primera vez soltaste el anestésico y estás frente a la decisión real. Con el tiempo, tu agenda vuelve a ocupar su lugar sano: deja de ser un refugio para esconder dudas y se convierte en un mapa modesto al servicio de elecciones claras. Un sistema simple con una decisión valiente supera siempre a un sistema brillante diseñado para no comprometerse con nada. Tu energía mental deja de fugarse en mantenimiento cosmético y empieza a acumularse en obra concreta, imperfecta y terminada.\n\n## B08 — PAYOFF_AND_CLOSING (EL_HOY)\n**Texto en pantalla:** `Elige hoy antes de ordenar` | **Transición:** `fade`\n\nAl principio vimos la paradoja de tener una agenda impecable y avanzar cero en lo importante. Ahora tienes la explicación completa: no estabas desorganizado, estabas protegiendo tu identidad del riesgo de elegir un solo camino y probarlo en la realidad. Hoy no cierres este video buscando otra plantilla para mejorar tu semana. Haz algo más incómodo y mucho más libre: escribe en un papel cuál es la única decisión que llevas días rodeando con tareas menores, pon un temporizador de veinticinco minutos y da el primer golpe imperfecto antes de volver a tocar tu calendario. Cuéntame en los comentarios qué tarea estuviste disfrazando de organización esta semana, así la sacamos a la luz juntos. Nos vemos en el próximo reinicio.\n"
+}

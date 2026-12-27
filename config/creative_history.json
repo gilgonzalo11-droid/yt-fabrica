@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "nota": "Registro creativo compacto para consultar diversidad entre producciones recientes sin imponer rotaciones ni plantillas. Agregar una entrada breve al concluir cada producción.",
+  "producciones": [
+    {
+      "id": "f13_ag_20261207_023032_comodidad_destruye_futuro",
+      "titulo": "La comodidad está destruyendo tu futuro",
+      "modo": "Flow",
+      "concepto_artistico": "Conflicto íntimo entre confort pasivo y disciplina futura con protagonista oficial EL_HOY",
+      "estetica": "Oscuro obsidiana y pizarra con acento menta (#090D12 / #00F5D4)",
+      "tecnica_protagonista": "Híbrido Flow 16:9 + Canvas 2D con GSAP",
+      "recursos_destacados": ["imagen oficial EL_HOY en Flow", "subtítulos palabra a palabra", "voz Gemini Orus"]
+    },
+    {
+      "id": "f13_ag_20261207_114921_mataste_el_aburrimiento",
+      "titulo": "Mataste el aburrimiento (y eso te está apagando la mente)",
+      "modo": "Libre",
+      "concepto_artistico": "Contraste entre hiperestimulación de pantalla fría y despertar creativo en silencio",
+      "estetica": "Nocturno oscuro azulado con brillo frío de pantalla (#0A0D13)",
+      "tecnica_protagonista": "Animación Canvas 2D con rig geométrico propio y GSAP",
+      "recursos_destacados": ["personajes 2D geométricos", "barrido gaussiano", "grano fílmico"]
+    },
+    {
+      "id": "f13_ag_20261207_160811_perfeccionismo_miedo_traje",
+      "titulo": "El perfeccionismo es miedo con traje elegante",
+      "modo": "Libre",
+      "concepto_artistico": "Escritorio nocturno de arquitecto donde la hoja impecable paraliza hasta romperse en acción",
+      "estetica": "Madera cálida y papel crema (#FAF5E8) frente a ventana nocturna azul profunda",
+      "tecnica_protagonista": "Ilustración procedural Canvas 2D con texturas offscreen + F13Cinema",
+      "recursos_destacados": ["texturas pre-cacheadas de madera y papel", "trazo caligráfico", "papel arrugado e iluminación de lámpara"]
+    },
+    {
+      "id": "f13_ag_20261207_194834_cajones_abiertos_descanso",
+      "titulo": "Por qué descansás y seguís agotado",
+      "modo": "Libre",
+      "concepto_artistico": "Metáfora física de pendientes abiertos como cajones e hilos tensos que impiden el reposo",
+      "estetica": "Papel lavado editorial (#F8F1E3) alternado con dormitorio nocturno azul pizarra",
+      "tecnica_protagonista": "Ilustración Canvas 2D de trazo bocetado + F13Cinema",
+      "recursos_destacados": ["archivador animado con cajones abiertos", "hilos tensos con etiquetas", "contraste luz cálida/noche"]
+    },
+    {
+      "id": "f13_ag_20261207_210010_boleto_ya_pagaste",
+      "titulo": "El boleto que ya pagaste",
+      "modo": "Libre",
+      "concepto_artistico": "Falacia del costo hundido narrada del cine nocturno impreso hacia un amanecer liberador",
+      "estetica": "Risografía de tintas planas: nocturno frío hacia papel crema y dorado (#F4ECE0)",
+      "tecnica_protagonista": "Canvas 2D con texturas de impresión risográfica pre-cacheadas + F13Cinema",
+      "recursos_destacados": ["tintas spot con textura de papel offscreen", "transición cromática noche-amanecer", "cámara virtual F13Cinema"]
+    },
+    {
+      "id": "f13_ag_20261207_230438_deuda-cognitiva-60s",
+      "titulo": "La Deuda Cognitiva",
+      "modo": "Libre",
+      "concepto_artistico": "Diagnóstico cerebral del uso pasivo de IA como señal de osciloscopio que se apaga y reactiva",
+      "estetica": "Osciloscopio fósforo editorial oscuro (#040608 / #00F5A0 / #FFB547)",
+      "tecnica_protagonista": "Canvas 2D estilo osciloscopio y grilla técnica + F13Cinema",
+      "recursos_destacados": ["ondas tipo EEG", "curva en U conceptual", "estética de instrumento oscuro"]
+    },
+    {
+      "id": "f13_ag_20261207_233927_secuestro-del-tiempo-3m",
+      "titulo": "El Secuestro del Tiempo",
+      "modo": "Libre",
+      "concepto_artistico": "Compresión perceptiva del tiempo adulto frente a densidad de recuerdos nuevos (efecto oddball y caída libre)",
+      "estetica": "Oscuro con tramas halftone cálidas/cian y tipografía de profundidad",
+      "tecnica_protagonista": "Canvas 2D con rig geométrico propio (TimeRig) + F13Cinema",
+      "recursos_destacados": ["monolitos de memoria flotantes", "tramas halftone offscreen", "rig geométrico 2D"]
+    },
+    {
+      "id": "f13_ag_20261208_120826_teatro-fantasma-3m",
+      "titulo": "El Teatro Fantasma: por qué sentís que todos te miran",
+      "modo": "Libre",
+      "concepto_artistico": "Maqueta teatral arquitectónica en 3D real: del claroscuro escénico solitario al taller de luz cálida (Cornell y cristal opaco), giro hacia 39 reflectores privados en butacas y despliegue pop-up a plaza soleada",
+      "estetica": "Diorama táctil marfil/nogal/terracota (white-model + claroscuro teatral hacia luz de mañana #FAF4E8 / #D65A31 / #2D6A5E)",
+      "tecnica_protagonista": "Three.js WebGL 3D en tiempo real determinista (GPU ANGLE D3D11) + GSAP + HyperFrames + tipografía Playfair/Space Grotesk",
+      "recursos_destacados": ["figura escultórica articulada 3D", "39 butacas con reflectores privados", "prisma de vidrio esmerilado y columnas físicas 46% vs 23%", "subtítulos integrados sin caja", "voz Gemini Charon"]
+    },
+    {
+      "id": "f13_ag_20261208_163230_pensar-demasiado-3m",
+      "titulo": "Pensar demasiado también te está destruyendo",
+      "modo": "Libre",
+      "concepto_artistico": "Metáforas editoriales táctiles del análisis como escondite, rueda de simulación, farol en la niebla, vitrina de cristal y tijera que separa reflexionar de rumiar hasta cruzar el umbral luminoso",
+      "estetica": "Papel editorial crema (#F3ECE1) en diálogo con estudio nocturno pizarra (#111620), tinta bermellón, verde cerceta y latón",
+      "tecnica_protagonista": "Ilustración vectorial/Canvas 2D artesanal con EdEngine + F13Cinema + GSAP/HyperFrames",
+      "recursos_destacados": ["pestañas en cascada con hilos bermellón", "rueda mecánica y vara termómetro en orilla", "corte de tijeras en pantalla dividida", "70 eventos SFX verificados/procedurales", "voz Gemini Charon"]
+    },
+    {
+      "id": "f13_ag_20261208_202034_cerebro-vida-infeliz-3m",
+      "titulo": "Por qué tu cerebro prefiere una vida que no te hace feliz",
+      "modo": "Libre",
+      "concepto_artistico": "Observatorio neuronal bioluminiscente y máquina de homeostasis: de la cinta en cúpula de cristal y el radar de predicción con ojo de amígdala hasta el termostato emocional, los micro-pasos de evidencia (1%) y el amanecer abierto",
+      "estetica": "Azul medianoche blueprint (#070B14 / #0D1526) con ámbar familiar (#E89B3C), coral alarma (#FF4D5A) y teal bioluminiscente (#00E5C3) hacia amanecer cálido (#FAF3E8)",
+      "tecnica_protagonista": "Canvas 2D determinista con personaje articulado F13Motion.twoBone + sampleTrail + F13Cinema + HyperFrames",
+      "recursos_destacados": ["personaje articulado con núcleo neuronal", "radar de predicción y rejas de amígdala", "termostato de homeostasis con vapor y cilindros ATP", "puente de constelación 1%", "música verificada en 5 actos + 29 eventos SFX", "voz Gemini Orus"]
+    },
+    {
+      "id": "experimentos_audiovisuales_20261208",
+      "titulo": "Agua en reversa · Del ruido al ritmo · Al otro lado del vidrio",
+      "modo": "Libre",
+      "concepto_artistico": "Tres estudios sin voz: gravedad invertida, desorden que encuentra pulso y reencuentro bajo la lluvia.",
+      "estetica": "Estudio en cobalto y mostaza, gráfica en coral y lavanda, y cel nocturno con luz ámbar.",
+      "tecnica_protagonista": "Ilustración y proyección deterministas en Pillow y NumPy, montaje por cortes y acabado con FFmpeg.",
+      "recursos_destacados": ["recetas ópticas y de planos Lemo-Opuscar", "Foley procedural F13", "música original sintetizada localmente"]
+    },
+    {
+      "id": "f13_ag_20261209_121731_perdes-interes-unos-dias-3m",
+      "titulo": "Por qué perdés el interés en todo después de unos días",
+      "modo": "Libre",
+      "concepto_artistico": "Taller cinético híbrido 'La Chispa vs. La Brasa': del escritorio abandonado del Día 1 y la cámara 3D de error de predicción (Berridge & Schultz) al valle de motivación temporal (Piers Steel), tres reglas táctiles de taller y retorno al cuaderno vivido en la página 4",
+      "estetica": "Óleo/gouache editorial oscuro espresso (#0E0B09) con chispa ámbar-cobre (#FF7A2F / #FFB84D), ceniza pizarra (#6C7A89) y brasa dorada-salvia (#E8B84B / #3DC9A4)",
+      "tecnica_protagonista": "Híbrido multicapa: 4 placas ilustradas originales animadas con iluminación/cámara/capas + Three.js WebGL 3D (ch02) + contador mecánico split-flap recurrente + HyperFrames/GSAP",
+      "recursos_destacados": ["4 ilustraciones pictóricas editoriales en capas activas", "cámara 3D WebGL de error de predicción", "contador split-flap DÍA 01→04→30", "47 eventos SFX verificados + 5 actos musicales con silencios previos a giros", "voz Gemini Charon"]
+    },
+    {
+      "id": "f13_ag_20261213_122808_el_precio_invisible_de_procrastinar",
+      "titulo": "El precio invisible de procrastinar",
+      "modo": "Flow (Browser)",
+      "concepto_artistico": "Intercambio emocional de la procrastinación dramatizado con el trío oficial (El Mañana ofreciendo descanso gratis, El Ahora cargando la deuda invisible y El Hoy rompiendo el ciclo con el primer paso)",
+      "estetica": "Estudio minimalista oscuro con iluminación de borde cálida ámbar/violeta hacia claridad verde agua (#07090D / #FFD60A / #9D4EDD / #00F5D4)",
+      "tecnica_protagonista": "9 placas 2K generadas en Google Flow (Nano Banana 3) con referencias canónicas + HyperFrames/F13Cinema + gráficos vectoriales Canvas 2D",
+      "recursos_destacados": ["trío oficial completo con vestimenta oscura", "balanza de intercambio emocional y curva compuesta Día 1-Día 5 en Canvas 2D", "5 actos musicales verificados + 13 eventos SFX", "voz Edge TTS es-MX-JorgeNeural (revisión privada)"]
+    },
+    {
+      "id": "f13_ag_20261213_232436_por_que_perdes_el_interes",
+      "titulo": "Por qué perdés el interés en todo después de unos días",
+      "modo": "Híbrido Flow (Browser) + HyperFrames/Canvas 2D",
+      "concepto_artistico": "Contraste entre la chispa del Día 1 y la caída del Día 4 explicado mediante Error de Predicción (W. Schultz), sesgo exploratorio evolutivo, Valle de la Decepción y micro-victorias hacia los 66 días (P. Lally)",
+      "estetica": "Estudio obsidiana (#070A10) con iluminación ámbar cálida (#FFB84D) que enfría a pizarra (#6C7A89), acentos violeta de novedad (#9D4EDD) y claridad constante verde agua (#00F5D4)",
+      "tecnica_protagonista": "4 placas 2K en Google Flow (Nano Banana 3) con trío oficial + osciloscopio/curvas/rejilla de 66 días en Canvas 2D + HyperFrames/F13Cinema",
+      "recursos_destacados": ["contador split-flap DÍA 01→04", "máquina de error de predicción y radar evolutivo", "rejilla UCL 66 días y micro-victorias", "6 actos musicales + 18 SFX verificados/procedurales", "voz Edge TTS es-AR-TomasNeural (revisión privada)"]
+    },
+    {
+      "id": "f13_ag_20261214_por_que_te_saboteas",
+      "titulo": "Por qué te saboteás justo cuando te empieza a ir bien",
+      "modo": "Híbrido Flow (Browser) + HyperFrames/Canvas 2D narrativo",
+      "concepto_artistico": "Autosabotaje dramatizado con acciones físicas y el trío oficial: la torre de racha propia rota, la cuerda elástica del terreno conocido, el molde espejo de autoverificación (William Swann, 1983), la piedra propia al 90% y el escudo del orgullo frágil (Jones & Berglas, 1978), y la recalibración del techo con 3 pasos simples",
+      "estetica": "Estudio obsidiana (#070A10) con tensión ámbar/coral (#FFB84D / #FF4D5A), seducción violeta (#9D4EDD) y claridad verde agua (#00F5D4)",
+      "tecnica_protagonista": "5 placas 2K en Google Flow (Nano Banana 3) con trío oficial + capas animadas integradas (~47%) y 5 escenas de animación narrativa original en Canvas 2D con F13Motion.twoBone y sampleTrail (~53%) + HyperFrames/F13Cinema",
+      "recursos_destacados": ["voz Gemini 3.8 Flash TTS multiparte (Charon, 3 solicitudes, USD 0)", "alineación palabra a palabra con Faster-Whisper", "5 escenas narrativas articuladas sin dependencia de dashboards ni gráficos", "7 actos musicales + 23 SFX verificados/procedurales", "3 miniaturas diferenciadas"]
+    },
+    {
+      "id": "f13_ag_20261214_115115_vida_no_es_aburrida",
+      "titulo": "Tu vida no es aburrida, pero tu celular te hace creer que sí",
+      "modo": "Híbrido Flow (Browser) + HyperFrames / Lemo-Opuscar / Matter.js / GSAP",
+      "concepto_artistico": "Contraste perceptual entre pantalla hiperestimulada y mundo real: apagón gris al soltar el celular, expediente halftone del Efecto Contraste, cascada física Matter.js de tarjetas sepultando la atención real (Tam & Inzlicht, 2024) y recalibración en 3 minutos con banda tilt-shift hasta el estudio soleado",
+      "estetica": "Dualidad frío/gris desaturado y estudio oscuro (#080B10 / #0B101B) vs papel crema halftone-dossier (#F5EFE4 / #D94E34) y luz cálida terracota/salvia (#FAF3E8 / #FFD166)",
+      "tecnica_protagonista": "4 placas 2K 16:9 en Google Flow (Nano Banana 3) con EL_HOY y EL_AHORA + Lemo-Opuscar (halftone-dossier + tilt-shift) + Matter.js (física rígida 2D) + GSAP (MorphSVGPlugin + SplitText) + HyperFrames/F13Cinema",
+      "recursos_destacados": ["voz Gemini 3.8 Flash TTS multiparte (Orus, 5 solicitudes, USD 0)", "alineación palabra a palabra con Faster-Whisper", "3 familias infrautilizadas integradas con función narrativa (Lemo-Opuscar, Matter.js, GSAP MorphSVG/SplitText)", "5 actos musicales verificados + 18 eventos SFX", "3 miniaturas diferenciadas (M1, M2, M3)"]
+    },
+    {
+      "id": "f13_ag_20261214_143349_paradoja_de_salomon",
+      "titulo": "Por qué sos un genio dando consejos (y un desastre con tu propia vida)",
+      "modo": "Híbrido Flow (Browser) + Three.js WebGL 3D + Lemo-Opuscar + GSAP",
+      "concepto_artistico": "La Paradoja de Salomón (Grossmann & Kross, 2014) dramatizada con diálogo cómico inicial entre EL_AHORA y EL_HOY con lentes, vuelco en 5 minutos al pánico propio, laberinto carmesí 3D que asciende a tablero de ajedrez soleado, pedestales 3D de edad (20–40 vs 60–80) y callback final apoyando el celular en calma",
+      "estetica": "Cohesión 3D cálida de café soleado y nogal (#3A2820 / #FFD166) frente a laberinto carmesí (#B83B4A) y papel editorial crema halftone (#F6EFE2 / #1F5C4E), sin figuras geométricas rudimentarias",
+      "tecnica_protagonista": "4 placas 2K 16:9 en Google Flow (Nano Banana 3) con EL_HOY y EL_AHORA + Three.js WebGL 3D real (ch02 laberinto->tablero y ch03 pedestales 3D) + Lemo-Opuscar (halftone-dossier y tilt-shift) + GSAP (MorphSVGPlugin y SplitText) + HyperFrames/F13Cinema",
+      "recursos_destacados": ["diálogo multi-hablante Gemini 3.8 Flash TTS (Puck + Orus, 5 solicitudes totales, USD 0, cero pausas excesivas)", "banda sonora instrumental original de 4 actos sintetizada localmente en Python/NumPy (48 kHz) con calibración real frente al sidechain (-19.8 dB en pausa / ~-23 dB bajo voz)", "15 eventos SFX calibrados con J-cuts", "3 miniaturas diferenciadas (M2 elegida)"]
+    },
+    {
+      "id": "f13_ag_20261214_173618_trampa_del_plan_b",
+      "titulo": "Por qué tener un Plan B te arruina el Plan A",
+      "modo": "Híbrido Flow (Browser) + Composición Continua Modular (F13Craft + Three.js WebGL 3D + GSAP SplitText)",
+      "concepto_artistico": "La trampa del Plan B (Shin & Milkman, 2016, Wharton/Wisconsin) dramatizada en un atelier arquitectónico de altura ('La Cuerda y el Sobre Lacrado'): diálogo cómico inicial entre EL_AHORA empujando un colchón gigante Plan B y EL_HOY sobre la cuerda dorada hacia Plan A, diorama 3D de escritorios gemelos Grupo A vs Grupo B con rampa acolchada desplegable, manómetro artesanal de deseo en latón con válvula girada por mano articulada F13Craft y pausa dramática al apagarse la llama, regla del sobre lacrado 'SOLO SI FALLA' en caja de latón y callback final al amanecer sin colchón",
+      "estetica": "Atelier arquitectónico en cobalto prusia crepuscular (#0E1D33 / #1A3356), latón dorado (#F4B942), papel marfil (#F7F2E7) y lacre bermellón (#E04F3E) evolucionando a luz cálida de mañana (#FFD670), con integración cohesiva entre Flow 3D, Three.js WebGL y texturas cacheadas F13Craft",
+      "tecnica_protagonista": "4 placas 2K 16:9 en Google Flow (Nano Banana 3) con EL_HOY y EL_AHORA integradas vía F13Craft.drawFlowLayer (0 drawMediaShot) + Three.js WebGL 3D (S02 escritorios Wharton, S04 sobre/caja y S05 partículas doradas) + F13Craft (drawHand, manómetro de latón, haces volumétricos, dampSpring) + GSAP SplitText en composición continua modular HyperFrames",
+      "recursos_destacados": ["diálogo multi-hablante Gemini 3.8 Flash TTS (Puck + Orus, 5/8 solicitudes autorizadas, USD 0, 0 silencios anormales)", "banda sonora instrumental original de 4 actos sintetizada localmente (48 kHz) calibrada a -17.0 dB bajo voz (0 riesgo de enmascaramiento o inaudibilidad)", "21 eventos Foley/SFX verificados y procedurales con J-cuts", "qa-check limpio (0 graves, 0 perceptibles, static_frame_ratio 0.0)", "3 miniaturas diferenciadas (M2 'PLAN B ENGAÑA' recomendada)"]
+    },
+    {
+      "id": "f13_ag_20261214_184652_deja_de_vivir_opinion_ajena",
+      "titulo": "Dejá de vivir pendiente de lo que otros piensan de vos",
+      "modo": "Híbrido cinematográfico Flow (Veo 3.1 - Lite + Nano Banana 3) + 6 capítulos HyperFrames / Three.js 3D / Matter.js / GSAP",
+      "concepto_artistico": "La Ciudad de Vidrio y la Brújula Propia: del café nocturno bajo reflector agresivo y el control remoto entregado a desconocidos hasta el aula 3D de Cornell (46% vs 23%, Gilovich 2000), la avenida 3D de 24 reflectores privados (Arthur Brooks), el expediente Savitsky (2001), la cascada física Matter.js de opiniones ajenas frente a EL_MANANA detrás del vidrio, la balanza 3D del arrepentimiento (76% vs 75%, Gilovich & Medvec 1995), la brújula de 3 filtros (3 sillas, giro de cámara 180°, micro-decisiones) y el callback al mismo café bañado en luz dorada de mañana con el trío completo",
+      "estetica": "Cine urbano nocturno lavado por lluvia (asfalto índigo #0B1219, farol sodio #F5A623, reflejo cristal #CFE8F3) alternado con laboratorio editorial en papel cálido (#F4EDE1, terracota #D9533F, salvia #2D8A70) evolucionando a mañana dorada (#FFCA6A)",
+      "tecnica_protagonista": "8 clips cinematográficos Veo 3.1 - Lite (720p 8s normalizados a 1080p 30fps, 80 créditos Flow) + 10 placas 2K Nano Banana 3 (0 créditos) con trío canónico completo + 3 dioramas Three.js WebGL 3D (Cornell, 24 focos, balanza temporal) + Matter.js determinista + GSAP MorphSVG + F13Craft en 6 capítulos HyperFrames (8:23)",
+      "recursos_destacados": ["8 clips Veo 3.1 - Lite integrados nativamente como <video class='clip'> en HyperFrames sin frames negros (80/100 créditos)", "diálogo multi-hablante Gemini 3.8 Flash-Lite TTS (Orus + Puck, 12/16 solicitudes autorizadas, billing_off, USD 0)", "banda sonora instrumental original de 6 actos (48 kHz, USD 0) calibrada a -10.8 dB bajo voz (music_audible: true)", "54 eventos SFX verificados/procedurales", "3 miniaturas diferenciadas (M1 'NADIE TE MIRA' recomendada, M2 'TE MANEJAN', M3 'NADIE LO NOTÓ')"]
+    },
+    {
+      "id": "22h-sabotaje",
+      "titulo": "Por qué tu cerebro te sabotea a las 10 PM (y cómo cortarlo hoy)",
+      "modo": "Libre, 100 % código, seis capítulos HyperFrames",
+      "concepto_artistico": "El tiempo prestado. El pulgar consume la carga de mañana. Un dial de 24 horas, la escalera de fricción y un cuaderno de tres ajustes devuelven al dormitorio de las 22:00 con el teléfono lejos.",
+      "estetica": "Ilustración editorial de papel con grano fijo, noche azul, protocolo sobre marfil y luz ámbar al cierre.",
+      "tecnica_protagonista": "Canvas 2D por capas, GSAP, F13Cinema, F13Craft y actuación facial procedural.",
+      "recursos_destacados": ["Orus en 12 bloques multiparte", "54 escenas, seis pistas y 54 efectos", "8:53,20 a 30 fps", "M1 NO ES PEREZA, M2 batería, M3 TU VENGANZA"]
+    },
+    {
+      "id": "trampa-2027-sistema-3-pasos",
+      "titulo": "Por qué prometer \"en 2027 empiezo en serio\" te sabotea hoy (sistema de 3 piezas)",
+      "modo": "Libre, 100 % código, tres actos HyperFrames",
+      "concepto_artistico": "La caja de diciembre se queda sin destinatario en enero. La factura de esperar da paso a una acción mínima, una señal y el regreso después de fallar.",
+      "estetica": "Almacén nocturno y papel crema. Cinta ámbar, anotaciones bermellón y subtítulos en franja independiente.",
+      "tecnica_protagonista": "Canvas por capas, F13Craft, GSAP y Rough.js determinista.",
+      "recursos_destacados": [
+        "Orus en 10 bloques multiparte",
+        "125 planos, 19 entradas musicales y 20 efectos",
+        "6:36,87 a 30 fps",
+        "M1 TU YO FUTURO NO VENDRÁ"
+      ]
+    },
+    {
+      "id": "por_que_tu_mente_no_se_apaga_psicologia",
+      "titulo": "Por qué tu mente no se apaga (y cómo frenarla en 3 pasos)",
+      "modo": "Libre, cuatro actos HyperFrames",
+      "concepto_artistico": "A las 23:00 diez pestañas invaden la habitación. El oso y la campana explican el rebote. Las pestañas vuelven como ventanas de un tren que el protagonista deja pasar.",
+      "estetica": "Noche azul y papel crema, tinta, ámbar y bermellón.",
+      "tecnica_protagonista": "Actuación por capas y metáforas cinéticas con GSAP, F13Craft, F13Cinema y Rough.js.",
+      "recursos_destacados": [
+        "Orus, cuatro solicitudes, una alineación global",
+        "72 planos y 17 entradas musicales",
+        "6:02 a 30 fps"
+      ]
+    }
+  ]
+}

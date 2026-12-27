@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "f13-generative-scene-v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "archetype",
+    "headline",
+    "nodes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "declarative_only": {
+      "const": true
+    },
+    "archetype": {
+      "enum": [
+        "circuit_diagram",
+        "split_contrast_cards",
+        "kinetic_metaphor",
+        "progressive_gauge",
+        "timeline_evolution",
+        "spotlight_concept",
+        "articulated_trio_diagram"
+      ]
+    },
+    "headline": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 72
+    },
+    "eyebrow": {
+      "type": "string",
+      "maxLength": 36
+    },
+    "subheadline": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "duration_sec": {
+      "type": "number",
+      "minimum": 1.5,
+      "maximum": 45,
+      "default": 6
+    },
+    "metaphor_motif": {
+      "type": "string",
+      "maxLength": 48
+    },
+    "animation": {
+      "enum": [
+        "fade_in",
+        "slide_up",
+        "scale_pop",
+        "stroke_draw",
+        "pulse",
+        "parallax_drift",
+        "counter_up"
+      ]
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 42
+          },
+          "sublabel": {
+            "type": "string",
+            "maxLength": 96
+          },
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+        }
+      }
+    },
+    "accent_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "secondary_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "tertiary_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "bg_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "anyOf": [
+          {
+            "properties": {
+              "archetype": {
+                "const": "progressive_gauge"
+              }
+            }
+          },
+          {
+            "required": [
+              "animation"
+            ],
+            "properties": {
+              "animation": {
+                "const": "counter_up"
+              }
+            }
+          }
+        ]
+      },
+      "then": {
+        "properties": {
+          "nodes": {
+            "items": {
+              "required": [
+                "value"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

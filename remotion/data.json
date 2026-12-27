@@ -1,0 +1,11 @@
+{
+  "titulo": "REINICIA",
+  "sub": "Sistema Activo",
+  "escenas": [
+    {
+      "tipo": "cita",
+      "frames": 60,
+      "text": "El motor de video está listo."
+    }
+  ]
+}

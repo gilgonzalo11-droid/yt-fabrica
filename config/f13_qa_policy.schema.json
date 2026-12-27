@@ -1,0 +1,14 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"F13 bounded QA policy v1", "type":"object", "additionalProperties":false,
+  "properties":{
+    "max_attempts":{"type":"integer","minimum":0,"maximum":5,"default":2},
+    "max_regenerations":{"type":"integer","minimum":0,"maximum":5,"default":2},
+    "max_seconds":{"type":"integer","minimum":1,"maximum":3600,"default":600},
+    "max_cost_usd":{"const":0},
+    "min_free_bytes":{"type":"integer","minimum":0,"default":2400000000},
+    "min_memory_mb":{"type":"integer","minimum":0,"default":768},
+    "allow_opencode":{"type":"boolean","default":false},
+    "max_model_requests":{"type":"integer","minimum":0,"maximum":1,"default":1}
+  }
+}

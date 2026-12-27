@@ -1,0 +1,804 @@
+{
+  "schema_version": 1,
+  "engine_version": "f13_editorial_v1",
+  "project_id": "20261124_181325_por_qu_ya_no_pod_s_concentrarte_m_s_de_die",
+  "source": "C:\\Users\\Usuario\\yt-fabrica\\videos\\20261124_181325_por_qu_ya_no_pod_s_concentrarte_m_s_de_die\\guion_estructurado.json",
+  "script_sha256": "1876fe1ac46d20fb4dee7c9b839ec5ac58bb77b940aeb11e240abf1c4841996e",
+  "title": "Por qué ya no podés concentrarte más de 10 minutos (y cómo frenarlo)",
+  "description": "Entender por qué tu atención se quiebra antes de los diez minutos y aplicar un ajuste práctico de entorno y primer bloque para recuperar foco real hoy mismo.\n\nEn este video de Reinicia analizamos de forma directa y práctica Por qué ya no podés concentrarte más de diez minutos (y el ajuste exacto que reinicia tu enfoque), sin promesas vacías ni relleno motivacional, para que puedas aplicar un cambio concreto hoy mismo.\n\nCapítulos:\n00:00 EL IMPUESTO DE 10 MINUTOS\n00:17 NO ES FALTA DE CAPACIDAD\n00:50 LA EXCUSA DE 30 SEGUNDOS\n01:24 RESIDUO DE ATENCIÓN\n02:01 MESA LLENA VS UN SOLO CARRIL\n02:38 DISEÑÁ EL ENTORNO, NO LA CULPA\n03:10 AJUSTE EN 3 PASOS\n03:46 DOCE MINUTOS HOY\n\nNota: este contenido tiene fines educativos y de desarrollo personal; no sustituye diagnóstico ni tratamiento psicológico o médico profesional.",
+  "fields": {
+    "main_topic": {
+      "value": "Por qué ya no podés concentrarte más de diez minutos (y el ajuste exacto que reinicia tu enfoque)",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E001"
+      ],
+      "reason": "Tema declarado por el episodio."
+    },
+    "central_thesis": {
+      "value": "En psicología del comportamiento esto tiene un nombre muy preciso: residuo de atención. Cuando pasás de una tarea profunda a un estímulo rápido, tu foco no se traslada entero al instante. Una parte real de tu memoria operativa queda pegada a lo que acabás de mirar: el mensaje sin responder, la noticia o el video corto. Al volver a tu trabajo no arrancás donde dejaste; arrancás cargando restos mentales de la interrupción anterior. Si interrumpís tu bloque cada diez minutos, jamás llegás a la zona donde pensar se vuelve fluido y liviano.",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E038"
+      ],
+      "reason": "Tesis explícita o pasaje explicativo; conservar alcance y matices."
+    },
+    "viewer_problem": {
+      "value": "Intentás concentrarte, agarrás el celular en piloto automático y perdés una hora saltando entre pestañas con culpa mental.",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E005"
+      ],
+      "reason": "Problema declarado o situación de apertura."
+    },
+    "main_conflict": {
+      "value": "Ahí aparece El Mañana con su oferta más creíble: mirá ese mensaje treinta segundos para sacártelo de encima y después te enfocás de verdad. Nunca suena como autosabotaje; suena como una pausa inocente. El problema es que esa negociación se repite seis veces en una sola tarde. Cada vez que cedés a mirar la pantalla por impulso, le enseñás a tu mente que apenas surge la mínima incomodidad cognitiva existe una salida instantánea y barata. Y esa salida te cuesta mucho más que treinta segundos.",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E031"
+      ],
+      "reason": "Oposición narrativa, no simple presencia de vocabulario."
+    },
+    "revealed_cause": {
+      "value": "Ahí aparece El Mañana con su oferta más creíble: mirá ese mensaje treinta segundos para sacártelo de encima y después te enfocás de verdad. Nunca suena como autosabotaje; suena como una pausa inocente. El problema es que esa negociación se repite seis veces en una sola tarde. Cada vez que cedés a mirar la pantalla por impulso, le enseñás a tu mente que apenas surge la mínima incomodidad cognitiva existe una salida instantánea y barata. Y esa salida te cuesta mucho más que treinta segundos.",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E031"
+      ],
+      "reason": "Relación declarada en el guion; no verificación científica externa."
+    },
+    "consequence": {
+      "value": "Ahí aparece El Mañana con su oferta más creíble: mirá ese mensaje treinta segundos para sacártelo de encima y después te enfocás de verdad. Nunca suena como autosabotaje; suena como una pausa inocente. El problema es que esa negociación se repite seis veces en una sola tarde. Cada vez que cedés a mirar la pantalla por impulso, le enseñás a tu mente que apenas surge la mínima incomodidad cognitiva existe una salida instantánea y barata. Y esa salida te cuesta mucho más que treinta segundos.",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E031"
+      ],
+      "reason": "Efecto vinculado explícitamente a una acción o causa."
+    },
+    "promised_transformation": {
+      "value": "Probalo hoy con un ajuste exacto de tres pasos que llamamos el Bloque Limpio. Primero: sacá el teléfono de tu campo visual antes de sentarte, en otra habitación o dentro de un cajón cerrado; si lo ves, tu cerebro sigue gastando atención en ignorarlo. Segundo: dejá una sola pestaña abierta y anotá en una hoja la única meta verificable de este tramo. Tercero: comprometete solo a doce minutos continuos sin cambiar de ventana. Al pasar la fricción inicial de los primeros minutos, la resistencia baja y el enfoque se sostiene.",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E059"
+      ],
+      "reason": "Acción o resolución efectivamente narrada, no beneficio inferido del título."
+    },
+    "dominant_emotion": {
+      "value": "tension_tentacion_vs_foco",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E033"
+      ],
+      "reason": "Intención emocional editorial, no emoción medida en espectadores."
+    },
+    "surprising_element": {
+      "value": "Y acá está el giro que cambia todo. Dejá de pedirte una fuerza de voluntad heroica frente a pantallas diseñadas para capturar tu impulso en segundos. La gente más constante que conocés no resiste cien tentaciones por hora: simplemente diseña su primer bloque para no tener que negociar con ninguna. Cuando sacás la decisión del terreno emocional y la pasás al diseño del entorno, tu cerebro deja de pelear y empieza a entrar en ritmo casi solo.",
+      "status": "editorial_hypothesis",
+      "evidence_ids": [
+        "E052"
+      ],
+      "reason": "Contraste/revelación como candidato a sorpresa; hipótesis editorial."
+    },
+    "representative_visual_moment": {
+      "value": "leaning back with a relaxed persuasive smile pointing casually toward a glowing phone while El Hoy stands steady in calm focus",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E034"
+      ],
+      "reason": "Acción visual del guion vinculada a un beat."
+    },
+    "target_audience": {
+      "value": "Latinoamérica (18-40) interesada en psicología práctica, hábitos y disciplina",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E003"
+      ],
+      "reason": "Público declarado, no perfil demográfico demostrado."
+    },
+    "episode_differentiator": {
+      "value": "Explica el cambio compulsivo de contexto y el costo oculto de fragmentar la atención cada diez minutos mediante el contraste visual directo entre El Ahora sobrecargado, El Mañana tentado por pantallas y El Hoy en foco profundo.",
+      "status": "supported_extract",
+      "evidence_ids": [
+        "E006"
+      ],
+      "reason": "Diferencial declarado; sin comparación externa."
+    }
+  },
+  "evidence": [
+    {
+      "id": "E001",
+      "path": "$.idea.tema",
+      "quote": "Por qué ya no podés concentrarte más de diez minutos (y el ajuste exacto que reinicia tu enfoque)",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E002",
+      "path": "$.idea.enfoque_id",
+      "quote": "mecanismo_foco_roto",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E003",
+      "path": "$.idea.audiencia",
+      "quote": "Latinoamérica (18-40) interesada en psicología práctica, hábitos y disciplina",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E004",
+      "path": "$.idea.necesidad",
+      "quote": "Recuperar concentración real para estudiar, trabajar o entrenar sin depender de fuerza de voluntad agotada.",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E005",
+      "path": "$.idea.problema",
+      "quote": "Intentás concentrarte, agarrás el celular en piloto automático y perdés una hora saltando entre pestañas con culpa mental.",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E006",
+      "path": "$.idea.angulo_diferencial",
+      "quote": "Explica el cambio compulsivo de contexto y el costo oculto de fragmentar la atención cada diez minutos mediante el contraste visual directo entre El Ahora sobrecargado, El Mañana tentado por pantallas y El Hoy en foco profundo.",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E007",
+      "path": "$.idea.promesa",
+      "quote": "Entender por qué tu atención se quiebra antes de los diez minutos y aplicar un ajuste práctico de entorno y primer bloque para recuperar foco real hoy mismo.",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E008",
+      "path": "$.idea.competencia",
+      "quote": "media",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E009",
+      "path": "$.idea.saturacion",
+      "quote": "baja",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E010",
+      "path": "$.idea.potencial_narrativo",
+      "quote": "muy alto",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E011",
+      "path": "$.idea.potencial_visual",
+      "quote": "muy alto",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E012",
+      "path": "$.idea.dificultad_produccion",
+      "quote": "media",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E013",
+      "path": "$.idea.justificacion",
+      "quote": "Combina demanda validada (2.14M vistas en nicho foco/neurociencia), 0% duplicación con el historial de Reinicia, identificación emocional inmediata y metáforas visuales ricas para producción híbrida Nano Banana + Remotion.",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E014",
+      "path": "$.idea.created_at",
+      "quote": "2026-11-24 18:13:25",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E015",
+      "path": "$.idea.explicacion",
+      "quote": "Puntaje editorial P1.3: 92.2/100 (narrativa 9.6/10, interés 9.3/10, originalidad 9.2/10, visual 9.2/10, canal 9.4/10, evidencia 8.0/10).",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E016",
+      "path": "$.idea.disclaimer",
+      "quote": "Evaluación editorial heurística con pesos explícitos para comparar propuestas y detectar mejoras; no predice ni garantiza viralidad ni rendimiento en YouTube.",
+      "beat": "",
+      "kind": "editorial_metadata",
+      "block_id": null
+    },
+    {
+      "id": "E017",
+      "path": "$.blocks[0].narracion_exacta",
+      "quote": "Te sentás decidido a terminar una tarea importante, pero antes de cumplir diez minutos tu mano ya desbloqueó el celular casi sin pensarlo. No perdiste la inteligencia ni la disciplina: tu atención está pagando un impuesto silencioso que podés cortar hoy mismo.",
+      "beat": "hook",
+      "kind": "narration",
+      "block_id": "B01"
+    },
+    {
+      "id": "E018",
+      "path": "$.blocks[0].texto_pantalla",
+      "quote": "EL IMPUESTO DE 10 MINUTOS",
+      "beat": "hook",
+      "kind": "screen",
+      "block_id": "B01"
+    },
+    {
+      "id": "E019",
+      "path": "$.blocks[0].objetivo_emocional",
+      "quote": "reconocimiento_inmediato_sin_culpa",
+      "beat": "hook",
+      "kind": "visual_metadata",
+      "block_id": "B01"
+    },
+    {
+      "id": "E020",
+      "path": "$.blocks[0].accion",
+      "quote": "sitting at a dark minimalist desk reaching reflexively for a glowing smartphone while open work documents wait on screen",
+      "beat": "hook",
+      "kind": "visual_metadata",
+      "block_id": "B01"
+    },
+    {
+      "id": "E021",
+      "path": "$.blocks[0].lugar",
+      "quote": "dimly lit modern Latin American study desk at night with warm desk lamp and deep navy backdrop",
+      "beat": "hook",
+      "kind": "visual_metadata",
+      "block_id": "B01"
+    },
+    {
+      "id": "E022",
+      "path": "$.blocks[0].composicion_visual",
+      "quote": "regla de tercios 16:9, sujeto a la izquierda, destello cálido de pantalla a la derecha sin texto legible",
+      "beat": "hook",
+      "kind": "visual_metadata",
+      "block_id": "B01"
+    },
+    {
+      "id": "E023",
+      "path": "$.blocks[0].personaje",
+      "quote": "EL_AHORA",
+      "beat": "hook",
+      "kind": "visual_metadata",
+      "block_id": "B01"
+    },
+    {
+      "id": "E024",
+      "path": "$.blocks[1].narracion_exacta",
+      "quote": "Fijate cómo ocurre casi todos los días. Abrís la computadora para estudiar, escribir o avanzar con un proyecto clave. Tenés tiempo, sabés exactamente por dónde empezar y hasta te serviste un café. Pero a los siete minutos aparece una molestia mínima: una duda chica, un mensaje pendiente o simplemente el silencio de pensar. Sin darte cuenta saltás a otra pestaña, revisás dos chats y volvés diez minutos después sintiendo la cabeza pesada, como si hubieras trabajado horas cuando apenas escribiste tres líneas.",
+      "beat": "contexto",
+      "kind": "narration",
+      "block_id": "B02"
+    },
+    {
+      "id": "E025",
+      "path": "$.blocks[1].texto_pantalla",
+      "quote": "NO ES FALTA DE CAPACIDAD",
+      "beat": "contexto",
+      "kind": "screen",
+      "block_id": "B02"
+    },
+    {
+      "id": "E026",
+      "path": "$.blocks[1].objetivo_emocional",
+      "quote": "identificacion_cotidiana",
+      "beat": "contexto",
+      "kind": "visual_metadata",
+      "block_id": "B02"
+    },
+    {
+      "id": "E027",
+      "path": "$.blocks[1].accion",
+      "quote": "rubbing temples tiredly surrounded by floating abstract geometric notifications and cluttered desk items",
+      "beat": "contexto",
+      "kind": "visual_metadata",
+      "block_id": "B02"
+    },
+    {
+      "id": "E028",
+      "path": "$.blocks[1].lugar",
+      "quote": "same minimalist study room with layered cool shadow depth",
+      "beat": "contexto",
+      "kind": "visual_metadata",
+      "block_id": "B02"
+    },
+    {
+      "id": "E029",
+      "path": "$.blocks[1].composicion_visual",
+      "quote": "plano medio centrado con aire superior limpio para subtítulos y tipografía cinética",
+      "beat": "contexto",
+      "kind": "visual_metadata",
+      "block_id": "B02"
+    },
+    {
+      "id": "E030",
+      "path": "$.blocks[1].personaje",
+      "quote": "EL_AHORA",
+      "beat": "contexto",
+      "kind": "visual_metadata",
+      "block_id": "B02"
+    },
+    {
+      "id": "E031",
+      "path": "$.blocks[2].narracion_exacta",
+      "quote": "Ahí aparece El Mañana con su oferta más creíble: mirá ese mensaje treinta segundos para sacártelo de encima y después te enfocás de verdad. Nunca suena como autosabotaje; suena como una pausa inocente. El problema es que esa negociación se repite seis veces en una sola tarde. Cada vez que cedés a mirar la pantalla por impulso, le enseñás a tu mente que apenas surge la mínima incomodidad cognitiva existe una salida instantánea y barata. Y esa salida te cuesta mucho más que treinta segundos.",
+      "beat": "conflicto",
+      "kind": "narration",
+      "block_id": "B03"
+    },
+    {
+      "id": "E032",
+      "path": "$.blocks[2].texto_pantalla",
+      "quote": "LA EXCUSA DE 30 SEGUNDOS",
+      "beat": "conflicto",
+      "kind": "screen",
+      "block_id": "B03"
+    },
+    {
+      "id": "E033",
+      "path": "$.blocks[2].objetivo_emocional",
+      "quote": "tension_tentacion_vs_foco",
+      "beat": "conflicto",
+      "kind": "visual_metadata",
+      "block_id": "B03"
+    },
+    {
+      "id": "E034",
+      "path": "$.blocks[2].accion",
+      "quote": "leaning back with a relaxed persuasive smile pointing casually toward a glowing phone while El Hoy stands steady in calm focus",
+      "beat": "conflicto",
+      "kind": "visual_metadata",
+      "block_id": "B03"
+    },
+    {
+      "id": "E035",
+      "path": "$.blocks[2].lugar",
+      "quote": "split minimalist dark studio contrasting violet warm temptation with clean teal clarity",
+      "beat": "conflicto",
+      "kind": "visual_metadata",
+      "block_id": "B03"
+    },
+    {
+      "id": "E036",
+      "path": "$.blocks[2].composicion_visual",
+      "quote": "contraste dual 50/50 claro entre excusa cómoda y presencia serena",
+      "beat": "conflicto",
+      "kind": "visual_metadata",
+      "block_id": "B03"
+    },
+    {
+      "id": "E037",
+      "path": "$.blocks[2].personaje",
+      "quote": "EL_MANANA",
+      "beat": "conflicto",
+      "kind": "visual_metadata",
+      "block_id": "B03"
+    },
+    {
+      "id": "E038",
+      "path": "$.blocks[3].narracion_exacta",
+      "quote": "En psicología del comportamiento esto tiene un nombre muy preciso: residuo de atención. Cuando pasás de una tarea profunda a un estímulo rápido, tu foco no se traslada entero al instante. Una parte real de tu memoria operativa queda pegada a lo que acabás de mirar: el mensaje sin responder, la noticia o el video corto. Al volver a tu trabajo no arrancás donde dejaste; arrancás cargando restos mentales de la interrupción anterior. Si interrumpís tu bloque cada diez minutos, jamás llegás a la zona donde pensar se vuelve fluido y liviano.",
+      "beat": "explicacion",
+      "kind": "narration",
+      "block_id": "B04"
+    },
+    {
+      "id": "E039",
+      "path": "$.blocks[3].texto_pantalla",
+      "quote": "RESIDUO DE ATENCIÓN",
+      "beat": "explicacion",
+      "kind": "screen",
+      "block_id": "B04"
+    },
+    {
+      "id": "E040",
+      "path": "$.blocks[3].objetivo_emocional",
+      "quote": "claridad_psicologica",
+      "beat": "explicacion",
+      "kind": "visual_metadata",
+      "block_id": "B04"
+    },
+    {
+      "id": "E041",
+      "path": "$.blocks[3].accion",
+      "quote": "standing upright in a clean dark minimalist studio gesturing calmly as abstract glowing nodes connect in a single straight line",
+      "beat": "explicacion",
+      "kind": "visual_metadata",
+      "block_id": "B04"
+    },
+    {
+      "id": "E042",
+      "path": "$.blocks[3].lugar",
+      "quote": "minimalist dark teal-lit studio environment symbolizing mental clarity",
+      "beat": "explicacion",
+      "kind": "visual_metadata",
+      "block_id": "B04"
+    },
+    {
+      "id": "E043",
+      "path": "$.blocks[3].composicion_visual",
+      "quote": "composición limpia para alternar con componentes gráficos Remotion de mecanismo cognitivo",
+      "beat": "explicacion",
+      "kind": "visual_metadata",
+      "block_id": "B04"
+    },
+    {
+      "id": "E044",
+      "path": "$.blocks[3].personaje",
+      "quote": "EL_HOY",
+      "beat": "explicacion",
+      "kind": "visual_metadata",
+      "block_id": "B04"
+    },
+    {
+      "id": "E045",
+      "path": "$.blocks[4].narracion_exacta",
+      "quote": "Imaginalo como un taller de trabajo. Cada vez que abrís una app por curiosidad, tirás herramientas sueltas encima de tu mesa. Al cabo de media hora no estás cansado por la dificultad real de tu proyecto: estás agotado de apartar desorden mental cada tres minutos. Por eso a la noche sentís una mezcla rara de cansancio extremo y frustración, como si hubieras corrido en el lugar sin moverte un metro. El problema nunca fue tu capacidad de entender; fue intentar construir algo serio en una mesa que se llena de ruido sola.",
+      "beat": "contraste",
+      "kind": "narration",
+      "block_id": "B05"
+    },
+    {
+      "id": "E046",
+      "path": "$.blocks[4].texto_pantalla",
+      "quote": "MESA LLENA VS UN SOLO CARRIL",
+      "beat": "contraste",
+      "kind": "screen",
+      "block_id": "B05"
+    },
+    {
+      "id": "E047",
+      "path": "$.blocks[4].objetivo_emocional",
+      "quote": "metafora_visual_clara",
+      "beat": "contraste",
+      "kind": "visual_metadata",
+      "block_id": "B05"
+    },
+    {
+      "id": "E048",
+      "path": "$.blocks[4].accion",
+      "quote": "the canonical Trio standing in a minimalist studio space contrasting cluttered scattered blocks around El Ahora and El Manana against one clean illuminated workbench with El Hoy",
+      "beat": "contraste",
+      "kind": "visual_metadata",
+      "block_id": "B05"
+    },
+    {
+      "id": "E049",
+      "path": "$.blocks[4].lugar",
+      "quote": "spacious dark minimalist architectural studio with clean three-point cinematic lighting",
+      "beat": "contraste",
+      "kind": "visual_metadata",
+      "block_id": "B05"
+    },
+    {
+      "id": "E050",
+      "path": "$.blocks[4].composicion_visual",
+      "quote": "plano conjunto 16:9 mostrando proporciones exactas del Trío con profundidad clara",
+      "beat": "contraste",
+      "kind": "visual_metadata",
+      "block_id": "B05"
+    },
+    {
+      "id": "E051",
+      "path": "$.blocks[4].personaje",
+      "quote": "PLANO_CONJUNTO",
+      "beat": "contraste",
+      "kind": "visual_metadata",
+      "block_id": "B05"
+    },
+    {
+      "id": "E052",
+      "path": "$.blocks[5].narracion_exacta",
+      "quote": "Y acá está el giro que cambia todo. Dejá de pedirte una fuerza de voluntad heroica frente a pantallas diseñadas para capturar tu impulso en segundos. La gente más constante que conocés no resiste cien tentaciones por hora: simplemente diseña su primer bloque para no tener que negociar con ninguna. Cuando sacás la decisión del terreno emocional y la pasás al diseño del entorno, tu cerebro deja de pelear y empieza a entrar en ritmo casi solo.",
+      "beat": "revelacion",
+      "kind": "narration",
+      "block_id": "B06"
+    },
+    {
+      "id": "E053",
+      "path": "$.blocks[5].texto_pantalla",
+      "quote": "DISEÑÁ EL ENTORNO, NO LA CULPA",
+      "beat": "revelacion",
+      "kind": "screen",
+      "block_id": "B06"
+    },
+    {
+      "id": "E054",
+      "path": "$.blocks[5].objetivo_emocional",
+      "quote": "alivio_lucido_y_control",
+      "beat": "revelacion",
+      "kind": "visual_metadata",
+      "block_id": "B06"
+    },
+    {
+      "id": "E055",
+      "path": "$.blocks[5].accion",
+      "quote": "calm focused expression looking straight ahead with quiet determination as ambient distractions fade into clean darkness",
+      "beat": "revelacion",
+      "kind": "visual_metadata",
+      "block_id": "B06"
+    },
+    {
+      "id": "E056",
+      "path": "$.blocks[5].lugar",
+      "quote": "minimalist dark studio with crisp turquoise edge lighting",
+      "beat": "revelacion",
+      "kind": "visual_metadata",
+      "block_id": "B06"
+    },
+    {
+      "id": "E057",
+      "path": "$.blocks[5].composicion_visual",
+      "quote": "primer plano sereno, encuadre limpio de alto impacto emocional",
+      "beat": "revelacion",
+      "kind": "visual_metadata",
+      "block_id": "B06"
+    },
+    {
+      "id": "E058",
+      "path": "$.blocks[5].personaje",
+      "quote": "EL_HOY",
+      "beat": "revelacion",
+      "kind": "visual_metadata",
+      "block_id": "B06"
+    },
+    {
+      "id": "E059",
+      "path": "$.blocks[6].narracion_exacta",
+      "quote": "Probalo hoy con un ajuste exacto de tres pasos que llamamos el Bloque Limpio. Primero: sacá el teléfono de tu campo visual antes de sentarte, en otra habitación o dentro de un cajón cerrado; si lo ves, tu cerebro sigue gastando atención en ignorarlo. Segundo: dejá una sola pestaña abierta y anotá en una hoja la única meta verificable de este tramo. Tercero: comprometete solo a doce minutos continuos sin cambiar de ventana. Al pasar la fricción inicial de los primeros minutos, la resistencia baja y el enfoque se sostiene.",
+      "beat": "protocolo",
+      "kind": "narration",
+      "block_id": "B07"
+    },
+    {
+      "id": "E060",
+      "path": "$.blocks[6].texto_pantalla",
+      "quote": "AJUSTE EN 3 PASOS",
+      "beat": "protocolo",
+      "kind": "screen",
+      "block_id": "B07"
+    },
+    {
+      "id": "E061",
+      "path": "$.blocks[6].objetivo_emocional",
+      "quote": "accion_practica_concreta",
+      "beat": "protocolo",
+      "kind": "visual_metadata",
+      "block_id": "B07"
+    },
+    {
+      "id": "E062",
+      "path": "$.blocks[6].accion",
+      "quote": "placing a smartphone face down inside a drawer far from the desk and opening a single clean notebook with calm precision",
+      "beat": "protocolo",
+      "kind": "visual_metadata",
+      "block_id": "B07"
+    },
+    {
+      "id": "E063",
+      "path": "$.blocks[6].lugar",
+      "quote": "clean sunlit minimalist workspace with clear desk and notebook",
+      "beat": "protocolo",
+      "kind": "visual_metadata",
+      "block_id": "B07"
+    },
+    {
+      "id": "E064",
+      "path": "$.blocks[6].composicion_visual",
+      "quote": "plano medio claro ideal para apoyar con tarjetas de pasos Remotion",
+      "beat": "protocolo",
+      "kind": "visual_metadata",
+      "block_id": "B07"
+    },
+    {
+      "id": "E065",
+      "path": "$.blocks[6].personaje",
+      "quote": "EL_HOY",
+      "beat": "protocolo",
+      "kind": "visual_metadata",
+      "block_id": "B07"
+    },
+    {
+      "id": "E066",
+      "path": "$.blocks[7].narracion_exacta",
+      "quote": "No necesitás cambiar tu vida entera esta tarde. Necesitás proteger un solo bloque limpio de doce minutos y cumplir tu propia palabra hasta el final. Tu concentración no desapareció: está esperando que limpies la mesa. Elegí una sola tarea hoy, alejá la pantalla y empezá ahora.",
+      "beat": "cierre",
+      "kind": "narration",
+      "block_id": "B08"
+    },
+    {
+      "id": "E067",
+      "path": "$.blocks[7].texto_pantalla",
+      "quote": "DOCE MINUTOS HOY",
+      "beat": "cierre",
+      "kind": "screen",
+      "block_id": "B08"
+    },
+    {
+      "id": "E068",
+      "path": "$.blocks[7].objetivo_emocional",
+      "quote": "cierre_memorable_y_determinacion",
+      "beat": "cierre",
+      "kind": "visual_metadata",
+      "block_id": "B08"
+    },
+    {
+      "id": "E069",
+      "path": "$.blocks[7].accion",
+      "quote": "calm confident slight nod looking directly at camera in serene clean lighting as the workspace feels open and ordered",
+      "beat": "cierre",
+      "kind": "visual_metadata",
+      "block_id": "B08"
+    },
+    {
+      "id": "E070",
+      "path": "$.blocks[7].lugar",
+      "quote": "minimalist Reinicia dark studio with subtle turquoise horizon glow",
+      "beat": "cierre",
+      "kind": "visual_metadata",
+      "block_id": "B08"
+    },
+    {
+      "id": "E071",
+      "path": "$.blocks[7].composicion_visual",
+      "quote": "encuadre equilibrado de cierre limpio",
+      "beat": "cierre",
+      "kind": "visual_metadata",
+      "block_id": "B08"
+    },
+    {
+      "id": "E072",
+      "path": "$.blocks[7].personaje",
+      "quote": "EL_HOY",
+      "beat": "cierre",
+      "kind": "visual_metadata",
+      "block_id": "B08"
+    }
+  ],
+  "narrative_relations": [
+    {
+      "type": "contrast",
+      "orientation": "left_vs_right",
+      "statement": "Te sentás decidido a terminar una tarea importante, pero antes de cumplir diez minutos tu mano ya desbloqueó el celular casi sin pensarlo.",
+      "evidence_ids": [
+        "E017"
+      ],
+      "status": "explicit_in_script",
+      "connector": "pero",
+      "negation_preserved": true
+    },
+    {
+      "type": "contrast",
+      "orientation": "left_vs_right",
+      "statement": "Pero a los siete minutos aparece una molestia mínima: una duda chica, un mensaje pendiente o simplemente el silencio de pensar.",
+      "evidence_ids": [
+        "E024"
+      ],
+      "status": "explicit_in_script",
+      "connector": "pero",
+      "negation_preserved": true
+    },
+    {
+      "type": "condition",
+      "orientation": "conditional_not_universal",
+      "statement": "Sin darte cuenta saltás a otra pestaña, revisás dos chats y volvés diez minutos después sintiendo la cabeza pesada, como si hubieras trabajado horas cuando apenas escribiste tres líneas.",
+      "evidence_ids": [
+        "E024"
+      ],
+      "status": "explicit_in_script",
+      "connector": "si",
+      "negation_preserved": true
+    },
+    {
+      "type": "mechanism",
+      "orientation": "stated_relation",
+      "statement": "Y esa salida te cuesta mucho más que treinta segundos.",
+      "evidence_ids": [
+        "E031"
+      ],
+      "status": "explicit_in_script",
+      "connector": "te cuesta",
+      "negation_preserved": true
+    },
+    {
+      "type": "condition",
+      "orientation": "conditional_not_universal",
+      "statement": "Cuando pasás de una tarea profunda a un estímulo rápido, tu foco no se traslada entero al instante.",
+      "evidence_ids": [
+        "E038"
+      ],
+      "status": "explicit_in_script",
+      "connector": "cuando",
+      "negation_preserved": true
+    },
+    {
+      "type": "condition",
+      "orientation": "conditional_not_universal",
+      "statement": "Si interrumpís tu bloque cada diez minutos, jamás llegás a la zona donde pensar se vuelve fluido y liviano.",
+      "evidence_ids": [
+        "E038"
+      ],
+      "status": "explicit_in_script",
+      "connector": "si",
+      "negation_preserved": true
+    },
+    {
+      "type": "consequence",
+      "orientation": "cause_then_effect",
+      "statement": "Por eso a la noche sentís una mezcla rara de cansancio extremo y frustración, como si hubieras corrido en el lugar sin moverte un metro.",
+      "evidence_ids": [
+        "E045"
+      ],
+      "status": "explicit_in_script",
+      "connector": "por eso",
+      "negation_preserved": true
+    },
+    {
+      "type": "condition",
+      "orientation": "conditional_not_universal",
+      "statement": "Por eso a la noche sentís una mezcla rara de cansancio extremo y frustración, como si hubieras corrido en el lugar sin moverte un metro.",
+      "evidence_ids": [
+        "E045"
+      ],
+      "status": "explicit_in_script",
+      "connector": "si",
+      "negation_preserved": true
+    },
+    {
+      "type": "condition",
+      "orientation": "conditional_not_universal",
+      "statement": "Cuando sacás la decisión del terreno emocional y la pasás al diseño del entorno, tu cerebro deja de pelear y empieza a entrar en ritmo casi solo.",
+      "evidence_ids": [
+        "E052"
+      ],
+      "status": "explicit_in_script",
+      "connector": "cuando",
+      "negation_preserved": true
+    },
+    {
+      "type": "condition",
+      "orientation": "conditional_not_universal",
+      "statement": "Primero: sacá el teléfono de tu campo visual antes de sentarte, en otra habitación o dentro de un cajón cerrado; si lo ves, tu cerebro sigue gastando atención en ignorarlo.",
+      "evidence_ids": [
+        "E059"
+      ],
+      "status": "explicit_in_script",
+      "connector": "si",
+      "negation_preserved": true
+    }
+  ],
+  "unknown_fields": [],
+  "method": "offline_extractive_narrative_rules",
+  "external_calls": 0,
+  "limitations": [
+    "Sin modelo semántico local: ironía, causalidad implícita y correferencias requieren revisión humana.",
+    "Respaldado por el guion no equivale a hecho científicamente validado."
+  ]
+}

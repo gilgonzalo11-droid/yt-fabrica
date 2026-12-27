@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "f13-render-operations-v1",
+  "type": "array",
+  "maxItems": 8,
+  "items": {
+    "oneOf": [
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "property",
+          "from",
+          "to",
+          "start_frame",
+          "end_frame",
+          "easing"
+        ],
+        "properties": {
+          "property": {
+            "const": "scale"
+          },
+          "from": {
+            "type": "number",
+            "minimum": 0.8,
+            "maximum": 1.3
+          },
+          "to": {
+            "type": "number",
+            "minimum": 0.8,
+            "maximum": 1.3
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "easing": {
+            "enum": [
+              "linear",
+              "ease_in_out",
+              "ease_out"
+            ]
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "property",
+          "from",
+          "to",
+          "start_frame",
+          "end_frame",
+          "easing"
+        ],
+        "properties": {
+          "property": {
+            "const": "translateX"
+          },
+          "from": {
+            "type": "number",
+            "minimum": -10,
+            "maximum": 10
+          },
+          "to": {
+            "type": "number",
+            "minimum": -10,
+            "maximum": 10
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "easing": {
+            "enum": [
+              "linear",
+              "ease_in_out",
+              "ease_out"
+            ]
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "property",
+          "from",
+          "to",
+          "start_frame",
+          "end_frame",
+          "easing"
+        ],
+        "properties": {
+          "property": {
+            "const": "translateY"
+          },
+          "from": {
+            "type": "number",
+            "minimum": -10,
+            "maximum": 10
+          },
+          "to": {
+            "type": "number",
+            "minimum": -10,
+            "maximum": 10
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "easing": {
+            "enum": [
+              "linear",
+              "ease_in_out",
+              "ease_out"
+            ]
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "property",
+          "from",
+          "to",
+          "start_frame",
+          "end_frame",
+          "easing"
+        ],
+        "properties": {
+          "property": {
+            "const": "rotate"
+          },
+          "from": {
+            "type": "number",
+            "minimum": -8,
+            "maximum": 8
+          },
+          "to": {
+            "type": "number",
+            "minimum": -8,
+            "maximum": 8
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "easing": {
+            "enum": [
+              "linear",
+              "ease_in_out",
+              "ease_out"
+            ]
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "property",
+          "from",
+          "to",
+          "start_frame",
+          "end_frame",
+          "easing"
+        ],
+        "properties": {
+          "property": {
+            "const": "opacity"
+          },
+          "from": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "to": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "easing": {
+            "enum": [
+              "linear",
+              "ease_in_out",
+              "ease_out"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

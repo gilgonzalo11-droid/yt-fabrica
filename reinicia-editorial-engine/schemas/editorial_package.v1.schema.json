@@ -1,0 +1,1050 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "REINICIA Editorial Package V1",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "metadata",
+    "target_duration",
+    "sources",
+    "packaging",
+    "continuity_ledger",
+    "spoken_narration",
+    "visual_direction",
+    "audio_direction",
+    "evaluations",
+    "readable_script"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "reinicia_editorial_package.v1"
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "episode_slug",
+        "tema",
+        "language",
+        "channel",
+        "created_at",
+        "generated_with",
+        "tool_capabilities"
+      ],
+      "properties": {
+        "episode_slug": {
+          "type": "string",
+          "minLength": 3
+        },
+        "tema": {
+          "type": "string",
+          "minLength": 5
+        },
+        "language": {
+          "const": "es-419"
+        },
+        "channel": {
+          "const": "REINICIA"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "generated_with": {
+          "type": "string"
+        },
+        "tool_capabilities": {
+          "type": "object",
+          "required": [
+            "web_search_used",
+            "python_validator_executed",
+            "limitations_declared"
+          ],
+          "properties": {
+            "web_search_used": {
+              "type": "boolean"
+            },
+            "python_validator_executed": {
+              "type": "boolean"
+            },
+            "limitations_declared": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "target_duration": {
+      "type": "object",
+      "required": [
+        "target_duration_min",
+        "voice_provider",
+        "calibrated_wpm",
+        "wpm_source",
+        "target_words",
+        "min_words",
+        "max_words",
+        "estimated_duration_sec"
+      ],
+      "properties": {
+        "target_duration_min": {
+          "type": "number",
+          "minimum": 8.0,
+          "maximum": 20.0
+        },
+        "voice_provider": {
+          "type": "string",
+          "enum": [
+            "edge-tts",
+            "kokoro-local",
+            "provisional"
+          ]
+        },
+        "calibrated_wpm": {
+          "type": "number",
+          "minimum": 100,
+          "maximum": 190
+        },
+        "wpm_source": {
+          "type": "string"
+        },
+        "target_words": {
+          "type": "integer",
+          "minimum": 800
+        },
+        "min_words": {
+          "type": "integer",
+          "minimum": 640
+        },
+        "max_words": {
+          "type": "integer",
+          "maximum": 4500
+        },
+        "estimated_duration_sec": {
+          "type": "number",
+          "minimum": 384.0,
+          "maximum": 1560.0
+        }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "required": [
+        "verified_sources",
+        "unverified_or_pending",
+        "audience_questions"
+      ],
+      "properties": {
+        "verified_sources": {
+          "type": "array"
+        },
+        "unverified_or_pending": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "audience_questions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "packaging": {
+      "type": "object",
+      "required": [
+        "selected_id",
+        "selection_reason",
+        "description",
+        "tags",
+        "candidates",
+        "hook_candidates",
+        "selected_hook_id"
+      ],
+      "properties": {
+        "selected_id": {
+          "type": "string",
+          "enum": [
+            "M1",
+            "M2",
+            "M3"
+          ]
+        },
+        "selection_reason": {
+          "type": "string",
+          "minLength": 10
+        },
+        "description": {
+          "type": "string",
+          "minLength": 20
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 3,
+          "maxItems": 20
+        },
+        "selected_hook_id": {
+          "type": "string"
+        },
+        "hook_candidates": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 10
+        },
+        "candidates": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title",
+              "text",
+              "concept",
+              "action",
+              "composition",
+              "emotion",
+              "characters",
+              "reason",
+              "evidence_ids",
+              "hypothesis"
+            ]
+          }
+        }
+      }
+    },
+    "continuity_ledger": {
+      "type": "object",
+      "required": [
+        "central_thesis",
+        "open_promises",
+        "resolved_promises",
+        "explained_concepts",
+        "characters_arc",
+        "visual_metaphors",
+        "pending_payoffs"
+      ]
+    },
+    "spoken_narration": {
+      "type": "object",
+      "required": [
+        "structure_name",
+        "narration_locked",
+        "narration_sha256",
+        "total_words",
+        "blocks"
+      ],
+      "properties": {
+        "structure_name": {
+          "type": "string"
+        },
+        "narration_locked": {
+          "const": true
+        },
+        "narration_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "total_words": {
+          "type": "integer",
+          "minimum": 800
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 60,
+          "items": {
+            "type": "object",
+            "required": [
+              "block_id",
+              "beat_type",
+              "personaje",
+              "narracion_exacta",
+              "proposito_narrativo",
+              "objetivo_emocional",
+              "texto_pantalla",
+              "transicion"
+            ]
+          }
+        }
+      }
+    },
+    "visual_direction": {
+      "type": "object",
+      "required": [
+        "style_id",
+        "timing_note",
+        "scenes"
+      ],
+      "properties": {
+        "style_id": {
+          "type": "string"
+        },
+        "timing_note": {
+          "type": "string"
+        },
+        "scenes": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 60,
+          "items": {
+            "type": "object",
+            "required": [
+              "block_id",
+              "narrative_unit",
+              "characters",
+              "component",
+              "engine",
+              "camera",
+              "transition",
+              "element_animation",
+              "screen_text",
+              "visual_concept",
+              "metaphor",
+              "properties"
+            ]
+          }
+        },
+        "sequences": {
+          "type": "array",
+          "maxItems": 60,
+          "description": "Secuencias opcionales de continuidad visual que agrupan múltiples unidades narrativas relacionadas.",
+          "items": {
+            "type": "object",
+            "required": [
+              "sequence_id",
+              "unit_ids",
+              "visual_arc"
+            ],
+            "properties": {
+              "sequence_id": {
+                "type": "string",
+                "minLength": 2
+              },
+              "unit_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 2
+              },
+              "metaphor": {
+                "type": "string"
+              },
+              "visual_arc": {
+                "type": "string",
+                "minLength": 5
+              }
+            }
+          }
+        },
+        "visual_units": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 240,
+          "description": "Dirección audiovisual semántica por unidades narrativas (compatible con v1). No incluir timestamps definitivos: F13 resuelve start/end desde el audio real y word_timestamps.",
+          "items": {
+            "type": "object",
+            "required": [
+              "unit_id",
+              "block_id",
+              "narration_fragment",
+              "narrative_intent",
+              "concept",
+              "emotion",
+              "component",
+              "properties",
+              "screen_text",
+              "visual_action",
+              "camera",
+              "transition",
+              "continuity_with_prev",
+              "emphasis",
+              "sfx",
+              "alternatives"
+            ],
+            "properties": {
+              "unit_id": {
+                "type": "string",
+                "minLength": 2
+              },
+              "block_id": {
+                "type": "string",
+                "minLength": 2
+              },
+              "narration_fragment": {
+                "type": "string",
+                "minLength": 4
+              },
+              "narrative_intent": {
+                "type": "string",
+                "minLength": 3
+              },
+              "narrative_unit": {
+                "type": "string",
+                "enum": [
+                  "HOOK",
+                  "CONTEXTO",
+                  "PROBLEMA",
+                  "EXPLICACION",
+                  "CONTRASTE",
+                  "METAFORA",
+                  "DESCUBRIMIENTO",
+                  "CONSECUENCIA",
+                  "RESOLUCION",
+                  "PAYOFF"
+                ]
+              },
+              "concept": {
+                "type": "string",
+                "minLength": 3
+              },
+              "emotion": {
+                "type": "string",
+                "minLength": 2
+              },
+              "component": {
+                "type": "string",
+                "minLength": 3
+              },
+              "properties": {
+                "type": "object"
+              },
+              "screen_text": {
+                "type": "string"
+              },
+              "visual_action": {
+                "type": "string",
+                "minLength": 3
+              },
+              "visual_evolution": {
+                "type": "string"
+              },
+              "camera": {
+                "type": "string",
+                "enum": [
+                  "static",
+                  "push_in",
+                  "pull_out",
+                  "pan_left",
+                  "pan_right",
+                  "zoom_pulse",
+                  "handheld_subtle"
+                ]
+              },
+              "transition": {
+                "type": "string",
+                "minLength": 2
+              },
+              "continuity_with_prev": {
+                "type": "string"
+              },
+              "emphasis": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "static",
+                      "low",
+                      "medium",
+                      "high",
+                      "peak"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "level": {
+                        "type": "string",
+                        "enum": [
+                          "static",
+                          "low",
+                          "medium",
+                          "high",
+                          "peak"
+                        ]
+                      },
+                      "word": {
+                        "type": "string"
+                      },
+                      "subtext": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                ]
+              },
+              "sfx": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "maxItems": 4
+                  }
+                ]
+              },
+              "alternatives": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 4
+              },
+              "characters": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "EL_AHORA",
+                    "EL_MANANA",
+                    "EL_HOY"
+                  ]
+                },
+                "minItems": 1,
+                "maxItems": 3
+              },
+              "engine": {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "remotion",
+                  "hyperframes"
+                ]
+              },
+              "element_animation": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "fade",
+                  "raise",
+                  "mask"
+                ]
+              },
+              "shot": {
+                "type": "string"
+              },
+              "composition": {
+                "type": "string"
+              },
+              "metaphor": {
+                "type": "string"
+              },
+              "sequence_id": {
+                "type": "string"
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "start_sec"
+                  ]
+                },
+                {
+                  "required": [
+                    "end_sec"
+                  ]
+                },
+                {
+                  "required": [
+                    "start_ms"
+                  ]
+                },
+                {
+                  "required": [
+                    "end_ms"
+                  ]
+                },
+                {
+                  "required": [
+                    "duration_sec"
+                  ]
+                },
+                {
+                  "required": [
+                    "start_frame"
+                  ]
+                },
+                {
+                  "required": [
+                    "end_frame"
+                  ]
+                },
+                {
+                  "required": [
+                    "duration_frames"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "units": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 600,
+          "description": "Ordered literal fragments covering each referenced block, without final timestamps. Uncovered blocks retain legacy scenes.",
+          "items": {
+            "type": "object",
+            "required": [
+              "action",
+              "alternatives",
+              "block_id",
+              "camera",
+              "component",
+              "continuity",
+              "emotion",
+              "emphasis",
+              "evolution",
+              "narration",
+              "narrative_unit",
+              "properties",
+              "purpose",
+              "screen_text",
+              "sfx",
+              "transition",
+              "unit_id",
+              "visual_concept"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "narrative_unit": {
+                "enum": [
+                  "HOOK",
+                  "CONTEXTO",
+                  "PROBLEMA",
+                  "EXPLICACION",
+                  "CONTRASTE",
+                  "METAFORA",
+                  "DESCUBRIMIENTO",
+                  "CONSECUENCIA",
+                  "RESOLUCION",
+                  "PAYOFF"
+                ]
+              },
+              "camera": {
+                "enum": [
+                  "static",
+                  "push_in",
+                  "pull_out",
+                  "pan_left",
+                  "pan_right",
+                  "zoom_pulse",
+                  "handheld_subtle"
+                ]
+              },
+              "visual_concept": {
+                "type": "string"
+              },
+              "unit_id": {
+                "type": "string"
+              },
+              "component": {
+                "enum": [
+                  "AnimatedClock",
+                  "AnimatedCurveGauge",
+                  "AnimatedGlobe",
+                  "BalanceScaleViz",
+                  "BioBatteryPulseCard",
+                  "BlueprintStepLayout",
+                  "BrainVisualization",
+                  "CardCarousel3D",
+                  "ChalkboardSketchCard",
+                  "ChapterChecklistCard",
+                  "CheatSheetSummaryCard",
+                  "ChecklistTerminalCard",
+                  "ComicPanelsCard",
+                  "CoverDepthTitle",
+                  "CrowdSimulation",
+                  "DailyTimelineCard",
+                  "Day16HoursBarCard",
+                  "DistributionCurve",
+                  "DominoChainViz",
+                  "EnergyBudgetBars",
+                  "FlashRecapCard",
+                  "FlipMythCard",
+                  "ForkPathViz",
+                  "FreezeFrameAnnotation",
+                  "FrostedGlassCard",
+                  "HabitLoopEscapeViz",
+                  "IconGrid100Card",
+                  "InfiniteMindWall",
+                  "InternalChatUI",
+                  "IsometricBentoWall",
+                  "KineticPunchline",
+                  "LineChart",
+                  "LiveDopamineLedger",
+                  "LiveReframingCard",
+                  "LockedCardsDeckCard",
+                  "Matrix2x2Card",
+                  "MementoMoriDotsCard",
+                  "MentalNoiseDistortion",
+                  "MentalSliderControl",
+                  "MiroPostItBoard",
+                  "MythStrikethrough",
+                  "NeuroToggleSwitch",
+                  "NotificationCascadeCard",
+                  "OdometerMetricCard",
+                  "OnionLayersZoomCard",
+                  "OrbitalConceptHub",
+                  "OutroEndScreen",
+                  "OverTheShoulderHUD",
+                  "PaperHighlightCard",
+                  "ProgressStairs",
+                  "QuickQuizCard",
+                  "RadarSkillsCard",
+                  "RadialProgress",
+                  "RedactedDossierCard",
+                  "SceneBeforeAfter",
+                  "SceneCharacterDialogue",
+                  "SceneComparison",
+                  "SceneExplanation",
+                  "SceneImpact",
+                  "SceneInfographic",
+                  "SceneKineticTitle",
+                  "SceneMetaphor",
+                  "SceneNarrative",
+                  "SceneQuote",
+                  "SceneResolution",
+                  "SceneTimeline",
+                  "ScrambleRevealCard",
+                  "SearchAndTimerCard",
+                  "SplitShadowMetaphor",
+                  "SplitTypography",
+                  "SpotlightCharacter",
+                  "StreakHeatmapCard",
+                  "StudyPaper3D",
+                  "SwarmToLaserViz",
+                  "ThoughtLoop",
+                  "TopoJourneyMap",
+                  "WalkingCharacter",
+                  "XRayLoupeCard",
+                  "YoutubeCommentCard"
+                ]
+              },
+              "action": {
+                "type": "string"
+              },
+              "emotion": {
+                "type": "string"
+              },
+              "purpose": {
+                "type": "string"
+              },
+              "transition": {
+                "enum": [
+                  "cut",
+                  "none",
+                  "fade",
+                  "dissolve",
+                  "slide",
+                  "wipe",
+                  "push",
+                  "zoom",
+                  "cross_zoom",
+                  "zoom_blur",
+                  "blur_slide",
+                  "film_burn",
+                  "light_leak",
+                  "whip_pan",
+                  "impact_cut",
+                  "iris",
+                  "mask_reveal",
+                  "match_cut",
+                  "flip",
+                  "clockWipe"
+                ]
+              },
+              "block_id": {
+                "type": "string"
+              },
+              "narration": {
+                "type": "string"
+              },
+              "evolution": {
+                "type": "string"
+              },
+              "screen_text": {
+                "type": "string"
+              },
+              "properties": {
+                "type": "object"
+              },
+              "continuity": {
+                "type": "object",
+                "required": [
+                  "from_unit",
+                  "relationship"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "from_unit": {
+                    "type": "string"
+                  },
+                  "relationship": {
+                    "type": "string"
+                  }
+                }
+              },
+              "emphasis": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "anchor",
+                    "text"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "anchor": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "sfx": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "asset",
+                    "anchor",
+                    "purpose"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "asset": {
+                      "type": "string"
+                    },
+                    "anchor": {
+                      "type": "string"
+                    },
+                    "purpose": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "alternatives": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "component",
+                    "properties",
+                    "reason"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "component": {
+                      "enum": [
+                        "AnimatedClock",
+                        "AnimatedCurveGauge",
+                        "AnimatedGlobe",
+                        "BalanceScaleViz",
+                        "BioBatteryPulseCard",
+                        "BlueprintStepLayout",
+                        "BrainVisualization",
+                        "CardCarousel3D",
+                        "ChalkboardSketchCard",
+                        "ChapterChecklistCard",
+                        "CheatSheetSummaryCard",
+                        "ChecklistTerminalCard",
+                        "ComicPanelsCard",
+                        "CoverDepthTitle",
+                        "CrowdSimulation",
+                        "DailyTimelineCard",
+                        "Day16HoursBarCard",
+                        "DistributionCurve",
+                        "DominoChainViz",
+                        "EnergyBudgetBars",
+                        "FlashRecapCard",
+                        "FlipMythCard",
+                        "ForkPathViz",
+                        "FreezeFrameAnnotation",
+                        "FrostedGlassCard",
+                        "HabitLoopEscapeViz",
+                        "IconGrid100Card",
+                        "InfiniteMindWall",
+                        "InternalChatUI",
+                        "IsometricBentoWall",
+                        "KineticPunchline",
+                        "LineChart",
+                        "LiveDopamineLedger",
+                        "LiveReframingCard",
+                        "LockedCardsDeckCard",
+                        "Matrix2x2Card",
+                        "MementoMoriDotsCard",
+                        "MentalNoiseDistortion",
+                        "MentalSliderControl",
+                        "MiroPostItBoard",
+                        "MythStrikethrough",
+                        "NeuroToggleSwitch",
+                        "NotificationCascadeCard",
+                        "OdometerMetricCard",
+                        "OnionLayersZoomCard",
+                        "OrbitalConceptHub",
+                        "OutroEndScreen",
+                        "OverTheShoulderHUD",
+                        "PaperHighlightCard",
+                        "ProgressStairs",
+                        "QuickQuizCard",
+                        "RadarSkillsCard",
+                        "RadialProgress",
+                        "RedactedDossierCard",
+                        "SceneBeforeAfter",
+                        "SceneCharacterDialogue",
+                        "SceneComparison",
+                        "SceneExplanation",
+                        "SceneImpact",
+                        "SceneInfographic",
+                        "SceneKineticTitle",
+                        "SceneMetaphor",
+                        "SceneNarrative",
+                        "SceneQuote",
+                        "SceneResolution",
+                        "SceneTimeline",
+                        "ScrambleRevealCard",
+                        "SearchAndTimerCard",
+                        "SplitShadowMetaphor",
+                        "SplitTypography",
+                        "SpotlightCharacter",
+                        "StreakHeatmapCard",
+                        "StudyPaper3D",
+                        "SwarmToLaserViz",
+                        "ThoughtLoop",
+                        "TopoJourneyMap",
+                        "WalkingCharacter",
+                        "XRayLoupeCard",
+                        "YoutubeCommentCard"
+                      ]
+                    },
+                    "properties": {
+                      "type": "object"
+                    },
+                    "reason": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "characters": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "EL_AHORA",
+                    "EL_MANANA",
+                    "EL_HOY"
+                  ]
+                }
+              },
+              "shot": {
+                "type": "string"
+              },
+              "composition": {
+                "type": "string"
+              },
+              "element_animation": {
+                "enum": [
+                  "none",
+                  "fade",
+                  "raise",
+                  "mask"
+                ]
+              },
+              "engine": {
+                "enum": [
+                  "auto",
+                  "remotion",
+                  "hyperframes"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "audio_direction": {
+      "type": "object",
+      "required": [
+        "voice_provider",
+        "timing_is_provisional_until_f13_tts",
+        "music_acts",
+        "cues"
+      ],
+      "properties": {
+        "voice_provider": {
+          "type": "string"
+        },
+        "timing_is_provisional_until_f13_tts": {
+          "const": true
+        },
+        "music_acts": {
+          "type": "object"
+        },
+        "cues": {
+          "type": "array"
+        }
+      }
+    },
+    "evaluations": {
+      "type": "object",
+      "required": [
+        "rubric_version",
+        "total_score",
+        "target_score",
+        "approved",
+        "critical_defects",
+        "criteria_scores",
+        "revision_rounds"
+      ],
+      "properties": {
+        "rubric_version": {
+          "type": "integer"
+        },
+        "total_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "target_score": {
+          "type": "number"
+        },
+        "approved": {
+          "type": "boolean"
+        },
+        "critical_defects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "criteria_scores": {
+          "type": "object"
+        },
+        "revision_rounds": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        }
+      }
+    },
+    "readable_script": {
+      "type": "string",
+      "minLength": 200
+    }
+  }
+}

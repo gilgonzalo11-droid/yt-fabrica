@@ -1,0 +1,22 @@
+{
+  "language": "es",
+  "regions": ["AR", "ES", "MX"],
+  "minSubs": 1000,
+  "maxSubs": 100000,
+  "minDur": 480,
+  "maxDur": 1200,
+  "windowDays": 30,
+  "vphDays": 14,
+  "minBreakout": 3,
+  "minChannels": 3,
+  "quotaLimit": 8000,
+  "seeds": [
+    "cómo dejar de procrastinar",
+    "cómo tener disciplina",
+    "cómo crear hábitos",
+    "dopamina",
+    "cómo mejorar la concentración",
+    "cambiar tu identidad",
+    "constancia y esfuerzo"
+  ]
+}

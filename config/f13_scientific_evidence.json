@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "id": "10.1037/0033-2909.133.1.65",
+      "doi": "10.1037/0033-2909.133.1.65",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17201571/",
+      "title": "The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure",
+      "authors": "Piers Steel",
+      "published_at": "2007-01",
+      "method": "Meta-analysis",
+      "topics": ["procrastinacion", "perfeccionismo"],
+      "provider": "PubMed",
+      "reviewed_at": "2026-11-25",
+      "scope": "Predictores asociados a la procrastinación, entre ellos aversión a la tarea y autoeficacia.",
+      "limitations": "Los resultados correlacionales no validan un mecanismo cerebral individual ni un ejercicio con un plazo específico."
+    },
+    {
+      "id": "10.3390/ijerph17145099",
+      "doi": "10.3390/ijerph17145099",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32679730/",
+      "title": "Multidimensional Models of Perfectionism and Procrastination: Seeking Determinants of Both",
+      "authors": "Allison P Sederlund, Lawrence R Burns, William Rogers",
+      "published_at": "2020-07-15",
+      "method": "Observational study",
+      "topics": ["perfeccionismo", "procrastinacion"],
+      "provider": "PubMed",
+      "reviewed_at": "2026-11-25",
+      "scope": "Asociaciones entre dimensiones de perfeccionismo y procrastinación en 206 estudiantes universitarios.",
+      "limitations": "Muestra de conveniencia. El estudio no demuestra causalidad ni explica qué ocurre en el cerebro al empezar un borrador."
+    }
+  ],
+  "reviewed_claims": []
+}

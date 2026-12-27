@@ -1,0 +1,146 @@
+{
+  "schema_version": 3,
+  "fecha": "2026-12-01T19:55:52.888750",
+  "duration": "medium",
+  "days": 30,
+  "nicho": "Estoicismo, Disciplina, Hábitos y Psicología",
+  "keywords": [
+    "Por qué confundís estar ocupado con ser productivo"
+  ],
+  "keywords_nicho": [
+    {
+      "keyword": "Por qué confundís estar ocupado con ser productivo"
+    }
+  ],
+  "proveedor": "YouTube Autocomplete API + yt-dlp",
+  "fallback_activo": true,
+  "fallback_motivo": "YouTube API HTTP 400: activando fallback gratuito.",
+  "youtube_api_configurada": true,
+  "total_outliers": 2,
+  "resultados": [
+    {
+      "video_id": "bT5zVA3D8sM",
+      "title": "Oblígate a no cambiar de ACTIVIDAD para sentirte ocupado | Brian tracy español",
+      "url": "https://www.youtube.com/watch?v=bT5zVA3D8sM",
+      "channel": "Mente de Alto Nivel",
+      "canal": "Mente de Alto Nivel",
+      "keyword": "Por qué confundís estar ocupado con ser productivo",
+      "views": 105,
+      "likes": 3,
+      "subscribers": 108,
+      "duration_sec": 988,
+      "dias": 29.2,
+      "days_since_published": 29.2,
+      "ratio": 0.97,
+      "outlier_ratio": 0.97,
+      "views_per_day": 3.6,
+      "views_por_hora": 0.15,
+      "fuente": "yt-dlp Fallback"
+    },
+    {
+      "video_id": "qJY4Ec8b2hk",
+      "title": "5 Errores de Productividad que Cometen casi Todos y Cuestan Años de Vida",
+      "url": "https://www.youtube.com/watch?v=qJY4Ec8b2hk",
+      "channel": "Mente Productiva",
+      "canal": "Mente Productiva",
+      "keyword": "Por qué confundís estar ocupado con ser productivo",
+      "views": 23,
+      "likes": 1,
+      "subscribers": 76,
+      "duration_sec": 612,
+      "dias": 159.2,
+      "days_since_published": 159.2,
+      "ratio": 0.3,
+      "outlier_ratio": 0.3,
+      "views_per_day": 0.1,
+      "views_por_hora": 0.01,
+      "fuente": "yt-dlp Fallback"
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "bT5zVA3D8sM",
+      "title": "Oblígate a no cambiar de ACTIVIDAD para sentirte ocupado | Brian tracy español",
+      "url": "https://www.youtube.com/watch?v=bT5zVA3D8sM",
+      "channel": "Mente de Alto Nivel",
+      "canal": "Mente de Alto Nivel",
+      "keyword": "Por qué confundís estar ocupado con ser productivo",
+      "views": 105,
+      "likes": 3,
+      "subscribers": 108,
+      "duration_sec": 988,
+      "dias": 29.2,
+      "days_since_published": 29.2,
+      "ratio": 0.97,
+      "outlier_ratio": 0.97,
+      "views_per_day": 3.6,
+      "views_por_hora": 0.15,
+      "fuente": "yt-dlp Fallback"
+    },
+    {
+      "video_id": "qJY4Ec8b2hk",
+      "title": "5 Errores de Productividad que Cometen casi Todos y Cuestan Años de Vida",
+      "url": "https://www.youtube.com/watch?v=qJY4Ec8b2hk",
+      "channel": "Mente Productiva",
+      "canal": "Mente Productiva",
+      "keyword": "Por qué confundís estar ocupado con ser productivo",
+      "views": 23,
+      "likes": 1,
+      "subscribers": 76,
+      "duration_sec": 612,
+      "dias": 159.2,
+      "days_since_published": 159.2,
+      "ratio": 0.3,
+      "outlier_ratio": 0.3,
+      "views_per_day": 0.1,
+      "views_por_hora": 0.01,
+      "fuente": "yt-dlp Fallback"
+    }
+  ],
+  "radar_velocidad": [
+    {
+      "video_id": "bT5zVA3D8sM",
+      "title": "Oblígate a no cambiar de ACTIVIDAD para sentirte ocupado | Brian tracy español",
+      "url": "https://www.youtube.com/watch?v=bT5zVA3D8sM",
+      "channel": "Mente de Alto Nivel",
+      "canal": "Mente de Alto Nivel",
+      "keyword": "Por qué confundís estar ocupado con ser productivo",
+      "views": 105,
+      "likes": 3,
+      "subscribers": 108,
+      "duration_sec": 988,
+      "dias": 29.2,
+      "days_since_published": 29.2,
+      "ratio": 0.97,
+      "outlier_ratio": 0.97,
+      "views_per_day": 3.6,
+      "views_por_hora": 0.15,
+      "fuente": "yt-dlp Fallback"
+    },
+    {
+      "video_id": "qJY4Ec8b2hk",
+      "title": "5 Errores de Productividad que Cometen casi Todos y Cuestan Años de Vida",
+      "url": "https://www.youtube.com/watch?v=qJY4Ec8b2hk",
+      "channel": "Mente Productiva",
+      "canal": "Mente Productiva",
+      "keyword": "Por qué confundís estar ocupado con ser productivo",
+      "views": 23,
+      "likes": 1,
+      "subscribers": 76,
+      "duration_sec": 612,
+      "dias": 159.2,
+      "days_since_published": 159.2,
+      "ratio": 0.3,
+      "outlier_ratio": 0.3,
+      "views_per_day": 0.1,
+      "views_por_hora": 0.01,
+      "fuente": "yt-dlp Fallback"
+    }
+  ],
+  "autocomplete_trends": {
+    "Por qué confundís estar ocupado con ser productivo": [
+      "estar ocupado y ser productivo",
+      "dejar de postergar las cosas"
+    ]
+  }
+}

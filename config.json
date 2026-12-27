@@ -1,0 +1,50 @@
+{
+  "nicho": "Reinicia (@ReiniciaHoy): disciplina real, fitness y transformación física, mentalidad inquebrantable, estoicismo práctico, hábitos diarios y experiencias personales para salir del estancamiento, en español rioplatense",
+  "enfoque_default": "experiencias",
+  "minutos": 10,
+  "target_duration_min": 4.0,
+  "editorial_scoring_weights": {
+    "evidencia_disponible": 0.18,
+    "potencial_narrativo": 0.22,
+    "potencial_visual": 0.18,
+    "baja_saturacion": 0.18,
+    "angulo_diferencial": 0.14,
+    "viabilidad_produccion": 0.1
+  },
+  "max_seguidores": 50000,
+  "dias": 30,
+  "min_duracion": 180,
+  "queries": [
+    "cómo construir disciplina real todos los días",
+    "mentalidad inquebrantable estoicismo práctica",
+    "cómo salir del estancamiento personal",
+    "hábitos que cambian tu día a día",
+    "disciplina en el gimnasio y transformación física",
+    "por qué abandonamos nuestros objetivos"
+  ],
+  "estilo": "ilustración 3D animada cinematográfica, luz dramática, 16:9, sin texto en la imagen",
+  "personajes": {
+    "P1": "describe aquí el personaje 1 (edad, ropa, rasgos fijos)",
+    "P2": "describe aquí el personaje 2",
+    "P3": "describe aquí el personaje 3"
+  },
+  "palabras_por_minuto": 150,
+  "voice_engine": "gemini-tts",
+  "gemini_voice": "Fenrir",
+  "gemini_style": "estoico_grave",
+  "edge_voice": "es-US-AlonsoNeural",
+  "edge_rate": "-2%",
+  "render_engine": "remotion",
+  "remotion_mode": "master",
+  "flow_extension_dir": "C:/Users/Usuario/OneDrive/Desktop/veo-automation-extension",
+  "flow_download_dir": "C:/Users/Usuario/Downloads",
+  "pilares": [
+    "Disciplina",
+    "Fitness",
+    "Mentalidad y Estoicismo",
+    "Hábitos",
+    "Reinicio Personal"
+  ],
+  "extension_api_url": "",
+  "auto_orchestrator": true
+}

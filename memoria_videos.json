@@ -1,0 +1,2207 @@
+{
+  "schema_version": 2,
+  "videos": {
+    "hist_0000_apego_evitativo_la_trampa_de_tu": {
+      "id": "hist_0000_apego_evitativo_la_trampa_de_tu",
+      "titulo_ganador": "Apego evitativo: la trampa de tu propio cerebro",
+      "tema": "Apego evitativo: la trampa de tu propio cerebro",
+      "pilar": "-",
+      "angulo": "Neurociencia del Apego: De la evitación por trauma a la conexión consciente",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-19 20:23:13",
+      "updated_at": "2026-11-19 20:23:13"
+    },
+    "hist_0001_la_trampa_de_la_voluntad": {
+      "id": "hist_0001_la_trampa_de_la_voluntad",
+      "titulo_ganador": "La trampa de la voluntad",
+      "tema": "La trampa de la voluntad",
+      "pilar": "-",
+      "angulo": "El mito de la fuerza de voluntad en la productividad",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-19 20:23:15",
+      "updated_at": "2026-11-19 20:23:15"
+    },
+    "hist_0002_por_qu_sos_productivo_a_las_2_am": {
+      "id": "hist_0002_por_qu_sos_productivo_a_las_2_am",
+      "titulo_ganador": "Por qué sos productivo a las 2 AM y un inútil a las 8 AM",
+      "tema": "Por qué sos productivo a las 2 AM y un inútil a las 8 AM",
+      "pilar": "-",
+      "angulo": "El engaño del entusiasmo nocturno y la parálisis matutina",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-19 20:55:01",
+      "updated_at": "2026-11-19 20:55:01"
+    },
+    "hist_0004_la_trampa_de_la_memoria_operativ": {
+      "id": "hist_0004_la_trampa_de_la_memoria_operativ",
+      "titulo_ganador": "La trampa de la memoria operativa: por qué tu cerebro te miente de noche",
+      "tema": "La trampa de la memoria operativa: por qué tu cerebro te miente de noche",
+      "pilar": "-",
+      "angulo": "El engaño del entusiasmo nocturno: la trampa de la memoria operativa",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-19 23:10:34",
+      "updated_at": "2026-11-19 23:10:34"
+    },
+    "hist_0005_qu_pasa_en_tu_cerebro_con_enga_o": {
+      "id": "hist_0005_qu_pasa_en_tu_cerebro_con_enga_o",
+      "titulo_ganador": "Qué pasa en tu cerebro con engaño entusiasmo nocturno en 15 minutos",
+      "tema": "Qué pasa en tu cerebro con engaño entusiasmo nocturno en 15 minutos",
+      "pilar": "-",
+      "angulo": "El engaño del entusiasmo nocturno: la trampa de la memoria operativa",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-19 23:10:39",
+      "updated_at": "2026-11-19 23:10:39"
+    },
+    "hist_0005_la_trampa_mental_que_te_hace_tra": {
+      "id": "hist_0005_la_trampa_mental_que_te_hace_tra",
+      "titulo_ganador": "La trampa mental que te hace trabajar de madrugada",
+      "tema": "La trampa mental que te hace trabajar de madrugada",
+      "pilar": "-",
+      "angulo": "El engaño del entusiasmo nocturno: la trampa de la memoria operativa",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-20 00:55:59",
+      "updated_at": "2026-11-20 00:55:59"
+    },
+    "hist_0007_la_trampa_del_hype_por_qu_gta_vi": {
+      "id": "hist_0007_la_trampa_del_hype_por_qu_gta_vi",
+      "titulo_ganador": "La trampa del hype: Por qué GTA VI te frena",
+      "tema": "La trampa del hype: Por qué GTA VI te frena",
+      "pilar": "-",
+      "angulo": "La trampa de GTA VI: Por qué tu cerebro prefiere el hype a tu progreso real",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-20 14:54:56",
+      "updated_at": "2026-11-20 14:54:56"
+    },
+    "hist_0007_la_trampa_de_gta_vi_por_qu_tu_ce": {
+      "id": "hist_0007_la_trampa_de_gta_vi_por_qu_tu_ce",
+      "titulo_ganador": "La trampa de GTA VI: Por qué tu cerebro prefiere el hype al progreso",
+      "tema": "La trampa de GTA VI: Por qué tu cerebro prefiere el hype al progreso",
+      "pilar": "-",
+      "angulo": "La trampa de GTA VI: Por qué tu cerebro prefiere el hype a tu progreso real",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-20 21:16:39",
+      "updated_at": "2026-11-20 21:16:39"
+    },
+    "hist_0008_30_d_as_para_resetear_tu_persona": {
+      "id": "hist_0008_30_d_as_para_resetear_tu_persona",
+      "titulo_ganador": "30 días para resetear tu personalidad",
+      "tema": "30 días para resetear tu personalidad",
+      "pilar": "-",
+      "angulo": "El Protocolo Sombra: Convertirte en alguien nuevo en 30 días",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-20 22:19:38",
+      "updated_at": "2026-11-20 22:19:38"
+    },
+    "hist_0009_el_experimento_de_disciplina_de": {
+      "id": "hist_0009_el_experimento_de_disciplina_de",
+      "titulo_ganador": "El experimento de disciplina de 30 días que te transforma",
+      "tema": "El experimento de disciplina de 30 días que te transforma",
+      "pilar": "-",
+      "angulo": "Cómo ser irreconocible en 30 días como Batman",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-20 23:22:23",
+      "updated_at": "2026-11-20 23:22:23"
+    },
+    "hist_0012_reinicia_tu_configuraci_n_el_sec": {
+      "id": "hist_0012_reinicia_tu_configuraci_n_el_sec",
+      "titulo_ganador": "Reinicia tu configuración: El secreto japonés de sustitución neuronal que nadie te dice",
+      "tema": "Reinicia tu configuración: El secreto japonés de sustitución neuronal que nadie te dice",
+      "pilar": "-",
+      "angulo": "Reinicia tu Configuración: El Protocolo Japonés de Sustitución Neuronal.",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-21 16:07:15",
+      "updated_at": "2026-11-21 16:07:15"
+    },
+    "hist_0010_el_protocolo_de_batman_tu_versi": {
+      "id": "hist_0010_el_protocolo_de_batman_tu_versi",
+      "titulo_ganador": "El protocolo de Batman: tu versión irreconocible en 30 días",
+      "tema": "El protocolo de Batman: tu versión irreconocible en 30 días",
+      "pilar": "-",
+      "angulo": "Cómo ser irreconocible en 30 días como Batman",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-21 16:07:20",
+      "updated_at": "2026-11-21 16:07:20"
+    },
+    "hist_0012_hackeando_el_sistema_de_recompen": {
+      "id": "hist_0012_hackeando_el_sistema_de_recompen",
+      "titulo_ganador": "Hackeando el Sistema de Recompensa: El Método Zen para domar a EL_MANANA.",
+      "tema": "Hackeando el Sistema de Recompensa: El Método Zen para domar a EL_MANANA.",
+      "pilar": "-",
+      "angulo": "Un caso ilustrativo (caso compuesto, no real) de un monotributista de 34 años que posterga sistemáticamente el cierre de sus balances y el entrenamiento nocturno usando la coartada del merecimiento, mostrando cómo el Método Zen y la pausa de tres segundos desarman el piloto automático de EL_MANANA s",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-21 16:37:17",
+      "updated_at": "2026-11-21 16:37:17"
+    },
+    "20261121_163516_hackeando_el_sistema_de_recompensa_el_m": {
+      "id": "20261121_163516_hackeando_el_sistema_de_recompensa_el_m",
+      "titulo_ganador": "Hackeando tu Sistema de Recompensa: Cómo usar el Método Zen contra EL_MANANA",
+      "tema": "Hackeando el Sistema de Recompensa: El Método Zen para domar a EL_MANANA.",
+      "pilar": "Disciplina",
+      "angulo": "Un caso ilustrativo (caso compuesto, no real) de un monotributista de 34 años que posterga sistemáticamente el cierre de sus balances y el entrenamiento nocturno usando la coartada del merecimiento, mostrando cómo el Método Zen y la pausa de tres segundos desarman el piloto automático de EL_MANANA s",
+      "palabras": 2992,
+      "duracion_min": 19.9,
+      "completado": false,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-11-21 16:37:17",
+      "updated_at": "2026-11-21 16:37:17"
+    },
+    "20261121_164801_el_m_todo_japon_s_para_dejar_los_malos_h": {
+      "id": "20261121_164801_el_m_todo_japon_s_para_dejar_los_malos_h",
+      "titulo_ganador": "El Método Japonés para Dejar los Malos Hábitos y Adicciones en 30 Días",
+      "tema": "El Método Japonés para Dejar los Malos Hábitos y Adicciones",
+      "pilar": "Disciplina",
+      "angulo": "Dejar de culparte por el fracaso y aplicar un método de 'surfear el impulso' basado en la biología cerebral para eliminar adicciones sin lucha interna.",
+      "palabras": 2093,
+      "duracion_min": 14.0,
+      "completado": false,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-11-21 16:49:17",
+      "updated_at": "2026-11-21 16:49:17"
+    },
+    "hist_0015_malos_h_bitos_por_qu_el_m_todo_j": {
+      "id": "hist_0015_malos_h_bitos_por_qu_el_m_todo_j",
+      "titulo_ganador": "Malos hábitos: Por qué el método japonés es tu única salida",
+      "tema": "Malos hábitos: Por qué el método japonés es tu única salida",
+      "pilar": "-",
+      "angulo": "El Método Japonés para Dejar los Malos Hábitos y Adicciones",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-22 01:43:26",
+      "updated_at": "2026-11-22 01:43:26"
+    },
+    "20261123_154209_por_quen_en_las_noches_queres_cambiar_tu_v": {
+      "id": "20261123_154209_por_quen_en_las_noches_queres_cambiar_tu_v",
+      "titulo_ganador": "Por qué fallás en por quen en las noches queres cambiar tu vida por co (y el sistema simple)",
+      "tema": "por quen en las noches queres cambiar tu vida por completo pero en la mañana eso desaparece",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 544,
+      "duracion_min": 2.94,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-11-23 18:54:42",
+      "updated_at": "2026-11-23 18:54:42"
+    },
+    "20261124_181325_por_qu_ya_no_pod_s_concentrarte_m_s_de_die": {
+      "id": "20261124_181325_por_qu_ya_no_pod_s_concentrarte_m_s_de_die",
+      "titulo_ganador": "Por qué ya no podés concentrarte más de 10 minutos (y cómo frenarlo)",
+      "tema": "Por qué ya no podés concentrarte más de diez minutos (y el ajuste exacto que reinicia tu enfoque)",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 606,
+      "duracion_min": 4.0,
+      "completado": true,
+      "descargado": true,
+      "archivado": true,
+      "no_tocar": true,
+      "youtube_draft": null,
+      "created_at": "2026-11-24 19:12:02",
+      "updated_at": "2026-11-25 13:41:48",
+      "descargado_en": "2026-11-24 19:21:24",
+      "archivado_en": "2026-11-25 13:41:48"
+    },
+    "hist_0018_por_qu_cuesta_ya_no_pod_s_concen": {
+      "id": "hist_0018_por_qu_cuesta_ya_no_pod_s_concen",
+      "titulo_ganador": "Por qué cuesta ya no podés concentrarte más de diez (el sistema",
+      "tema": "Por qué cuesta ya no podés concentrarte más de diez (el sistema",
+      "pilar": "-",
+      "angulo": "Por qué ya no podés concentrarte más de diez minutos (y el ajuste exacto que reinicia tu enfoque)",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-24 19:14:18",
+      "updated_at": "2026-11-24 19:14:18"
+    },
+    "hist_0019_por_qu_ya_no_pod_s_concentrarte": {
+      "id": "hist_0019_por_qu_ya_no_pod_s_concentrarte",
+      "titulo_ganador": "Por qué ya no podés concentrarte más de 10 minutos (y cómo frenarlo)",
+      "tema": "Por qué ya no podés concentrarte más de 10 minutos (y cómo frenarlo)",
+      "pilar": "-",
+      "angulo": "Por qué ya no podés concentrarte más de diez minutos (y el ajuste exacto que reinicia tu enfoque)",
+      "completado": true,
+      "descargado": true,
+      "archivado": false,
+      "no_tocar": true,
+      "created_at": "2026-11-24 19:55:17",
+      "updated_at": "2026-11-24 19:55:17"
+    },
+    "20261127_115836_por_qu_te_cuesta_olvidar_a_alguien": {
+      "id": "20261127_115836_por_qu_te_cuesta_olvidar_a_alguien",
+      "titulo_ganador": "Por qué te cuesta olvidar a alguien (y cómo frenarlo)",
+      "tema": "Por qué te cuesta olvidar a alguien.",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 251,
+      "duracion_min": 2.0,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-11-27 16:49:03",
+      "updated_at": "2026-11-27 16:50:30"
+    },
+    "20261128_004340_el_amor_de_ella": {
+      "id": "20261128_004340_el_amor_de_ella",
+      "titulo_ganador": "Por qué cuesta EL AMOR DE ELLA (el sistema real)",
+      "tema": "EL AMOR DE ELLA",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 525,
+      "duracion_min": 3.0,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-11-28 15:23:10",
+      "updated_at": "2026-11-28 15:24:29"
+    },
+    "20261130_130809_concentraci_n_c_mo_dejar_una_nota_para_ret": {
+      "id": "20261130_130809_concentraci_n_c_mo_dejar_una_nota_para_ret",
+      "titulo_ganador": "Cómo retomar una tarea sin perder la concentración",
+      "tema": "Concentración: cómo dejar una nota para retomar una tarea",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 120,
+      "duracion_min": 1.0,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-11-30 22:32:15",
+      "updated_at": "2026-12-01 13:18:05"
+    },
+    "f13_pilot_b_9min_nota_de_rescate": {
+      "id": "f13_pilot_b_9min_nota_de_rescate",
+      "titulo_ganador": "Una nota para retomar tu tarea sin empezar de cero",
+      "tema": "Cómo preparar una nota de rescate útil antes de interrumpir una tarea",
+      "pilar": "-",
+      "angulo": "",
+      "palabras": 1076,
+      "duracion_min": 9.0,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-12-01 13:18:05",
+      "updated_at": "2026-12-01 13:18:05"
+    },
+    "f13_q60_nota_de_rescate": {
+      "id": "f13_q60_nota_de_rescate",
+      "titulo_ganador": "f13_q60_nota_de_rescate",
+      "tema": "f13_q60_nota_de_rescate",
+      "pilar": "-",
+      "angulo": "",
+      "palabras": 0,
+      "duracion_min": 0.0,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-12-01 14:18:21",
+      "updated_at": "2026-12-01 14:18:21"
+    },
+    "f13_q60_v2_nota_de_rescate": {
+      "id": "f13_q60_v2_nota_de_rescate",
+      "titulo_ganador": "f13_q60_v2_nota_de_rescate",
+      "tema": "f13_q60_v2_nota_de_rescate",
+      "pilar": "-",
+      "angulo": "",
+      "palabras": 0,
+      "duracion_min": 0.0,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-12-01 18:38:25",
+      "updated_at": "2026-12-01 18:38:25"
+    },
+    "f13_a180_ocupado_vs_productivo": {
+      "id": "f13_a180_ocupado_vs_productivo",
+      "titulo_ganador": "Por qué estar ocupado no es ser productivo",
+      "tema": "f13_a180_ocupado_vs_productivo",
+      "pilar": "-",
+      "angulo": "",
+      "palabras": 0,
+      "duracion_min": 0.0,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-12-01 20:28:35",
+      "updated_at": "2026-12-01 20:33:42"
+    },
+    "f13_ext_20261202_132039_el_amor_de_ella_mente_buscando": {
+      "id": "f13_ext_20261202_132039_el_amor_de_ella_mente_buscando",
+      "titulo_ganador": "Por qué tu mente sigue buscando a quien ya se fue (y no es amor)",
+      "tema": "El amor de ella. Por qué tu mente sigue buscando a alguien que ya no está.",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 1668,
+      "duracion_min": 10.25,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-12-02 14:35:49",
+      "updated_at": "2026-12-02 14:35:49"
+    },
+    "f13_ext_20261202_155728_el_amor_de_ella_mente_buscando": {
+      "id": "f13_ext_20261202_155728_el_amor_de_ella_mente_buscando",
+      "titulo_ganador": "Por qué tu mente sigue buscando a quien ya se fue (y no es amor)",
+      "tema": "El amor de ella. Por qué tu mente sigue buscando a alguien que ya no está.",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 1668,
+      "duracion_min": 10.25,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-12-02 16:53:53",
+      "updated_at": "2026-12-02 16:53:53"
+    },
+    "f13_ext_20261202_232714_guion_externo_c5ecce4144": {
+      "id": "f13_ext_20261202_232714_guion_externo_c5ecce4144",
+      "titulo_ganador": "Por qué abandonás todo a los 7 días",
+      "tema": "Guion externo",
+      "pilar": "Disciplina",
+      "angulo": "",
+      "palabras": 1859,
+      "duracion_min": 11.42,
+      "completado": true,
+      "descargado": false,
+      "archivado": false,
+      "no_tocar": false,
+      "youtube_draft": null,
+      "created_at": "2026-12-03 01:17:06",
+      "updated_at": "2026-12-03 01:56:05"
+    }
+  },
+  "updated_at": "2026-12-03 01:56:05",
+  "editorial_memory": [
+    {
+      "ts": "2026-11-24 18:13:25",
+      "kind": "investigacion",
+      "title": "Descubrimiento (3 vídeos, 0 outliers · caché_local)",
+      "provenance": "fuente_externa",
+      "source": "tendencias.json (caché verificada)",
+      "project_id": "20261124_181325_por_qu_ya_no_pod_s_concentrarte_m_s_de_die",
+      "payload": {
+        "source": "tendencias.json (caché verificada)",
+        "data_mode": "caché_local",
+        "fetched_at": "18:00:51",
+        "data_age_hours": 0.21,
+        "confidence_level": "media",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-24 18:13:25",
+      "kind": "idea",
+      "title": "Por qué ya no podés concentrarte más de diez minutos (y el ajuste exacto que reinicia tu enfoque)",
+      "provenance": "hipotesis_ia",
+      "source": "local-deterministic-engine",
+      "project_id": "20261124_181325_por_qu_ya_no_pod_s_concentrarte_m_s_de_die",
+      "payload": {
+        "score_editorial": 81.3,
+        "score_p13": 92.2,
+        "promesa": "Entender por qué tu atención se quiebra antes de los diez minutos y aplicar un ajuste práctico de entorno y primer bloque para recuperar foco real hoy mismo.",
+        "generation_source": "local_deterministic_fallback",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-25 13:23:26",
+      "kind": "investigacion",
+      "title": "Descubrimiento (3 vídeos, 0 outliers · caché_local)",
+      "provenance": "fuente_externa",
+      "source": "tendencias.json (caché verificada)",
+      "project_id": "20261125_132325_como_tener_un_glow_up",
+      "payload": {
+        "source": "tendencias.json (caché verificada)",
+        "data_mode": "caché_local",
+        "fetched_at": "13:22:15",
+        "data_age_hours": 0.02,
+        "confidence_level": "media",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-25 13:25:02",
+      "kind": "idea",
+      "title": "Los 10 segundos exactos donde perdés la batalla con como tener un glow up",
+      "provenance": "hipotesis_ia",
+      "source": "local-deterministic-engine",
+      "project_id": "20261125_132325_como_tener_un_glow_up",
+      "payload": {
+        "score_editorial": 81.7,
+        "score_p13": 79.7,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan como tener un glow up para cambiar el resultado de toda tu jornada.",
+        "generation_source": "local_deterministic_fallback",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-25 13:27:41",
+      "kind": "idea",
+      "title": "La tríada temporal del cambio de identidad",
+      "provenance": "hipotesis_ia",
+      "source": "gemini-flash-direct",
+      "project_id": "20261125_132325_como_tener_un_glow_up",
+      "payload": {
+        "score_editorial": 77.9,
+        "score_p13": 83.6,
+        "promesa": "Un sistema de 3 dimensiones para que tu 'Yo del Futuro' herede un cuerpo y una mente que no tenga que reparar.",
+        "generation_source": "ai_model",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-25 13:39:39",
+      "kind": "investigacion",
+      "title": "Descubrimiento (3 vídeos, 0 outliers · caché_local)",
+      "provenance": "fuente_externa",
+      "source": "tendencias.json (caché verificada)",
+      "project_id": "20261125_133938_como_tener_un_glow_up",
+      "payload": {
+        "source": "tendencias.json (caché verificada)",
+        "data_mode": "caché_local",
+        "fetched_at": "13:22:15",
+        "data_age_hours": 0.29,
+        "confidence_level": "media",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-25 13:44:06",
+      "kind": "idea",
+      "title": "Los 10 segundos exactos donde perdés la batalla con como tener un glow up",
+      "provenance": "hipotesis_ia",
+      "source": "local-deterministic-engine",
+      "project_id": "20261125_133938_como_tener_un_glow_up",
+      "payload": {
+        "score_editorial": 46.7,
+        "score_p13": 45.2,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan como tener un glow up para cambiar el resultado de toda tu jornada.",
+        "generation_source": "local_deterministic_fallback",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-25 17:14:20",
+      "kind": "investigacion",
+      "title": "Descubrimiento (3 vídeos, 0 outliers · caché_local)",
+      "provenance": "fuente_externa",
+      "source": "tendencias.json (caché verificada)",
+      "project_id": "episodio",
+      "payload": {
+        "source": "tendencias.json (caché verificada)",
+        "data_mode": "caché_local",
+        "fetched_at": "17:07:04",
+        "data_age_hours": 0.12,
+        "confidence_level": "media",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-25 17:14:20",
+      "kind": "idea",
+      "title": "Los 10 segundos exactos donde perdés la batalla con El costo de revisar mensajes durante un trabajo que requiere atenci?n",
+      "provenance": "hipotesis_ia",
+      "source": "local-deterministic-engine",
+      "project_id": "episodio",
+      "payload": {
+        "score_editorial": 81.7,
+        "score_p13": 80.9,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan El costo de revisar mensajes durante un trabajo que requiere atenci?n para cambiar el resultado de toda tu jornada.",
+        "generation_source": "local_deterministic_fallback",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-25 22:27:56",
+      "kind": "investigacion",
+      "title": "Descubrimiento (57 vídeos, 0 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "tendencias.py (en vivo · 48 vídeos) + vidiq_mcp.py (10 vídeos)",
+      "project_id": "20261125_222748_el_amor_de_ella",
+      "payload": {
+        "source": "tendencias.py (en vivo · 48 vídeos) + vidiq_mcp.py (10 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-25 22:27:50",
+        "data_age_hours": 0.0,
+        "confidence_level": "alta",
+        "saturated_terms": [
+          "amor",
+          "ella",
+          "película",
+          "verdadero",
+          "español",
+          "esta",
+          "vivo",
+          "pero",
+          "completa",
+          "años"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-25 23:49:07",
+      "kind": "idea",
+      "title": "EL AMOR DE ELLA",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261125_222748_el_amor_de_ella",
+      "payload": {
+        "score_editorial": 75.7,
+        "score_p13": 76.8,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan EL AMOR DE ELLA para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-26 00:12:24",
+      "kind": "investigacion",
+      "title": "Descubrimiento (10 vídeos, 0 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "vidiq_mcp.py (10 vídeos)",
+      "project_id": "20261126_001213_el_amor_de_ella",
+      "payload": {
+        "source": "vidiq_mcp.py (10 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-26 00:12:13",
+        "data_age_hours": 0.0,
+        "confidence_level": "media",
+        "saturated_terms": [
+          "amor",
+          "ella",
+          "capítulo"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-26 00:12:25",
+      "kind": "idea",
+      "title": "EL AMOR DE ELLA",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261126_001213_el_amor_de_ella",
+      "payload": {
+        "score_editorial": 40.7,
+        "score_p13": 41.2,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan EL AMOR DE ELLA para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-26 23:01:32",
+      "kind": "investigacion",
+      "title": "Descubrimiento (2 vídeos, 1 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (1 vídeos)",
+      "project_id": "20261126_230054_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (1 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-26 23:00:54",
+        "data_age_hours": 0.0,
+        "confidence_level": "baja",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-26 23:01:33",
+      "kind": "idea",
+      "title": "Por qué te cuesta olvidar a alguien.",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261126_230054_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "score_editorial": 81.7,
+        "score_p13": 83.7,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan Por qué te cuesta olvidar a alguien. para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-27 01:53:04",
+      "kind": "investigacion",
+      "title": "Descubrimiento (2 vídeos, 1 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (1 vídeos)",
+      "project_id": "20261127_015223_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (1 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-27 01:52:25",
+        "data_age_hours": 0.0,
+        "confidence_level": "baja",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-27 01:53:06",
+      "kind": "idea",
+      "title": "Por qué te cuesta olvidar a alguien.",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261127_015223_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "score_editorial": 46.7,
+        "score_p13": 47.6,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan Por qué te cuesta olvidar a alguien. para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-27 01:53:12",
+      "kind": "f13_qa",
+      "title": "Rechazo de control de calidad",
+      "provenance": "resultado_verificado",
+      "source": "supervisor_orquestador",
+      "project_id": "20261123_154209_por_quen_en_las_noches_queres_cambiar_tu_v",
+      "payload": {
+        "attempt": 1,
+        "trigger_stage": "control_calidad",
+        "return_to_stage": "preproduccion",
+        "reason": "Duración final insuficiente frente al objetivo: Duración insuficiente: 2.94 min (176.7s) frente al objetivo de 10.00 min (29%, mínimo exigido 80%).; 3 clips inconsistentes o corruptos respecto al storyboard.; Integridad de versión (audio): ",
+        "diagnosis": {
+          "ok": false,
+          "provider": "none",
+          "advice": "OpenCode informó un límite para la cuota gratuita del proveedor. Se espera su restablecimiento."
+        },
+        "scene_ids": []
+      }
+    },
+    {
+      "ts": "2026-11-27 11:50:20",
+      "kind": "investigacion",
+      "title": "Descubrimiento (3 vídeos, 1 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (2 vídeos)",
+      "project_id": "20261127_114958_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (2 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-27 11:49:58",
+        "data_age_hours": 0.0,
+        "confidence_level": "media",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-27 11:50:21",
+      "kind": "idea",
+      "title": "Por qué te cuesta olvidar a alguien.",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261127_114958_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "score_editorial": 46.7,
+        "score_p13": 49.8,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan Por qué te cuesta olvidar a alguien. para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-27 11:55:33",
+      "kind": "investigacion",
+      "title": "Descubrimiento (3 vídeos, 1 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (2 vídeos)",
+      "project_id": "20261127_115504_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (2 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-27 11:55:05",
+        "data_age_hours": 0.0,
+        "confidence_level": "media",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-27 11:55:34",
+      "kind": "idea",
+      "title": "Por qué te cuesta olvidar a alguien.",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261127_115504_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "score_editorial": 46.7,
+        "score_p13": 48.2,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan Por qué te cuesta olvidar a alguien. para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-27 11:59:00",
+      "kind": "investigacion",
+      "title": "Descubrimiento (3 vídeos, 1 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (2 vídeos)",
+      "project_id": "20261127_115836_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "source": "radar.py (en vivo · 1 vídeos) + vidiq_mcp.py (2 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-27 11:58:38",
+        "data_age_hours": 0.0,
+        "confidence_level": "media",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-27 11:59:00",
+      "kind": "idea",
+      "title": "Por qué te cuesta olvidar a alguien.",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261127_115836_por_qu_te_cuesta_olvidar_a_alguien",
+      "payload": {
+        "score_editorial": 46.7,
+        "score_p13": 48.2,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan Por qué te cuesta olvidar a alguien. para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-28 00:44:34",
+      "kind": "investigacion",
+      "title": "Descubrimiento (10 vídeos, 0 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "vidiq_mcp.py (10 vídeos)",
+      "project_id": "20261128_004340_el_amor_de_ella",
+      "payload": {
+        "source": "vidiq_mcp.py (10 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-11-28 00:43:41",
+        "data_age_hours": 0.0,
+        "confidence_level": "media",
+        "saturated_terms": [
+          "ella",
+          "amor"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-28 00:44:34",
+      "kind": "idea",
+      "title": "EL AMOR DE ELLA",
+      "provenance": "usuario",
+      "source": "local-deterministic-engine",
+      "project_id": "20261128_004340_el_amor_de_ella",
+      "payload": {
+        "score_editorial": 40.7,
+        "score_p13": 41.2,
+        "promesa": "Aprender a intervenir los 10 segundos exactos que disparan EL AMOR DE ELLA para cambiar el resultado de toda tu jornada.",
+        "generation_source": "user_topic_local_selection",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-11-30 13:08:30",
+      "kind": "investigacion",
+      "title": "Descubrimiento (1 vídeos, 1 outliers · caché_local)",
+      "provenance": "fuente_externa",
+      "source": "tendencias.json (caché verificada)",
+      "project_id": "20261130_130809_concentraci_n_c_mo_dejar_una_nota_para_ret",
+      "payload": {
+        "source": "tendencias.json (caché verificada)",
+        "data_mode": "caché_local",
+        "fetched_at": "01:43:12",
+        "data_age_hours": 35.42,
+        "confidence_level": "baja",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-11-30 13:21:16",
+      "kind": "idea",
+      "title": "Concentración: cómo dejar una nota para retomar una tarea",
+      "provenance": "hipotesis_ia",
+      "source": "gemini-flash-direct",
+      "project_id": "20261130_130809_concentraci_n_c_mo_dejar_una_nota_para_ret",
+      "payload": {
+        "score_editorial": 70.7,
+        "score_p13": 77.6,
+        "promesa": "Retomar cualquier tarea en menos de treinta segundos sin perder la concentración previa.",
+        "generation_source": "ai_model",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    },
+    {
+      "ts": "2026-12-01 19:56:47",
+      "kind": "investigacion",
+      "title": "Descubrimiento (2 vídeos, 0 outliers · en_vivo)",
+      "provenance": "fuente_externa",
+      "source": "radar.py (en vivo · 2 vídeos)",
+      "project_id": "f13_a180_ocupado_vs_productivo",
+      "payload": {
+        "source": "radar.py (en vivo · 2 vídeos)",
+        "data_mode": "en_vivo",
+        "fetched_at": "2026-12-01 19:55:43",
+        "data_age_hours": 0.0,
+        "confidence_level": "baja",
+        "saturated_terms": []
+      }
+    },
+    {
+      "ts": "2026-12-01 19:56:51",
+      "kind": "idea",
+      "title": "Por qué confundís estar ocupado con ser productivo",
+      "provenance": "hipotesis_ia",
+      "source": "gemini-flash-direct",
+      "project_id": "f13_a180_ocupado_vs_productivo",
+      "payload": {
+        "score_editorial": 69.9,
+        "score_p13": 76.4,
+        "promesa": "Entender por qué cambiar de tarea todo el día te agota sin acercarte a tus metas, y cómo parar.",
+        "generation_source": "ai_model",
+        "analytics_evidence_ids": [
+          "OwkFXgZ_xD0",
+          "YtAGq7p9ocA",
+          "vPYmI5qHKs4"
+        ]
+      }
+    }
+  ],
+  "learning_conclusions": [
+    {
+      "ts": "2026-11-23 02:55:23",
+      "kind": "aprendizaje",
+      "title": "Aprendizaje Analítico (10 vídeos largos)",
+      "provenance": "resultado_verificado",
+      "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+      "project_id": "reinicia_e2e_v7ef_ff0",
+      "payload": {
+        "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+        "patterns_count": 4,
+        "recommendations": {
+          "nuevos_temas": "Explorar ángulos derivados de los 4 temas sobre mediana sin repetir títulos previos.",
+          "hooks": "Revisar los primeros 15 segundos y reforzar contraste inmediato en frame 0 (se detectaron vídeos con retención < 25%).",
+          "duraciones": "Mantener enfoque 3–5 min (referencia observada en vídeos sobre mediana: 6.3 min)",
+          "estructuras": "Alternar estructuras narrativas (historia_contraste, mito_descubrimiento, escalera_habitos) evitando monotonía.",
+          "estilos_visuales": "Mantener cortes cada 5–8s en 3D con identidad canónica del Trío y placas Dark Mode solo tras 0:15.",
+          "titulos": "Comparar 3 opciones con palabra clave al inicio y promesa concreta sin clickbait.",
+          "miniaturas": "Probar variantes de <= 3 palabras con alto contraste; validar con datos reales de CTR cuando estén disponibles."
+        },
+        "causation_warning": "Advertencia metodológica: los patrones observados son correlaciones históricas en la muestra disponible y NO demuestran causalidad directa."
+      }
+    },
+    {
+      "ts": "2026-11-23 03:17:54",
+      "kind": "aprendizaje",
+      "title": "Aprendizaje Analítico (10 vídeos largos)",
+      "provenance": "resultado_verificado",
+      "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+      "project_id": "reinicia_e2e_705s1d76",
+      "payload": {
+        "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+        "patterns_count": 4,
+        "recommendations": {
+          "nuevos_temas": "Explorar ángulos derivados de los 4 temas sobre mediana sin repetir títulos previos.",
+          "hooks": "Revisar los primeros 15 segundos y reforzar contraste inmediato en frame 0 (se detectaron vídeos con retención < 25%).",
+          "duraciones": "Mantener enfoque 3–5 min (referencia observada en vídeos sobre mediana: 6.3 min)",
+          "estructuras": "Alternar estructuras narrativas (historia_contraste, mito_descubrimiento, escalera_habitos) evitando monotonía.",
+          "estilos_visuales": "Mantener cortes cada 5–8s en 3D con identidad canónica del Trío y placas Dark Mode solo tras 0:15.",
+          "titulos": "Comparar 3 opciones con palabra clave al inicio y promesa concreta sin clickbait.",
+          "miniaturas": "Probar variantes de <= 3 palabras con alto contraste; validar con datos reales de CTR cuando estén disponibles."
+        },
+        "causation_warning": "Advertencia metodológica: los patrones observados son correlaciones históricas en la muestra disponible y NO demuestran causalidad directa."
+      }
+    },
+    {
+      "ts": "2026-11-23 11:46:16",
+      "kind": "aprendizaje",
+      "title": "Aprendizaje Analítico (10 vídeos largos)",
+      "provenance": "resultado_verificado",
+      "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+      "project_id": "reinicia_e2e_axa5cire",
+      "payload": {
+        "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+        "patterns_count": 4,
+        "recommendations": {
+          "nuevos_temas": "Explorar ángulos derivados de los 4 temas sobre mediana sin repetir títulos previos.",
+          "hooks": "Revisar los primeros 15 segundos y reforzar contraste inmediato en frame 0 (se detectaron vídeos con retención < 25%).",
+          "duraciones": "Mantener enfoque 3–5 min (referencia observada en vídeos sobre mediana: 6.3 min)",
+          "estructuras": "Alternar estructuras narrativas (historia_contraste, mito_descubrimiento, escalera_habitos) evitando monotonía.",
+          "estilos_visuales": "Mantener cortes cada 5–8s en 3D con identidad canónica del Trío y placas Dark Mode solo tras 0:15.",
+          "titulos": "Comparar 3 opciones con palabra clave al inicio y promesa concreta sin clickbait.",
+          "miniaturas": "Probar variantes de <= 3 palabras con alto contraste; validar con datos reales de CTR cuando estén disponibles."
+        },
+        "causation_warning": "Advertencia metodológica: los patrones observados son correlaciones históricas en la muestra disponible y NO demuestran causalidad directa."
+      }
+    },
+    {
+      "ts": "2026-11-23 14:32:37",
+      "kind": "aprendizaje",
+      "title": "Aprendizaje Analítico (10 vídeos largos)",
+      "provenance": "resultado_verificado",
+      "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+      "project_id": "expediente_e2e_closure",
+      "payload": {
+        "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+        "patterns_count": 4,
+        "recommendations": {
+          "nuevos_temas": "Explorar ángulos derivados de los 4 temas sobre mediana sin repetir títulos previos.",
+          "hooks": "Revisar los primeros 15 segundos y reforzar contraste inmediato en frame 0 (se detectaron vídeos con retención < 25%).",
+          "duraciones": "Mantener enfoque 3–5 min (referencia observada en vídeos sobre mediana: 6.3 min)",
+          "estructuras": "Alternar estructuras narrativas (historia_contraste, mito_descubrimiento, escalera_habitos) evitando monotonía.",
+          "estilos_visuales": "Mantener cortes cada 5–8s en 3D con identidad canónica del Trío y placas Dark Mode solo tras 0:15.",
+          "titulos": "Comparar 3 opciones con palabra clave al inicio y promesa concreta sin clickbait.",
+          "miniaturas": "Probar variantes de <= 3 palabras con alto contraste; validar con datos reales de CTR cuando estén disponibles."
+        },
+        "causation_warning": "Advertencia metodológica: los patrones observados son correlaciones históricas en la muestra disponible y NO demuestran causalidad directa."
+      }
+    },
+    {
+      "ts": "2026-11-23 14:32:58",
+      "kind": "aprendizaje",
+      "title": "Aprendizaje Analítico (10 vídeos largos)",
+      "provenance": "resultado_verificado",
+      "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+      "project_id": "reinicia_e2e_qvlmig2z",
+      "payload": {
+        "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+        "patterns_count": 4,
+        "recommendations": {
+          "nuevos_temas": "Explorar ángulos derivados de los 4 temas sobre mediana sin repetir títulos previos.",
+          "hooks": "Revisar los primeros 15 segundos y reforzar contraste inmediato en frame 0 (se detectaron vídeos con retención < 25%).",
+          "duraciones": "Mantener enfoque 3–5 min (referencia observada en vídeos sobre mediana: 6.3 min)",
+          "estructuras": "Alternar estructuras narrativas (historia_contraste, mito_descubrimiento, escalera_habitos) evitando monotonía.",
+          "estilos_visuales": "Mantener cortes cada 5–8s en 3D con identidad canónica del Trío y placas Dark Mode solo tras 0:15.",
+          "titulos": "Comparar 3 opciones con palabra clave al inicio y promesa concreta sin clickbait.",
+          "miniaturas": "Probar variantes de <= 3 palabras con alto contraste; validar con datos reales de CTR cuando estén disponibles."
+        },
+        "causation_warning": "Advertencia metodológica: los patrones observados son correlaciones históricas en la muestra disponible y NO demuestran causalidad directa."
+      }
+    },
+    {
+      "ts": "2026-11-23 14:34:54",
+      "kind": "aprendizaje",
+      "title": "Aprendizaje Analítico (10 vídeos largos)",
+      "provenance": "resultado_verificado",
+      "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+      "project_id": "reinicia_e2e_h_ttfhfi",
+      "payload": {
+        "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+        "patterns_count": 4,
+        "recommendations": {
+          "nuevos_temas": "Explorar ángulos derivados de los 4 temas sobre mediana sin repetir títulos previos.",
+          "hooks": "Revisar los primeros 15 segundos y reforzar contraste inmediato en frame 0 (se detectaron vídeos con retención < 25%).",
+          "duraciones": "Mantener enfoque 3–5 min (referencia observada en vídeos sobre mediana: 6.3 min)",
+          "estructuras": "Alternar estructuras narrativas (historia_contraste, mito_descubrimiento, escalera_habitos) evitando monotonía.",
+          "estilos_visuales": "Mantener cortes cada 5–8s en 3D con identidad canónica del Trío y placas Dark Mode solo tras 0:15.",
+          "titulos": "Comparar 3 opciones con palabra clave al inicio y promesa concreta sin clickbait.",
+          "miniaturas": "Probar variantes de <= 3 palabras con alto contraste; validar con datos reales de CTR cuando estén disponibles."
+        },
+        "causation_warning": "Advertencia metodológica: los patrones observados son correlaciones históricas en la muestra disponible y NO demuestran causalidad directa."
+      }
+    },
+    {
+      "ts": "2026-11-23 18:09:39",
+      "kind": "aprendizaje",
+      "title": "Aprendizaje Analítico (10 vídeos largos)",
+      "provenance": "resultado_verificado",
+      "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+      "project_id": "reinicia_e2e_i40pjmz5",
+      "payload": {
+        "source": "work/channel_studio_28d.json (caché OAuth verificada)",
+        "patterns_count": 4,
+        "recommendations": {
+          "nuevos_temas": "Explorar ángulos derivados de los 4 temas sobre mediana sin repetir títulos previos.",
+          "hooks": "Revisar los primeros 15 segundos y reforzar contraste inmediato en frame 0 (se detectaron vídeos con retención < 25%).",
+          "duraciones": "Mantener enfoque 3–5 min (referencia observada en vídeos sobre mediana: 6.3 min)",
+          "estructuras": "Alternar estructuras narrativas (historia_contraste, mito_descubrimiento, escalera_habitos) evitando monotonía.",
+          "estilos_visuales": "Mantener cortes cada 5–8s en 3D con identidad canónica del Trío y placas Dark Mode solo tras 0:15.",
+          "titulos": "Comparar 3 opciones con palabra clave al inicio y promesa concreta sin clickbait.",
+          "miniaturas": "Probar variantes de <= 3 palabras con alto contraste; validar con datos reales de CTR cuando estén disponibles."
+        },
+        "causation_warning": "Advertencia metodológica: los patrones observados son correlaciones históricas en la muestra disponible y NO demuestran causalidad directa."
+      }
+    }
+  ],
+  "production_diagnostics": [
+    {
+      "ts": "2026-11-27 23:29:16",
+      "project_id": "20261127_115836_por_qu_te_cuesta_olvidar_a_alguien",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "minimal_documental",
+      "render_time_sec": null,
+      "narrative_defects": [
+        "B03 vacías tus mañanas en vez de vaciás"
+      ],
+      "unfulfilled_promises": [
+        "B07 anunció una sola pregunta incómoda sin pregunta explícita"
+      ],
+      "subtitle_errors": [
+        "No No @ 13.87s y en en @ 48.67s",
+        "6 presets mezclados",
+        "monosílabos inflados en pausas"
+      ],
+      "composition_failures": [
+        "SC_003 SceneBeforeAfter prefijos truncados duplicados"
+      ],
+      "voice_discontinuities": [
+        "Salto +6.5 dB y tempo B03->B04 @ 38.78s"
+      ],
+      "visual_repetitions": [
+        "SC_001/SC_002 apertura estática y SC_007 freno hidráulico en imagen plana 11.7s"
+      ],
+      "generative_components": [],
+      "successful_repairs": [
+        "narrative_promise_ledger",
+        "semantic_cards",
+        "exclusive_word_ownership",
+        "vocal_continuity_sheet_and_rms_leveling",
+        "f13_sound_design_default_on",
+        "cinematographic_closing_tail_1_6s"
+      ],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-11-30 19:07:56",
+      "project_id": "20261130_130809_concentraci_n_c_mo_dejar_una_nota_para_ret",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "01_dark_motion_graphics",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "AnimatedClock": 1,
+        "LiveReframingCard": 1,
+        "BlueprintStepLayout": 1,
+        "SceneResolution": 1,
+        "OutroEndScreen": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "AnimatedClock",
+          "camera": "static",
+          "transition": "none"
+        },
+        {
+          "component": "LiveReframingCard",
+          "camera": "static",
+          "transition": "none"
+        },
+        {
+          "component": "BlueprintStepLayout",
+          "camera": "static",
+          "transition": "none"
+        },
+        {
+          "component": "SceneResolution",
+          "camera": "static",
+          "transition": "none"
+        },
+        {
+          "component": "OutroEndScreen",
+          "camera": "static",
+          "transition": "fade"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-01 11:24:15",
+      "project_id": "f13_pilot_b_9min_nota_de_rescate",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "01_dark_motion_graphics",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "SceneNarrative": 2,
+        "BlueprintStepLayout": 2,
+        "SceneComparison": 2,
+        "SceneExplanation": 1,
+        "OutroEndScreen": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "SceneNarrative",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "BlueprintStepLayout",
+          "camera": "pan_right",
+          "transition": "none"
+        },
+        {
+          "component": "SceneComparison",
+          "camera": "static",
+          "transition": "dissolve"
+        },
+        {
+          "component": "SceneExplanation",
+          "camera": "pan_left",
+          "transition": "whip_pan"
+        },
+        {
+          "component": "SceneNarrative",
+          "camera": "pull_out",
+          "transition": "fade"
+        },
+        {
+          "component": "BlueprintStepLayout",
+          "camera": "static",
+          "transition": "none"
+        },
+        {
+          "component": "SceneComparison",
+          "camera": "pan_right",
+          "transition": "blur_slide"
+        },
+        {
+          "component": "OutroEndScreen",
+          "camera": "push_in",
+          "transition": "fade"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-01 15:41:10",
+      "project_id": "f13_q60_v2_nota_de_rescate",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "01_reinicia_cinematic",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "NotificationCascadeCard": 1,
+        "MentalNoiseDistortion": 1,
+        "SpotlightCharacter": 2,
+        "SearchAndTimerCard": 1,
+        "ThoughtLoop": 1,
+        "LiveReframingCard": 1,
+        "BioBatteryPulseCard": 1,
+        "ScrambleRevealCard": 1,
+        "PaperHighlightCard": 1,
+        "ChecklistTerminalCard": 1,
+        "FlipMythCard": 1,
+        "NeuroToggleSwitch": 1,
+        "SwarmToLaserViz": 1,
+        "KineticPunchline": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "NotificationCascadeCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "MentalNoiseDistortion",
+          "camera": "push_in",
+          "transition": "fade"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "pull_out",
+          "transition": "fade"
+        },
+        {
+          "component": "SearchAndTimerCard",
+          "camera": "pan_left",
+          "transition": "slide"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "push_in",
+          "transition": "fade"
+        },
+        {
+          "component": "LiveReframingCard",
+          "camera": "push_in",
+          "transition": "wipe"
+        },
+        {
+          "component": "BioBatteryPulseCard",
+          "camera": "pan_right",
+          "transition": "fade"
+        },
+        {
+          "component": "ScrambleRevealCard",
+          "camera": "push_in",
+          "transition": "fade"
+        },
+        {
+          "component": "PaperHighlightCard",
+          "camera": "push_in",
+          "transition": "mask_reveal"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "pan_left",
+          "transition": "fade"
+        },
+        {
+          "component": "ChecklistTerminalCard",
+          "camera": "push_in",
+          "transition": "slide"
+        },
+        {
+          "component": "FlipMythCard",
+          "camera": "push_in",
+          "transition": "fade"
+        },
+        {
+          "component": "NeuroToggleSwitch",
+          "camera": "push_in",
+          "transition": "slide"
+        },
+        {
+          "component": "SwarmToLaserViz",
+          "camera": "pull_out",
+          "transition": "cross_zoom"
+        },
+        {
+          "component": "KineticPunchline",
+          "camera": "push_in",
+          "transition": "fade"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-01 20:28:27",
+      "project_id": "f13_a180_ocupado_vs_productivo",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "SceneNarrative": 1,
+        "FrostedGlassCard": 1,
+        "SceneComparison": 1,
+        "CheatSheetSummaryCard": 1,
+        "OutroEndScreen": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "SceneNarrative",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "FrostedGlassCard",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "SceneComparison",
+          "camera": "static",
+          "transition": "match_cut"
+        },
+        {
+          "component": "CheatSheetSummaryCard",
+          "camera": "push_in",
+          "transition": "iris"
+        },
+        {
+          "component": "OutroEndScreen",
+          "camera": "push_in",
+          "transition": "light_leak"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-02 14:35:59",
+      "project_id": "f13_ext_20261202_132039_el_amor_de_ella_mente_buscando",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "SceneImpact": 1,
+        "NotificationCascadeCard": 1,
+        "ThoughtLoop": 1,
+        "FlipMythCard": 1,
+        "BioBatteryPulseCard": 1,
+        "LiveDopamineLedger": 1,
+        "SceneComparison": 1,
+        "LiveReframingCard": 1,
+        "MentalNoiseDistortion": 1,
+        "NeuroToggleSwitch": 1,
+        "ChecklistTerminalCard": 1,
+        "OutroEndScreen": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "SceneImpact",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "NotificationCascadeCard",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "FlipMythCard",
+          "camera": "static",
+          "transition": "flip"
+        },
+        {
+          "component": "BioBatteryPulseCard",
+          "camera": "pull_out",
+          "transition": "slide"
+        },
+        {
+          "component": "LiveDopamineLedger",
+          "camera": "pan_right",
+          "transition": "wipe"
+        },
+        {
+          "component": "SceneComparison",
+          "camera": "pan_left",
+          "transition": "match_cut"
+        },
+        {
+          "component": "LiveReframingCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "MentalNoiseDistortion",
+          "camera": "handheld_subtle",
+          "transition": "blur_slide"
+        },
+        {
+          "component": "NeuroToggleSwitch",
+          "camera": "static",
+          "transition": "match_cut"
+        },
+        {
+          "component": "ChecklistTerminalCard",
+          "camera": "push_in",
+          "transition": "push"
+        },
+        {
+          "component": "OutroEndScreen",
+          "camera": "pull_out",
+          "transition": "wipe"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-02 16:54:12",
+      "project_id": "f13_ext_20261202_155728_el_amor_de_ella_mente_buscando",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "SceneImpact": 1,
+        "NotificationCascadeCard": 1,
+        "ThoughtLoop": 1,
+        "FlipMythCard": 1,
+        "BioBatteryPulseCard": 1,
+        "LiveDopamineLedger": 1,
+        "SceneComparison": 1,
+        "LiveReframingCard": 1,
+        "MentalNoiseDistortion": 1,
+        "NeuroToggleSwitch": 1,
+        "ChecklistTerminalCard": 1,
+        "OutroEndScreen": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "SceneImpact",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "NotificationCascadeCard",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "FlipMythCard",
+          "camera": "static",
+          "transition": "flip"
+        },
+        {
+          "component": "BioBatteryPulseCard",
+          "camera": "pull_out",
+          "transition": "slide"
+        },
+        {
+          "component": "LiveDopamineLedger",
+          "camera": "pan_right",
+          "transition": "wipe"
+        },
+        {
+          "component": "SceneComparison",
+          "camera": "pan_left",
+          "transition": "match_cut"
+        },
+        {
+          "component": "LiveReframingCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "MentalNoiseDistortion",
+          "camera": "handheld_subtle",
+          "transition": "blur_slide"
+        },
+        {
+          "component": "NeuroToggleSwitch",
+          "camera": "static",
+          "transition": "match_cut"
+        },
+        {
+          "component": "ChecklistTerminalCard",
+          "camera": "push_in",
+          "transition": "push"
+        },
+        {
+          "component": "OutroEndScreen",
+          "camera": "pull_out",
+          "transition": "wipe"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-02 18:38:26",
+      "project_id": "f13_ext_20261202_155728_el_amor_de_ella_mente_buscando",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "08_hybrid_signature",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "SceneImpact": 1,
+        "SplitTypography": 3,
+        "YoutubeCommentCard": 1,
+        "SearchAndTimerCard": 1,
+        "QuickQuizCard": 1,
+        "SpotlightCharacter": 1,
+        "ScrambleRevealCard": 1,
+        "LockedCardsDeckCard": 1,
+        "NotificationCascadeCard": 1,
+        "InternalChatUI": 1,
+        "ComicPanelsCard": 1,
+        "OverTheShoulderHUD": 1,
+        "FreezeFrameAnnotation": 1,
+        "AnimatedClock": 2,
+        "WalkingCharacter": 1,
+        "ThoughtLoop": 1,
+        "SceneCharacterDialogue": 1,
+        "RedactedDossierCard": 2,
+        "HabitLoopEscapeViz": 1,
+        "BrainVisualization": 1,
+        "EnergyBudgetBars": 1,
+        "SceneComparison": 2,
+        "FlipMythCard": 1,
+        "SceneExplanation": 1,
+        "PaperHighlightCard": 2,
+        "StudyPaper3D": 1,
+        "ChalkboardSketchCard": 1,
+        "Matrix2x2Card": 1,
+        "BioBatteryPulseCard": 1,
+        "SplitShadowMetaphor": 1,
+        "OnionLayersZoomCard": 1,
+        "SceneQuote": 1,
+        "TopoJourneyMap": 1,
+        "MementoMoriDotsCard": 1,
+        "LiveDopamineLedger": 1,
+        "BalanceScaleViz": 1,
+        "StreakHeatmapCard": 1,
+        "LineChart": 1,
+        "InfiniteMindWall": 1,
+        "SceneTimeline": 1,
+        "BlueprintStepLayout": 1,
+        "SceneBeforeAfter": 2,
+        "MythStrikethrough": 1,
+        "ForkPathViz": 1,
+        "LiveReframingCard": 2,
+        "DistributionCurve": 1,
+        "NeuroToggleSwitch": 2,
+        "XRayLoupeCard": 1,
+        "SceneMetaphor": 1,
+        "MentalNoiseDistortion": 1,
+        "DailyTimelineCard": 1,
+        "DominoChainViz": 1,
+        "ProgressStairs": 2,
+        "ChecklistTerminalCard": 2,
+        "ChapterChecklistCard": 2,
+        "CheatSheetSummaryCard": 2,
+        "SceneResolution": 2,
+        "MentalSliderControl": 1,
+        "FlashRecapCard": 1,
+        "FrostedGlassCard": 1,
+        "MiroPostItBoard": 1,
+        "RadialProgress": 1,
+        "IsometricBentoWall": 1,
+        "OutroEndScreen": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "SceneImpact",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "SplitTypography",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "YoutubeCommentCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "SearchAndTimerCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "QuickQuizCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "ScrambleRevealCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "LockedCardsDeckCard",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "NotificationCascadeCard",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "InternalChatUI",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "ComicPanelsCard",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "OverTheShoulderHUD",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "FreezeFrameAnnotation",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "AnimatedClock",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "WalkingCharacter",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "SceneCharacterDialogue",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "RedactedDossierCard",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "HabitLoopEscapeViz",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "BrainVisualization",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "EnergyBudgetBars",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "SceneComparison",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "FlipMythCard",
+          "camera": "static",
+          "transition": "flip"
+        },
+        {
+          "component": "SceneExplanation",
+          "camera": "static",
+          "transition": "flip"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-02 20:14:51",
+      "project_id": "f13_ext_20261202_155728_el_amor_de_ella_mente_buscando",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "08_hybrid_signature",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [
+        {
+          "scene_id": "SC_008_u04",
+          "reason": "Composición/encuadre/recurso consecutivos; revisar intención."
+        }
+      ],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "SceneImpact": 1,
+        "SpotlightCharacter": 13,
+        "CrowdSimulation": 3,
+        "SplitTypography": 1,
+        "NotificationCascadeCard": 1,
+        "InternalChatUI": 1,
+        "WalkingCharacter": 6,
+        "AnimatedClock": 5,
+        "ThoughtLoop": 4,
+        "SceneCharacterDialogue": 2,
+        "FlipMythCard": 1,
+        "BrainVisualization": 3,
+        "OnionLayersZoomCard": 2,
+        "SceneExplanation": 1,
+        "RedactedDossierCard": 5,
+        "BioBatteryPulseCard": 2,
+        "MentalNoiseDistortion": 3,
+        "SceneQuote": 1,
+        "LiveDopamineLedger": 2,
+        "SceneTimeline": 1,
+        "EnergyBudgetBars": 1,
+        "SceneComparison": 1,
+        "LineChart": 1,
+        "SwarmToLaserViz": 1,
+        "LiveReframingCard": 1,
+        "XRayLoupeCard": 1,
+        "SceneBeforeAfter": 1,
+        "DominoChainViz": 1,
+        "ForkPathViz": 1,
+        "NeuroToggleSwitch": 1,
+        "MentalSliderControl": 1,
+        "ChecklistTerminalCard": 1,
+        "CheatSheetSummaryCard": 3,
+        "BlueprintStepLayout": 1,
+        "SceneResolution": 3,
+        "OutroEndScreen": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "SceneImpact",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "CrowdSimulation",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "SplitTypography",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "CrowdSimulation",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "CrowdSimulation",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "push_in",
+          "transition": "none"
+        },
+        {
+          "component": "NotificationCascadeCard",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "InternalChatUI",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "WalkingCharacter",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "AnimatedClock",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "WalkingCharacter",
+          "camera": "static",
+          "transition": "wipe"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "SceneCharacterDialogue",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "AnimatedClock",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "AnimatedClock",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "SpotlightCharacter",
+          "camera": "zoom_pulse",
+          "transition": "wipe"
+        },
+        {
+          "component": "FlipMythCard",
+          "camera": "static",
+          "transition": "flip"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "static",
+          "transition": "flip"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    },
+    {
+      "ts": "2026-12-03 01:16:33",
+      "project_id": "f13_ext_20261202_232714_guion_externo_c5ecce4144",
+      "provenance": "resultado_verificado",
+      "render_engine": "remotion",
+      "visual_style": "01_dark_motion_graphics",
+      "render_time_sec": null,
+      "narrative_defects": [],
+      "unfulfilled_promises": [],
+      "subtitle_errors": [],
+      "composition_failures": [],
+      "voice_discontinuities": [],
+      "visual_repetitions": [],
+      "generative_components": [],
+      "engine_fallback_triggered": false,
+      "component_counts": {
+        "SceneNarrative": 2,
+        "CoverDepthTitle": 1,
+        "LiveReframingCard": 1,
+        "RedactedDossierCard": 4,
+        "ChalkboardSketchCard": 1,
+        "MiroPostItBoard": 1,
+        "OrbitalConceptHub": 1,
+        "IsometricBentoWall": 1,
+        "FrostedGlassCard": 1,
+        "SceneExplanation": 3,
+        "LiveDopamineLedger": 1,
+        "BrainVisualization": 2,
+        "ThoughtLoop": 2,
+        "OnionLayersZoomCard": 2,
+        "HabitLoopEscapeViz": 2,
+        "DominoChainViz": 1,
+        "SceneTimeline": 1,
+        "SearchAndTimerCard": 1,
+        "ChecklistTerminalCard": 1,
+        "InfiniteMindWall": 1,
+        "SceneResolution": 1
+      },
+      "visual_patterns": [
+        {
+          "component": "SceneNarrative",
+          "camera": "push_in",
+          "transition": "dissolve"
+        },
+        {
+          "component": "SceneNarrative",
+          "camera": "pan_left",
+          "transition": "dissolve"
+        },
+        {
+          "component": "CoverDepthTitle",
+          "camera": "static",
+          "transition": "dissolve"
+        },
+        {
+          "component": "LiveReframingCard",
+          "camera": "static",
+          "transition": "dissolve"
+        },
+        {
+          "component": "RedactedDossierCard",
+          "camera": "push_in",
+          "transition": "dissolve"
+        },
+        {
+          "component": "ChalkboardSketchCard",
+          "camera": "handheld_subtle",
+          "transition": "dissolve"
+        },
+        {
+          "component": "MiroPostItBoard",
+          "camera": "zoom_pulse",
+          "transition": "dissolve"
+        },
+        {
+          "component": "OrbitalConceptHub",
+          "camera": "push_in",
+          "transition": "dissolve"
+        },
+        {
+          "component": "IsometricBentoWall",
+          "camera": "pull_out",
+          "transition": "dissolve"
+        },
+        {
+          "component": "FrostedGlassCard",
+          "camera": "pan_right",
+          "transition": "dissolve"
+        },
+        {
+          "component": "SceneExplanation",
+          "camera": "static",
+          "transition": "dissolve"
+        },
+        {
+          "component": "LiveDopamineLedger",
+          "camera": "push_in",
+          "transition": "dissolve"
+        },
+        {
+          "component": "BrainVisualization",
+          "camera": "zoom_pulse",
+          "transition": "dissolve"
+        },
+        {
+          "component": "ThoughtLoop",
+          "camera": "pull_out",
+          "transition": "dissolve"
+        },
+        {
+          "component": "RedactedDossierCard",
+          "camera": "pan_left",
+          "transition": "dissolve"
+        },
+        {
+          "component": "OnionLayersZoomCard",
+          "camera": "push_in",
+          "transition": "dissolve"
+        },
+        {
+          "component": "SceneExplanation",
+          "camera": "static",
+          "transition": "dissolve"
+        },
+        {
+          "component": "RedactedDossierCard",
+          "camera": "pull_out",
+          "transition": "dissolve"
+        },
+        {
+          "component": "OnionLayersZoomCard",
+          "camera": "pan_right",
+          "transition": "dissolve"
+        },
+        {
+          "component": "HabitLoopEscapeViz",
+          "camera": "zoom_pulse",
+          "transition": "dissolve"
+        },
+        {
+          "component": "DominoChainViz",
+          "camera": "push_in",
+          "transition": "dissolve"
+        },
+        {
+          "component": "RedactedDossierCard",
+          "camera": "static",
+          "transition": "dissolve"
+        },
+        {
+          "component": "SceneTimeline",
+          "camera": "pull_out",
+          "transition": "dissolve"
+        },
+        {
+          "component": "SearchAndTimerCard",
+          "camera": "push_in",
+          "transition": "dissolve"
+        }
+      ],
+      "successful_repairs": [],
+      "user_preferences": {}
+    }
+  ]
+}

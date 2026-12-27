@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "attribution": "21 Hook Formulas adapted from Jakeschincariol/youtube-agent-skill (MIT License, Copyright 2026 Jake Schincariol), integrated with REINICIA HOOK_SCORING_WEIGHTS.",
+  "rules": [
+    "Confirmar la promesa del título en la primera frase (si el título promete algo y el segundo 0:08 habla de otra cosa, el espectador abandona).",
+    "Una sola idea central por hook: un hook con dos promesas no cumple ninguna.",
+    "Lo específico vence a lo grandilocuente ('400 a 200.000 en siete meses' supera a 'crecimiento masivo').",
+    "Mostrar el artefacto o prueba concreta antes del segundo 20 si fue prometido.",
+    "Nunca abrir presentando quién sos ni pidiendo suscripción antes de entregar valor."
+  ],
+  "reinicia_hook_scoring_weights": {
+    "curiosidad_inmediata": 0.20,
+    "impacto_emocional": 0.16,
+    "claridad": 0.14,
+    "originalidad": 0.14,
+    "tension_narrativa": 0.16,
+    "capacidad_continuacion": 0.12,
+    "hookscore_clasico": 0.08
+  },
+  "formulas": [
+    {"id": "the-statistic", "name": "La Estadística", "shape": "Un dato que el espectador no conocía, dicho directo, seguido de la consecuencia práctica."},
+    {"id": "someone-elses-result", "name": "El Resultado de Otro", "shape": "El resultado concreto de alguien nombrado, seguido del mecanismo detrás."},
+    {"id": "the-mistake", "name": "El Error", "shape": "Nombrar el error exacto que el espectador probablemente está cometiendo ahora mismo."},
+    {"id": "contrarian-flip", "name": "Giro Contraintuitivo", "shape": "Enunciar el consejo aceptado por todos y refutarlo de inmediato."},
+    {"id": "the-reveal", "name": "La Revelación", "shape": "Prometer algo específico que se mostrará y mostrarlo rápido."},
+    {"id": "the-superlative", "name": "El Superlativo", "shape": "El único mejor, peor o más rápido de una categoría acotada."},
+    {"id": "the-clock", "name": "El Reloj", "shape": "Acotar el resultado o costo a un tiempo concreto."},
+    {"id": "i-tried-it", "name": "Lo Probé", "shape": "Experimento en primera persona con un costo o restricción real declarada."},
+    {"id": "the-question", "name": "La Pregunta Exacta", "shape": "Formular la pregunta exacta que el espectador ya se hace o buscó."},
+    {"id": "the-before-after", "name": "Antes y Después", "shape": "Dos estados contrastantes separados por un único corte o mecanismo."},
+    {"id": "the-teardown", "name": "El Despiece", "shape": "Desarmar en público una pieza, sistema o hábito real."},
+    {"id": "the-stack", "name": "La Combinación", "shape": "Dos herramientas o reglas simples combinadas en un único resultado."},
+    {"id": "the-warning", "name": "La Advertencia", "shape": "Un costo concreto que el espectador está por pagar si sigue igual."},
+    {"id": "the-list", "name": "La Lista Contada", "shape": "Un conjunto numerado anunciando el número en la primera línea."},
+    {"id": "the-receipt", "name": "La Prueba Primero", "shape": "Mostrar primero el artefacto o evidencia y explicar después."},
+    {"id": "the-insider", "name": "Desde Adentro", "shape": "Información o patrón observado desde dentro de un sistema."},
+    {"id": "the-impossible", "name": "Afirmación Increíble", "shape": "Enunciar algo que suena falso a primera vista y demostrarlo."},
+    {"id": "the-comparison", "name": "La Comparación", "shape": "Dos opciones concretas frente a frente y un ganador claro."},
+    {"id": "the-origin", "name": "El Origen", "shape": "De dónde salió realmente un resultado o conducta."},
+    {"id": "the-deadline", "name": "La Fecha Límite", "shape": "Algo cambia en una fecha o punto de quiebre específico."},
+    {"id": "the-direct-address", "name": "Llamado Directo", "shape": "Nombrar al espectador exacto dentro de las primeras seis palabras."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "description": "Experimental parameter recipes, not native Edge emotional styles.",
+  "strength": {"natural": 0.0, "equilibrada": 0.6, "cinematografica": 1.0},
+  "max_segments_per_block": 6,
+  "profiles": {
+    "natural": {"rate": 0, "pitch": 0, "volume": 0},
+    "curiosidad": {"rate": 3, "pitch": 6, "volume": 2},
+    "misterio": {"rate": -6, "pitch": -8, "volume": -5},
+    "tension": {"rate": -3, "pitch": -5, "volume": 3},
+    "reflexion": {"rate": -8, "pitch": -6, "volume": -4},
+    "tristeza": {"rate": -10, "pitch": -10, "volume": -6},
+    "revelacion": {"rate": 3, "pitch": 5, "volume": 5},
+    "determinacion": {"rate": 5, "pitch": -3, "volume": 6},
+    "entusiasmo": {"rate": 8, "pitch": 10, "volume": 5},
+    "empatia": {"rate": -5, "pitch": 2, "volume": -3},
+    "cierre_emocional": {"rate": -7, "pitch": -4, "volume": 0}
+  }
+}

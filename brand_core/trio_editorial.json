@@ -1,0 +1,5 @@
+{
+  "EL_AHORA": {"display_hex": "#FFD400", "narrative_role": "Nostalgia y peso del ayer", "aliases": ["AYER", "EL_AYER", "EL_AYER / PILOTO AUTOMÁTICO"]},
+  "EL_MANANA": {"display_hex": "#9D4EDD", "narrative_role": "Excusa cómoda y tentación", "aliases": ["MANANA", "EL_MAÑANA"]},
+  "EL_HOY": {"display_hex": "#00F5D4", "narrative_role": "Claridad y ejecución hoy", "aliases": ["HOY"]}
+}

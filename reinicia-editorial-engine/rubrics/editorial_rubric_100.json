@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "total_max_points": 100,
+  "target_score": 90,
+  "max_revision_rounds": 2,
+  "veto_rule": "Un puntaje >= 90/100 NO aprueba la entrega si existe cualquier defecto crítico abierto (critical_defects_count > 0).",
+  "f13_upstream_alignment": {
+    "idea_weights_ref": "creative_intelligence.IDEA_SCORING_WEIGHTS",
+    "hook_weights_ref": "creative_intelligence.HOOK_SCORING_WEIGHTS + hookscore.py",
+    "script_weights_ref": "creative_intelligence.SCRIPT_SCORING_WEIGHTS"
+  },
+  "criteria": [
+    {
+      "id": "potencial_idea",
+      "label": "Potencial de la idea",
+      "max_points": 7,
+      "kind": "subjective_evidence_required",
+      "maps_to_f13": ["interes_audiencia", "potencial_narrativo"],
+      "evidence_rule": "Citar ángulo diferencial, conflicto central y por qué importa a la audiencia REINICIA."
+    },
+    {
+      "id": "titulo_miniatura_promesa",
+      "label": "Título, miniatura y promesa",
+      "max_points": 7,
+      "kind": "hybrid_executable_and_subjective",
+      "maps_to_f13": ["yt-package", "packaging"],
+      "evidence_rule": "Pareja complementaria sin duplicar palabras; titulo <= 100 chars y texto_miniatura <= 45 chars."
+    },
+    {
+      "id": "hook_inicial",
+      "label": "Hook inicial",
+      "max_points": 10,
+      "kind": "hybrid_executable_and_subjective",
+      "maps_to_f13": ["HOOK_SCORING_WEIGHTS", "hookscore_clasico"],
+      "evidence_rule": "Citar fórmula de las 21 usadas, confirmación del título en la primera frase y 1 sola promesa."
+    },
+    {
+      "id": "retencion_narrativa",
+      "label": "Retención narrativa",
+      "max_points": 13,
+      "kind": "subjective_evidence_required",
+      "maps_to_f13": ["retencion_potencial"],
+      "evidence_rule": "Citar bucles abiertos, re-enganches por capítulo y cero caídas de interés."
+    },
+    {
+      "id": "storytelling",
+      "label": "Storytelling",
+      "max_points": 9,
+      "kind": "subjective_evidence_required",
+      "maps_to_f13": ["calidad_narrativa"],
+      "evidence_rule": "Citar escenas concretas, conflicto vivo y evolución del Trío (EL_AHORA, EL_MANANA, EL_HOY)."
+    },
+    {
+      "id": "progresion_emocional",
+      "label": "Progresión emocional",
+      "max_points": 8,
+      "kind": "subjective_evidence_required",
+      "maps_to_f13": ["emotional_curve"],
+      "evidence_rule": "Citar transiciones tensión → comprensión → alivio → agencia sin tono plano."
+    },
+    {
+      "id": "coherencia_continuidad",
+      "label": "Coherencia y continuidad",
+      "max_points": 10,
+      "kind": "hybrid_executable_and_subjective",
+      "maps_to_f13": ["coherencia", "continuity_ledger"],
+      "evidence_rule": "Cero capítulos intercambiables, cero contradicciones, cero re-explicación de conceptos cerrados."
+    },
+    {
+      "id": "originalidad",
+      "label": "Originalidad",
+      "max_points": 8,
+      "kind": "subjective_evidence_required",
+      "maps_to_f13": ["originalidad"],
+      "evidence_rule": "Citar metáforas propias y ausencia de clichés motivacionales."
+    },
+    {
+      "id": "rigor_veracidad",
+      "label": "Rigor y veracidad",
+      "max_points": 8,
+      "kind": "hybrid_executable_and_subjective",
+      "maps_to_f13": ["mental_health_compliance", "sources"],
+      "evidence_rule": "Cero afirmaciones clínicas/pseudociencia; fuentes no verificadas marcadas explícitamente."
+    },
+    {
+      "id": "valor_practico",
+      "label": "Valor práctico",
+      "max_points": 5,
+      "kind": "subjective_evidence_required",
+      "maps_to_f13": ["claridad"],
+      "evidence_rule": "Citar mecanismo o paso concreto accionable por el espectador hoy."
+    },
+    {
+      "id": "duracion_ritmo",
+      "label": "Duración y ritmo",
+      "max_points": 5,
+      "kind": "executable_deterministic",
+      "maps_to_f13": ["duracion_estimada", "no_redundancia"],
+      "evidence_rule": "Conteo real de palabras dentro de 0.80x–1.30x del objetivo según WPM calibrado, sin relleno."
+    },
+    {
+      "id": "direccion_audiovisual",
+      "label": "Dirección audiovisual",
+      "max_points": 5,
+      "kind": "executable_deterministic",
+      "maps_to_f13": ["f13_visual_contract", "f13_audio_execution"],
+      "evidence_rule": "100% de IDs válidos en f13_catalogs.json, screen_text <= 9 palabras, contraste narración/estado."
+    },
+    {
+      "id": "payoff_cierre",
+      "label": "Payoff y cierre",
+      "max_points": 5,
+      "kind": "subjective_evidence_required",
+      "maps_to_f13": ["calidad_cierre"],
+      "evidence_rule": "Todas las promesas abiertas resueltas y cierre memorable coherente con REINICIA."
+    }
+  ],
+  "critical_defects_veto_list": [
+    "Duración estimada fuera de rango 8–20 min o fuera de 0.80x–1.30x del objetivo.",
+    "Narración modificada respecto a narration_sha256.",
+    "Identificador inexistente de componente, personaje, estilo, transición o SFX.",
+    "Métricas, fuentes o estudios inventados o afirmación clínica prohibida.",
+    "Promesas abiertas sin resolución al cierre o contradicción semántica narración/escena."
+  ]
+}

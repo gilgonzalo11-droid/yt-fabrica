@@ -1,0 +1,4162 @@
+{
+  "schema_version": 1,
+  "voice_wpm_estimates": {
+    "kokoro-local": 127.0,
+    "edge-tts": 148.0,
+    "gemini-tts": 146.0,
+    "voicestudio": 145.0,
+    "elevenlabs-v4": 148.0,
+    "default": 148.0,
+    "provisional_fallback": 150.0
+  },
+  "components": [
+    "AnimatedClock",
+    "AnimatedCurveGauge",
+    "AnimatedGlobe",
+    "BalanceScaleViz",
+    "BioBatteryPulseCard",
+    "BlueprintStepLayout",
+    "BrainVisualization",
+    "CardCarousel3D",
+    "ChalkboardSketchCard",
+    "ChapterChecklistCard",
+    "CheatSheetSummaryCard",
+    "ChecklistTerminalCard",
+    "ComicPanelsCard",
+    "CoverDepthTitle",
+    "CrowdSimulation",
+    "DailyTimelineCard",
+    "Day16HoursBarCard",
+    "DistributionCurve",
+    "DominoChainViz",
+    "EnergyBudgetBars",
+    "FlashRecapCard",
+    "FlipMythCard",
+    "ForkPathViz",
+    "FreezeFrameAnnotation",
+    "FrostedGlassCard",
+    "HabitLoopEscapeViz",
+    "IconGrid100Card",
+    "InfiniteMindWall",
+    "InternalChatUI",
+    "IsometricBentoWall",
+    "KineticPunchline",
+    "LineChart",
+    "LiveDopamineLedger",
+    "LiveReframingCard",
+    "LockedCardsDeckCard",
+    "Matrix2x2Card",
+    "MementoMoriDotsCard",
+    "MentalNoiseDistortion",
+    "MentalSliderControl",
+    "MiroPostItBoard",
+    "MythStrikethrough",
+    "NeuroToggleSwitch",
+    "NotificationCascadeCard",
+    "OdometerMetricCard",
+    "OnionLayersZoomCard",
+    "OrbitalConceptHub",
+    "OutroEndScreen",
+    "OverTheShoulderHUD",
+    "PaperHighlightCard",
+    "ProgressStairs",
+    "QuickQuizCard",
+    "RadarSkillsCard",
+    "RadialProgress",
+    "RedactedDossierCard",
+    "SceneBeforeAfter",
+    "SceneCharacterDialogue",
+    "SceneComparison",
+    "SceneExplanation",
+    "SceneImpact",
+    "SceneInfographic",
+    "SceneKineticTitle",
+    "SceneMetaphor",
+    "SceneNarrative",
+    "SceneQuote",
+    "SceneResolution",
+    "SceneTimeline",
+    "ScrambleRevealCard",
+    "SearchAndTimerCard",
+    "SplitShadowMetaphor",
+    "SplitTypography",
+    "SpotlightCharacter",
+    "StreakHeatmapCard",
+    "StudyPaper3D",
+    "SwarmToLaserViz",
+    "ThoughtLoop",
+    "TopoJourneyMap",
+    "WalkingCharacter",
+    "XRayLoupeCard",
+    "YoutubeCommentCard"
+  ],
+  "component_required_field_groups": {
+    "SceneImpact": [
+      [
+        "impactWord",
+        "title"
+      ]
+    ],
+    "SceneKineticTitle": [
+      [
+        "centerWord",
+        "title"
+      ]
+    ],
+    "CoverDepthTitle": [
+      [
+        "title"
+      ]
+    ],
+    "KineticPunchline": [
+      [
+        "punchline",
+        "title"
+      ]
+    ],
+    "BlueprintStepLayout": [
+      [
+        "nodes"
+      ]
+    ],
+    "SceneTimeline": [
+      [
+        "nodes"
+      ]
+    ],
+    "SceneInfographic": [
+      [
+        "bars"
+      ]
+    ],
+    "SceneExplanation": [
+      [
+        "nodes"
+      ],
+      [
+        "rootQuestion"
+      ]
+    ],
+    "SceneQuote": [
+      [
+        "quote"
+      ]
+    ],
+    "SceneComparison": [
+      [
+        "leftTitle"
+      ],
+      [
+        "rightTitle"
+      ]
+    ],
+    "SceneBeforeAfter": [
+      [
+        "beforeTitle"
+      ],
+      [
+        "afterTitle"
+      ]
+    ],
+    "SceneMetaphor": [
+      [
+        "nodes",
+        "beforeText"
+      ]
+    ],
+    "FlipMythCard": [
+      [
+        "myth"
+      ],
+      [
+        "truth"
+      ]
+    ],
+    "MythStrikethrough": [
+      [
+        "myth"
+      ],
+      [
+        "truth"
+      ]
+    ],
+    "LiveReframingCard": [
+      [
+        "oldBelief",
+        "nodes"
+      ],
+      [
+        "newBelief",
+        "nodes"
+      ]
+    ],
+    "NotificationCascadeCard": [
+      [
+        "notifications",
+        "nodes",
+        "title"
+      ]
+    ],
+    "MentalNoiseDistortion": [
+      [
+        "title",
+        "chaosTitle",
+        "nodes"
+      ]
+    ],
+    "OverTheShoulderHUD": [
+      [
+        "title",
+        "nodes"
+      ]
+    ],
+    "BioBatteryPulseCard": [
+      [
+        "title",
+        "nodes"
+      ]
+    ],
+    "ChecklistTerminalCard": [
+      [
+        "singleLineText",
+        "nodes"
+      ]
+    ],
+    "NeuroToggleSwitch": [
+      [
+        "offLabel"
+      ],
+      [
+        "onLabel"
+      ]
+    ],
+    "FreezeFrameAnnotation": [
+      [
+        "image_src"
+      ]
+    ],
+    "OutroEndScreen": [
+      [
+        "question"
+      ]
+    ]
+  },
+  "valid_style_ids": [
+    "01_dark_motion_graphics",
+    "02_cinematic_3d_storytelling",
+    "03_minimalist_psychology",
+    "04_data_storytelling",
+    "05_kinetic_editorial",
+    "06_abstract_mind",
+    "07_documentary_collage",
+    "08_hybrid_signature"
+  ],
+  "narrative_units": [
+    "HOOK",
+    "CONTEXTO",
+    "PROBLEMA",
+    "EXPLICACION",
+    "CONTRASTE",
+    "METAFORA",
+    "DESCUBRIMIENTO",
+    "CONSECUENCIA",
+    "RESOLUCION",
+    "PAYOFF"
+  ],
+  "valid_transitions": [
+    "cut",
+    "none",
+    "fade",
+    "dissolve",
+    "slide",
+    "wipe",
+    "push",
+    "zoom",
+    "cross_zoom",
+    "zoom_blur",
+    "blur_slide",
+    "film_burn",
+    "light_leak",
+    "whip_pan",
+    "impact_cut",
+    "iris",
+    "mask_reveal",
+    "match_cut",
+    "flip",
+    "clockWipe"
+  ],
+  "valid_camera_motions": [
+    "static",
+    "push_in",
+    "pull_out",
+    "pan_left",
+    "pan_right",
+    "zoom_pulse",
+    "handheld_subtle"
+  ],
+  "element_animations": [
+    "none",
+    "fade",
+    "raise",
+    "mask"
+  ],
+  "valid_engines": [
+    "auto",
+    "remotion",
+    "hyperframes"
+  ],
+  "music_acts": [
+    "music_acts/act1_tension.mp3",
+    "music_acts/act2_analysis.mp3",
+    "music_acts/act3_resolution.mp3",
+    "music_acts/f13p312_analisis.wav",
+    "music_acts/f13p312_conflicto.wav",
+    "music_acts/f13p312_introspeccion.wav",
+    "music_acts/f13p312_resolucion.wav",
+    "music_acts/f13p312_revelacion.wav",
+    "music_acts/f13p312_suspenso.wav",
+    "music_acts/f13p312_tension.wav",
+    "music_acts/f13p312_transformacion.wav"
+  ],
+  "bg_loops": [
+    "bg_loops/bg_blueprint.mp4",
+    "bg_loops/bg_chalkboard.mp4",
+    "bg_loops/bg_dopamine.mp4",
+    "bg_loops/bg_focus.mp4",
+    "bg_loops/bg_stoic.mp4",
+    "bg_loops/f13p312_focus.mp4"
+  ],
+  "sfx_catalog": [
+    "sfx/camera_servo_whoosh.wav",
+    "sfx/card_flip.wav",
+    "sfx/card_swipe_air.wav",
+    "sfx/domino_click.wav",
+    "sfx/f13p312_hit.wav",
+    "sfx/f13p312_marker_scratch.wav",
+    "sfx/f13p312_notif_ping.wav",
+    "sfx/f13p312_tape_stop.wav",
+    "sfx/f13p33/airburst.wav",
+    "sfx/f13p33/almost_still_pressure.wav",
+    "sfx/f13p33/ascending_harmonic_pair.wav",
+    "sfx/f13p33/ascending_shape_breaks.wav",
+    "sfx/f13p33/break_then_restart.wav",
+    "sfx/f13p33/brief_interface_tick.wav",
+    "sfx/f13p33/bright_arc.wav",
+    "sfx/f13p33/bright_drop_away.wav",
+    "sfx/f13p33/broken_mechanical_beat.wav",
+    "sfx/f13p33/chain_relaxes.wav",
+    "sfx/f13p33/chair_slides.wav",
+    "sfx/f13p33/chart_path_settles.wav",
+    "sfx/f13p33/clarity_unfolds.wav",
+    "sfx/f13p33/clear_bracket_opening.wav",
+    "sfx/f13p33/close_air_rush.wav",
+    "sfx/f13p33/close_pressured_step.wav",
+    "sfx/f13p33/close_pulse.wav",
+    "sfx/f13p33/cloth_pass.wav",
+    "sfx/f13p33/cloth_pulled.wav",
+    "sfx/f13p33/confirm_single.wav",
+    "sfx/f13p33/covered_room_swell.wav",
+    "sfx/f13p33/cup_on_desk.wav",
+    "sfx/f13p33/cursor_progressive.wav",
+    "sfx/f13p33/dark_granular_veil.wav",
+    "sfx/f13p33/deep_distant_boom.wav",
+    "sfx/f13p33/descending_wood_tones.wav",
+    "sfx/f13p33/dissonant_oscillation.wav",
+    "sfx/f13p33/distant_pressure_flicker.wav",
+    "sfx/f13p33/distant_street_wash.wav",
+    "sfx/f13p33/domino_across_desk.wav",
+    "sfx/f13p33/double_contact.wav",
+    "sfx/f13p33/drawer_closes.wav",
+    "sfx/f13p33/elastic_shift.wav",
+    "sfx/f13p33/filtered_ventilation.wav",
+    "sfx/f13p33/frost_spark.wav",
+    "sfx/f13p33/glassy_arrival.wav",
+    "sfx/f13p33/granular_approach.wav",
+    "sfx/f13p33/grit_drips_away.wav",
+    "sfx/f13p33/heavy_door_strike.wav",
+    "sfx/f13p33/hesitation_at_threshold.wav",
+    "sfx/f13p33/hollow_disagreement.wav",
+    "sfx/f13p33/hollow_resonant_wire.wav",
+    "sfx/f13p33/interrupted_heartbeat.wav",
+    "sfx/f13p33/line_traces.wav",
+    "sfx/f13p33/lock_opens_unevenly.wav",
+    "sfx/f13p33/long_broad_pass.wav",
+    "sfx/f13p33/low_double_impact.wav",
+    "sfx/f13p33/low_fan_air.wav",
+    "sfx/f13p33/low_to_light.wav",
+    "sfx/f13p33/low_tonal_descent.wav",
+    "sfx/f13p33/low_tunnel_pass.wav",
+    "sfx/f13p33/mask_closes.wav",
+    "sfx/f13p33/metallic_crack.wav",
+    "sfx/f13p33/night_air.wav",
+    "sfx/f13p33/node_draws.wav",
+    "sfx/f13p33/notification_two_tone.wav",
+    "sfx/f13p33/office_electrical_hush.wav",
+    "sfx/f13p33/open_two_note_ending.wav",
+    "sfx/f13p33/orbit_reveal.wav",
+    "sfx/f13p33/page_ripped_slowly.wav",
+    "sfx/f13p33/paper_crease.wav",
+    "sfx/f13p33/pencil_on_paper.wav",
+    "sfx/f13p33/pitch_lifts_and_steadies.wav",
+    "sfx/f13p33/quiet_low_bell.wav",
+    "sfx/f13p33/quiet_room_tone.wav",
+    "sfx/f13p33/quivering_bass.wav",
+    "sfx/f13p33/rattling_air.wav",
+    "sfx/f13p33/reject_low_double.wav",
+    "sfx/f13p33/reverse_corridor_breath.wav",
+    "sfx/f13p33/section_card_folds.wav",
+    "sfx/f13p33/select_three_states.wav",
+    "sfx/f13p33/settling_glass_pulse.wav",
+    "sfx/f13p33/short_reverse_pass.wav",
+    "sfx/f13p33/single_high_insight.wav",
+    "sfx/f13p33/single_shadow_pass.wav",
+    "sfx/f13p33/single_soft_close.wav",
+    "sfx/f13p33/slow_tonal_rise.wav",
+    "sfx/f13p33/small_dial_detent.wav",
+    "sfx/f13p33/small_glass_tap.wav",
+    "sfx/f13p33/soft_key_release.wav",
+    "sfx/f13p33/soft_landing_fifth.wav",
+    "sfx/f13p33/step_marker_slides.wav",
+    "sfx/f13p33/stone_cluster.wav",
+    "sfx/f13p33/stone_rolls_then_stops.wav",
+    "sfx/f13p33/strain_under_load.wav",
+    "sfx/f13p33/subside_and_settle.wav",
+    "sfx/f13p33/sweep_across_cuts.wav",
+    "sfx/f13p33/tap_with_short_bounce.wav",
+    "sfx/f13p33/tape_recovers_speed.wav",
+    "sfx/f13p33/thin_whistle_build.wav",
+    "sfx/f13p33/tight_cord_snaps.wav",
+    "sfx/f13p33/tight_ticking.wav",
+    "sfx/f13p33/timer_ends.wav",
+    "sfx/f13p33/tiny_latch.wav",
+    "sfx/f13p33/toggle_dry.wav",
+    "sfx/f13p33/tremor_then_pause.wav",
+    "sfx/f13p33/two-step_ascent.wav",
+    "sfx/f13p33/two_competing_pulses.wav",
+    "sfx/f13p33/two_shoes_floor.wav",
+    "sfx/f13p33/uneven_breathing_texture.wav",
+    "sfx/f13p33/warm_double_bend.wav",
+    "sfx/f13p33/warm_release_interval.wav",
+    "sfx/f13p33/wide_reveal_bell.wav",
+    "sfx/f13p33/window_rain.wav",
+    "sfx/f13p33/wooden_slam.wav",
+    "sfx/glass_whoosh.wav",
+    "sfx/hit.wav",
+    "sfx/laser_node_pop.wav",
+    "sfx/marker_scratch.wav",
+    "sfx/mech_keyboard_typing.wav",
+    "sfx/mechanical_switch_click.wav",
+    "sfx/mouse_click.wav",
+    "sfx/msg_receive.wav",
+    "sfx/msg_send.wav",
+    "sfx/notif_ping.wav",
+    "sfx/pop_reveal.wav",
+    "sfx/riser.wav",
+    "sfx/stamp_thud.wav",
+    "sfx/sub_drop.wav",
+    "sfx/tape_stop.wav",
+    "sfx/whoosh.wav"
+  ],
+  "component_contracts": {
+    "AnimatedClock": {
+      "purpose": "Representar paso o presión del tiempo.",
+      "source": "remotion/src/components/motion/procedural/NarrativeAndWorldScenes.tsx",
+      "source_sha256": "faadf07eefcfde250f4b4feab0b21394c265702b8c55d02ac2af9d2aaf9dd123",
+      "accepted_properties": [
+        "complexity",
+        "palette",
+        "seed",
+        "styleId",
+        "sublabel",
+        "timeLabel",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "PROBLEMA",
+        "CONSECUENCIA",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.0,
+        9.0
+      ],
+      "compatible_combinations": [
+        "DailyTimelineCard",
+        "WalkingCharacter",
+        "SceneTimeline"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "AnimatedCurveGauge": {
+      "purpose": "Mostrar evolución de una reserva mediante curva y medidor.",
+      "source": "remotion/src/components/motion/AnimatedCurveGauge.tsx",
+      "source_sha256": "1da6cbe49ee81f1811325edfc01cb9b42b93cd3fc8cc7dd258f42eece3db123c",
+      "accepted_properties": [
+        "complexity",
+        "direction",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONSECUENCIA",
+        "PROBLEMA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "BioBatteryPulseCard",
+        "LineChart",
+        "MentalSliderControl"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "AnimatedGlobe": {
+      "purpose": "Situar alcance o contexto global.",
+      "source": "remotion/src/components/motion/procedural/NarrativeAndWorldScenes.tsx",
+      "source_sha256": "faadf07eefcfde250f4b4feab0b21394c265702b8c55d02ac2af9d2aaf9dd123",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "EXPLICACION",
+        "METAFORA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "CrowdSimulation",
+        "OrbitalConceptHub",
+        "TopoJourneyMap"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "BalanceScaleViz": {
+      "purpose": "Contrastar el peso relativo de dos decisiones.",
+      "source": "remotion/src/components/motion/BalanceScaleViz.tsx",
+      "source_sha256": "d00cbf661baa6a844e4c94cc6b8fa7ef5c35d7ae6ef5f78cb82526c5a43cb34f",
+      "accepted_properties": [
+        "complexity",
+        "directed",
+        "leftSub",
+        "leftTitle",
+        "nodes",
+        "palette",
+        "rightSub",
+        "rightTitle",
+        "seed",
+        "strictContent",
+        "styleId",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "PROBLEMA",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "contrast_pair"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "SceneComparison",
+        "Matrix2x2Card",
+        "ForkPathViz"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "BioBatteryPulseCard": {
+      "purpose": "Representar energía disponible y desgaste corporal.",
+      "source": "remotion/src/components/motion/BioBatteryPulseCard.tsx",
+      "source_sha256": "fbc16e08ac71bfaf62ad497f2ec52b0107b3fe74d5336bbc0d36f9a1434cb2d6",
+      "accepted_properties": [
+        "calmAtFrame",
+        "complexity",
+        "directed",
+        "endBpm",
+        "endLevel",
+        "levelLabel",
+        "meterTitle",
+        "midLevel",
+        "mode",
+        "nodes",
+        "palette",
+        "rightBadge",
+        "seed",
+        "showBatteryPercent",
+        "showBpm",
+        "startBpm",
+        "startLevel",
+        "state",
+        "statusLabel",
+        "strictContent",
+        "styleId",
+        "title",
+        "trajectory",
+        "transitionAtFrame"
+      ],
+      "required_property_groups": [
+        [
+          "title",
+          "nodes"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "CONSECUENCIA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "EnergyBudgetBars",
+        "MentalNoiseDistortion",
+        "MentalSliderControl"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "BlueprintStepLayout": {
+      "purpose": "Explicar pasos declarados de una acción.",
+      "source": "remotion/src/components/motion/BlueprintStepLayout.tsx",
+      "source_sha256": "94e12a7687721709b187cd7764d6df6a346471a2cffff538bfdffe77d395b2e5",
+      "accepted_properties": [
+        "chapter",
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "stepNumber",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "nodes"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "ordered_steps"
+      ],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "ProgressStairs",
+        "ChapterChecklistCard",
+        "ChecklistTerminalCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "BrainVisualization": {
+      "purpose": "Mostrar un circuito cerebral conceptual.",
+      "source": "remotion/src/components/motion/procedural/MindAndDataScenes.tsx",
+      "source_sha256": "54c02e5ea7315f00ca11c4b940ae813c816d4560acec57010fa0753aeeba2200",
+      "accepted_properties": [
+        "complexity",
+        "leftLabel",
+        "nodes",
+        "palette",
+        "rightLabel",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "PROBLEMA",
+        "DESCUBRIMIENTO",
+        "METAFORA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "ThoughtLoop",
+        "OnionLayersZoomCard",
+        "LiveDopamineLedger"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "CardCarousel3D": {
+      "purpose": "Recorrer alternativas en tarjetas con profundidad CSS.",
+      "source": "remotion/src/components/motion/CardCarousel3D.tsx",
+      "source_sha256": "3ade7bbdfa998c34e96d21386b075de2fc3642cd925bb6c7d428566e33249c1b",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONTEXTO",
+        "PROBLEMA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "LockedCardsDeckCard",
+        "IsometricBentoWall",
+        "MiroPostItBoard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ChalkboardSketchCard": {
+      "purpose": "Desarrollar una explicación trazada en pizarra.",
+      "source": "remotion/src/components/motion/ChalkboardSketchCard.tsx",
+      "source_sha256": "51b29e052bedff656f14a6f72a7ee9d8d375c49f9e56840931d8f557a95a2697",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "METAFORA",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "StudyPaper3D",
+        "MiroPostItBoard",
+        "OnionLayersZoomCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ChapterChecklistCard": {
+      "purpose": "Situar el avance narrativo entre capítulos.",
+      "source": "remotion/src/components/motion/ChapterChecklistCard.tsx",
+      "source_sha256": "1ffba255110c82e6b416cc51396ea69fe9a4f90735fb4ef51169159baab8f818",
+      "accepted_properties": [
+        "checklistItems",
+        "completedIndex",
+        "complexity",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "RESOLUCION",
+        "EXPLICACION",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "action_items"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "CheatSheetSummaryCard",
+        "ChecklistTerminalCard",
+        "BlueprintStepLayout"
+      ],
+      "safe_fallback": "SceneResolution",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "CheatSheetSummaryCard": {
+      "purpose": "Recapitular pautas que el espectador puede aplicar.",
+      "source": "remotion/src/components/motion/CheatSheetSummaryCard.tsx",
+      "source_sha256": "61743fb3d62977de5d5ddaf5c14f505d5adb34d50bd1a8100c11145c9ab662dc",
+      "accepted_properties": [
+        "badge",
+        "complexity",
+        "ctaBadge",
+        "goldenRule",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "summarySteps",
+        "takeaway",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "RESOLUCION",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        6.0,
+        11.0
+      ],
+      "compatible_combinations": [
+        "SceneResolution",
+        "ChapterChecklistCard",
+        "FlashRecapCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ChecklistTerminalCard": {
+      "purpose": "Presentar pasos como comprobaciones de terminal.",
+      "source": "remotion/src/components/motion/ChecklistTerminalCard.tsx",
+      "source_sha256": "2404164995bb148df79026c1f53a9c9ef26c01cadc237b12a3395488c62b6f69",
+      "accepted_properties": [
+        "complexity",
+        "ctaLabel",
+        "directed",
+        "filename",
+        "mode",
+        "nodes",
+        "palette",
+        "seed",
+        "showButton",
+        "showCheckboxes",
+        "showStamp",
+        "singleLineText",
+        "stamp",
+        "stampAtFrame",
+        "strictContent",
+        "styleId",
+        "sublabel",
+        "title",
+        "tone",
+        "transitionAtFrame",
+        "typeAtFrame",
+        "typeWord"
+      ],
+      "required_property_groups": [
+        [
+          "singleLineText",
+          "nodes"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "action_items"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        9.5
+      ],
+      "compatible_combinations": [
+        "BlueprintStepLayout",
+        "ChapterChecklistCard",
+        "NeuroToggleSwitch"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ComicPanelsCard": {
+      "purpose": "Secuenciar una acción en viñetas.",
+      "source": "remotion/src/components/motion/ComicPanelsCard.tsx",
+      "source_sha256": "a12df2667577373df3fda76578e09323f28caba91a69841cc7ac7cd6d3f96784",
+      "accepted_properties": [
+        "complexity",
+        "imageSrc",
+        "nodes",
+        "palette",
+        "panelImages",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "PROBLEMA",
+        "METAFORA",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "SceneNarrative",
+        "InternalChatUI",
+        "DailyTimelineCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "CoverDepthTitle": {
+      "purpose": "Presentar el título delante de una imagen con profundidad.",
+      "source": "remotion/src/components/motion/CoverDepthTitle.tsx",
+      "source_sha256": "c88eebd7e537584d15d072587c5d77206316856be19778acf184124a882b7023",
+      "accepted_properties": [
+        "complexity",
+        "cutoutSrc",
+        "imageSrc",
+        "palette",
+        "seed",
+        "segmentStartSec",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "title"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "explicit_title"
+      ],
+      "ideal_duration_sec": [
+        3.2,
+        6.5
+      ],
+      "compatible_combinations": [
+        "SceneKineticTitle",
+        "SplitTypography",
+        "SpotlightCharacter"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "CrowdSimulation": {
+      "purpose": "Contrastar comportamiento colectivo e individual mediante figuras procedurales.",
+      "source": "remotion/src/components/motion/procedural/CharacterScenes.tsx",
+      "source_sha256": "0a0fd84efb000b80e8d8f08e8f50848ab59439ac106f4fd2188b2376fbd21145",
+      "accepted_properties": [
+        "complexity",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "CONTEXTO",
+        "PROBLEMA",
+        "METAFORA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.5
+      ],
+      "compatible_combinations": [
+        "SpotlightCharacter",
+        "WalkingCharacter",
+        "SplitShadowMetaphor"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "DailyTimelineCard": {
+      "purpose": "Distribuir acciones a lo largo de un día.",
+      "source": "remotion/src/components/motion/DailyTimelineCard.tsx",
+      "source_sha256": "47566c0bd9b855e728ec80df47526ecbed231be5a50f677cce78191bdccf8963",
+      "accepted_properties": [
+        "complexity",
+        "contextNote",
+        "hours",
+        "nodes",
+        "palette",
+        "seed",
+        "slotTags",
+        "spokenText",
+        "styleId",
+        "subtitle",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "PROBLEMA",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "ordered_steps"
+      ],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "SceneTimeline",
+        "AnimatedClock",
+        "TopoJourneyMap"
+      ],
+      "safe_fallback": "AnimatedClock",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "Day16HoursBarCard": {
+      "purpose": "Visualizar el reparto de horas disponibles.",
+      "source": "remotion/src/components/motion/Day16HoursBarCard.tsx",
+      "source_sha256": "4775d3384462bdab401dd2784367d418f8d2a35cfb9fff25829f79549a4bd2e1",
+      "accepted_properties": [
+        "complexity",
+        "dataMode",
+        "nodes",
+        "palette",
+        "seed",
+        "slices",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "PROBLEMA"
+      ],
+      "requires_quantitative_data": true,
+      "semantic_requirements": [
+        "quantitative_data"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "EnergyBudgetBars",
+        "DailyTimelineCard",
+        "AnimatedClock"
+      ],
+      "safe_fallback": "AnimatedClock",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "DistributionCurve": {
+      "purpose": "Explicar una distribución conceptual mediante curva.",
+      "source": "remotion/src/components/motion/procedural/MindAndDataScenes.tsx",
+      "source_sha256": "54c02e5ea7315f00ca11c4b940ae813c816d4560acec57010fa0753aeeba2200",
+      "accepted_properties": [
+        "complexity",
+        "palette",
+        "peakLabel",
+        "seed",
+        "styleId",
+        "title",
+        "xLabel"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONSECUENCIA",
+        "CONTRASTE"
+      ],
+      "requires_quantitative_data": true,
+      "semantic_requirements": [
+        "quantitative_data"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "LineChart",
+        "AnimatedCurveGauge",
+        "RadialProgress"
+      ],
+      "safe_fallback": "BrainVisualization",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "DominoChainViz": {
+      "purpose": "Mostrar causalidad encadenada.",
+      "source": "remotion/src/components/motion/DominoChainViz.tsx",
+      "source_sha256": "635579e69a9dcf97187006dafb0268281d29ee8da91cb0fd382824a724e4809c",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONSECUENCIA",
+        "EXPLICACION",
+        "METAFORA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "ForkPathViz",
+        "HabitLoopEscapeViz",
+        "ProgressStairs"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "EnergyBudgetBars": {
+      "purpose": "Comparar asignaciones de energía.",
+      "source": "remotion/src/components/motion/EnergyBudgetBars.tsx",
+      "source_sha256": "455d433bc49c1814b5fd800e3984e8cbd0d6ad65511230fa9b7260b411f4b0c6",
+      "accepted_properties": [
+        "complexity",
+        "dataMode",
+        "leaks",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "CONSECUENCIA",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "BioBatteryPulseCard",
+        "SceneInfographic",
+        "MentalSliderControl"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "FlashRecapCard": {
+      "purpose": "Recordar ideas previas en una recapitulación breve.",
+      "source": "remotion/src/components/motion/FlashRecapCard.tsx",
+      "source_sha256": "f542d5b65ca439d88bef626d5dad213ca8c3f11a7ee572481887754c4331e360",
+      "accepted_properties": [
+        "complexity",
+        "palette",
+        "recapItems",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "DESCUBRIMIENTO",
+        "RESOLUCION",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.0,
+        8.0
+      ],
+      "compatible_combinations": [
+        "CheatSheetSummaryCard",
+        "ChapterChecklistCard",
+        "SceneResolution"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "FlipMythCard": {
+      "purpose": "Revelar la explicación detrás de una creencia.",
+      "source": "remotion/src/components/motion/FlipMythCard.tsx",
+      "source_sha256": "adea30e1fe711fa3c2e01ffe26c7d41f12d8dfa927c9b5a2da6c46acb1a56abd",
+      "accepted_properties": [
+        "backBadge",
+        "complexity",
+        "directed",
+        "flipAtFrame",
+        "flipDurationFrames",
+        "flipWord",
+        "frontBadge",
+        "initialFace",
+        "myth",
+        "mythSub",
+        "mythTag",
+        "nodes",
+        "palette",
+        "seed",
+        "showUnderline",
+        "strictContent",
+        "styleId",
+        "syncWord",
+        "title",
+        "transitionAtFrame",
+        "transitionWord",
+        "truth",
+        "truthSub",
+        "truthTag"
+      ],
+      "required_property_groups": [
+        [
+          "myth"
+        ],
+        [
+          "truth"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "DESCUBRIMIENTO",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "myth_and_truth"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        8.5
+      ],
+      "compatible_combinations": [
+        "MythStrikethrough",
+        "LiveReframingCard",
+        "RedactedDossierCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ForkPathViz": {
+      "purpose": "Comparar consecuencias de dos caminos.",
+      "source": "remotion/src/components/motion/ForkPathViz.tsx",
+      "source_sha256": "c495f47e055525de414442672d4d580c4e23ea13cf6910bff088fdc7b646be16",
+      "accepted_properties": [
+        "complexity",
+        "downPathLabel",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title",
+        "upPathLabel"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "CONSECUENCIA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "contrast_pair"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "BalanceScaleViz",
+        "SceneBeforeAfter",
+        "WalkingCharacter"
+      ],
+      "safe_fallback": "WalkingCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "FreezeFrameAnnotation": {
+      "purpose": "Anotar una imagen detenida suministrada.",
+      "source": "remotion/src/components/motion/FreezeFrameAnnotation.tsx",
+      "source_sha256": "c0474dc327cdd758e662a2678b5902fbafb87529005b15c681de8876cbfc68f9",
+      "accepted_properties": [
+        "complexity",
+        "imageSrc",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "image_src"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "DESCUBRIMIENTO",
+        "EXPLICACION",
+        "CONTEXTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "visual_media_or_callout"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "XRayLoupeCard",
+        "RedactedDossierCard",
+        "StudyPaper3D"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "FrostedGlassCard": {
+      "purpose": "Aislar un concepto en una tarjeta translúcida.",
+      "source": "remotion/src/components/motion/FrostedGlassCard.tsx",
+      "source_sha256": "9665a443bb2b725e3915bf017a542d4a3d475a060bf78ee7005caa6286beb054",
+      "accepted_properties": [
+        "complexity",
+        "imageSrc",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "EXPLICACION",
+        "METAFORA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.5
+      ],
+      "compatible_combinations": [
+        "PaperHighlightCard",
+        "SceneQuote",
+        "SceneNarrative"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "HabitLoopEscapeViz": {
+      "purpose": "Mostrar un bucle de hábito y una salida.",
+      "source": "remotion/src/components/motion/HabitLoopEscapeViz.tsx",
+      "source_sha256": "388300c3e2bb0c69059088b7e1c2ee4bbdabe7dff81d09d036fb7968978dcf6f",
+      "accepted_properties": [
+        "complexity",
+        "cycleLabels",
+        "escapeLabel",
+        "loopLabel",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "EXPLICACION",
+        "METAFORA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "ThoughtLoop",
+        "DominoChainViz",
+        "NeuroToggleSwitch"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "IconGrid100Card": {
+      "purpose": "Representar proporciones en una cuadrícula de iconos.",
+      "source": "remotion/src/components/motion/IconGrid100Card.tsx",
+      "source_sha256": "9153ff7d4831e8925151624066d02dd68c0706c8145750ff0b8e04bc6f179955",
+      "accepted_properties": [
+        "complexity",
+        "highlightPct",
+        "palette",
+        "seed",
+        "spokenText",
+        "styleId",
+        "subCaption",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "DESCUBRIMIENTO",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": true,
+      "semantic_requirements": [
+        "quantitative_data"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.0
+      ],
+      "compatible_combinations": [
+        "CrowdSimulation",
+        "OdometerMetricCard",
+        "DistributionCurve"
+      ],
+      "safe_fallback": "CrowdSimulation",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "InfiniteMindWall": {
+      "purpose": "Mostrar acumulación de pensamientos en profundidad.",
+      "source": "remotion/src/components/motion/InfiniteMindWall.tsx",
+      "source_sha256": "9d976df3ef9f53389f13ffea57a9abe2c0c3447a9f393cae907a55417544feb0",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "METAFORA",
+        "CONTEXTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        6.0,
+        11.0
+      ],
+      "compatible_combinations": [
+        "MiroPostItBoard",
+        "OrbitalConceptHub",
+        "OnionLayersZoomCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "InternalChatUI": {
+      "purpose": "Dramatizar diálogo interno como conversación.",
+      "source": "remotion/src/components/motion/InternalChatUI.tsx",
+      "source_sha256": "7d4b3d02e80b87520744b194059917e7e5b0cfa9cb2e4bd5844fe8e69e62d398",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "stamp",
+        "statusLabel",
+        "styleId",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "CONTEXTO",
+        "CONTRASTE"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "chat_or_inner_dialogue"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "NotificationCascadeCard",
+        "SceneCharacterDialogue",
+        "YoutubeCommentCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "IsometricBentoWall": {
+      "purpose": "Relacionar piezas informativas en un mosaico isométrico.",
+      "source": "remotion/src/components/motion/IsometricBentoWall.tsx",
+      "source_sha256": "671e019a1bda167c7bd932ab13288fbe05a52397772dfaaaa5149700f126d5a2",
+      "accepted_properties": [
+        "badge",
+        "complexity",
+        "metricText",
+        "nodes",
+        "palette",
+        "seed",
+        "showCalendar",
+        "styleId",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.0
+      ],
+      "compatible_combinations": [
+        "CardCarousel3D",
+        "OrbitalConceptHub",
+        "BlueprintStepLayout"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "KineticPunchline": {
+      "purpose": "Enfatizar una frase de cierre.",
+      "source": "remotion/src/components/motion/KineticPunchline.tsx",
+      "source_sha256": "5267021cc6cb346e198c1c1435cd17ff50f35179dc1cb49850120129f9d6b240",
+      "accepted_properties": [
+        "complexity",
+        "palette",
+        "punchline",
+        "seed",
+        "segmentStartSec",
+        "spokenText",
+        "styleId",
+        "title",
+        "wordTimestamps"
+      ],
+      "required_property_groups": [
+        [
+          "punchline",
+          "title"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        2.0,
+        4.0
+      ],
+      "compatible_combinations": [
+        "SceneImpact",
+        "SplitTypography"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "LineChart": {
+      "purpose": "Mostrar una evolución temporal mediante línea.",
+      "source": "remotion/src/components/motion/procedural/MindAndDataScenes.tsx",
+      "source_sha256": "54c02e5ea7315f00ca11c4b940ae813c816d4560acec57010fa0753aeeba2200",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "seriesALabel",
+        "seriesBLabel",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONSECUENCIA",
+        "CONTRASTE",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "DistributionCurve",
+        "ProgressStairs",
+        "AnimatedCurveGauge"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "LiveDopamineLedger": {
+      "purpose": "Contraponer recompensa inmediata y saldo de esfuerzo.",
+      "source": "remotion/src/components/motion/LiveDopamineLedger.tsx",
+      "source_sha256": "c39bee47d984093da61954bb103fce369cadf64f3bd1bef83fc2386308a91be5",
+      "accepted_properties": [
+        "complexity",
+        "direction",
+        "headerPill",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "telemetryLabel",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "PROBLEMA",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "BrainVisualization",
+        "BalanceScaleViz",
+        "AnimatedCurveGauge"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "LiveReframingCard": {
+      "purpose": "Cambiar explícitamente el marco de una interpretación.",
+      "source": "remotion/src/components/motion/LiveReframingCard.tsx",
+      "source_sha256": "95aca6e32f3de0d6e9cec92e8afd73744e46540eebf5c144682848ef8452f6a6",
+      "accepted_properties": [
+        "complexity",
+        "directed",
+        "dropAtFrame",
+        "explicitSubtext",
+        "hideOldAfterDrop",
+        "newBadge",
+        "newBelief",
+        "newPrefix",
+        "nodes",
+        "oldBadge",
+        "oldBelief",
+        "oldPrefix",
+        "palette",
+        "reframePrefix",
+        "seed",
+        "strictContent",
+        "strikeAtFrame",
+        "strikeWord",
+        "styleId",
+        "sublabel",
+        "syncWord",
+        "title",
+        "transitionAtFrame",
+        "transitionWord"
+      ],
+      "required_property_groups": [
+        [
+          "oldBelief",
+          "nodes"
+        ],
+        [
+          "newBelief",
+          "nodes"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "DESCUBRIMIENTO",
+        "CONTRASTE",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "myth_and_truth"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        8.5
+      ],
+      "compatible_combinations": [
+        "FlipMythCard",
+        "MythStrikethrough",
+        "SplitTypography"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "LockedCardsDeckCard": {
+      "purpose": "Presentar opciones pendientes o bloqueadas.",
+      "source": "remotion/src/components/motion/LockedCardsDeckCard.tsx",
+      "source_sha256": "ea0214f9a0cd15f4a1c3e026a5efae024d5da40c0c3369b4c58e08ff9735586f",
+      "accepted_properties": [
+        "complexity",
+        "deckKeys",
+        "directed",
+        "nodes",
+        "palette",
+        "seed",
+        "strictContent",
+        "styleId",
+        "title",
+        "unlockStep"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "EXPLICACION",
+        "CONTEXTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "lock_reveal_keys"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "CardCarousel3D",
+        "RedactedDossierCard",
+        "OnionLayersZoomCard"
+      ],
+      "safe_fallback": "ThoughtLoop",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "Matrix2x2Card": {
+      "purpose": "Clasificar alternativas en dos ejes.",
+      "source": "remotion/src/components/motion/Matrix2x2Card.tsx",
+      "source_sha256": "4cc627d2a81c3974068d9eb4cb6a4e869d96b27eaac3b78c7fbe2fccf1f4aed4",
+      "accepted_properties": [
+        "axisLabel",
+        "complexity",
+        "nodes",
+        "palette",
+        "quadrants",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "EXPLICACION",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "matrix_four_quadrants"
+      ],
+      "ideal_duration_sec": [
+        5.5,
+        10.0
+      ],
+      "compatible_combinations": [
+        "BalanceScaleViz",
+        "SceneComparison",
+        "ForkPathViz"
+      ],
+      "safe_fallback": "BrainVisualization",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "MementoMoriDotsCard": {
+      "purpose": "Representar tiempo finito mediante puntos.",
+      "source": "remotion/src/components/motion/MementoMoriDotsCard.tsx",
+      "source_sha256": "3819fb408b1ce003c10e8485ebdac2ed2e9b9373e3f88e2e55ff3e5538ae4f89",
+      "accepted_properties": [
+        "complexity",
+        "directed",
+        "eyebrow",
+        "footerNote",
+        "lostDays",
+        "lostLabel",
+        "palette",
+        "remainingLabel",
+        "seed",
+        "strictContent",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "METAFORA",
+        "CONSECUENCIA",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "time_year_grid"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "AnimatedClock",
+        "SpotlightCharacter",
+        "PaperHighlightCard"
+      ],
+      "safe_fallback": "BioBatteryPulseCard",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "MentalNoiseDistortion": {
+      "purpose": "Representar interferencia mental mediante distorsión visual.",
+      "source": "remotion/src/components/motion/MentalNoiseDistortion.tsx",
+      "source_sha256": "714344a71147b3ee79836c4d2fa91501cd495246ee401e2081d5946d6a2491b5",
+      "accepted_properties": [
+        "chaosBadge",
+        "chaosSublabel",
+        "chaosTitle",
+        "cleanBadge",
+        "cleanSublabel",
+        "cleanTitle",
+        "complexity",
+        "cutAtFrame",
+        "directed",
+        "mode",
+        "nodes",
+        "palette",
+        "seed",
+        "showFlash",
+        "state",
+        "statusLabel",
+        "strictContent",
+        "styleId",
+        "title",
+        "transitionAtFrame"
+      ],
+      "required_property_groups": [
+        [
+          "title",
+          "chaosTitle",
+          "nodes"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "METAFORA",
+        "CONTRASTE"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.0,
+        8.5
+      ],
+      "compatible_combinations": [
+        "ThoughtLoop",
+        "SwarmToLaserViz",
+        "BioBatteryPulseCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "MentalSliderControl": {
+      "purpose": "Mostrar ajuste gradual de un estado mental.",
+      "source": "remotion/src/components/motion/MentalSliderControl.tsx",
+      "source_sha256": "7e7b22d8989970fb13ed67c7b33bdcab8dab22856ab5f55dce5e1e289361883b",
+      "accepted_properties": [
+        "complexity",
+        "dataMode",
+        "nodes",
+        "offLabel",
+        "onLabel",
+        "palette",
+        "seed",
+        "sliderLabel",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "RESOLUCION",
+        "CONTRASTE"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "NeuroToggleSwitch",
+        "EnergyBudgetBars",
+        "BioBatteryPulseCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "MiroPostItBoard": {
+      "purpose": "Organizar ideas en notas conectadas.",
+      "source": "remotion/src/components/motion/MiroPostItBoard.tsx",
+      "source_sha256": "012d88bcab948a37a5f12ece2be2e25297beea0fc7c5073704b9d4adfe17816a",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "noteTags",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONTEXTO",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "InfiniteMindWall",
+        "ChalkboardSketchCard",
+        "OrbitalConceptHub"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "MythStrikethrough": {
+      "purpose": "Tachar una creencia y presentar su corrección.",
+      "source": "remotion/src/components/motion/MythStrikethrough.tsx",
+      "source_sha256": "c016b4909b0c850bdf20e6e42932a481d5d41c91237e1a62b803847beaeea93c",
+      "accepted_properties": [
+        "complexity",
+        "myth",
+        "mythTag",
+        "palette",
+        "seed",
+        "styleId",
+        "title",
+        "truth",
+        "truthTag"
+      ],
+      "required_property_groups": [
+        [
+          "myth"
+        ],
+        [
+          "truth"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "myth_and_truth"
+      ],
+      "ideal_duration_sec": [
+        4.0,
+        8.0
+      ],
+      "compatible_combinations": [
+        "FlipMythCard",
+        "LiveReframingCard",
+        "RedactedDossierCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "NeuroToggleSwitch": {
+      "purpose": "Mostrar cambio entre dos estados.",
+      "source": "remotion/src/components/motion/NeuroToggleSwitch.tsx",
+      "source_sha256": "7b1ea5eb9d25a4303dc990d859cea51a0d110a6210a76ac58586327fe7281531",
+      "accepted_properties": [
+        "complexity",
+        "directed",
+        "endPct",
+        "flipAtFrame",
+        "meterLabel",
+        "mode",
+        "offBadge",
+        "offLabel",
+        "offStateLabel",
+        "offTag",
+        "onBadge",
+        "onLabel",
+        "onStateLabel",
+        "onTag",
+        "palette",
+        "seed",
+        "showMeter",
+        "showPercent",
+        "startPct",
+        "strictContent",
+        "styleId",
+        "title",
+        "tone",
+        "transitionAtFrame",
+        "transitionDurationFrames"
+      ],
+      "required_property_groups": [
+        [
+          "offLabel"
+        ],
+        [
+          "onLabel"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "RESOLUCION",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.0,
+        8.0
+      ],
+      "compatible_combinations": [
+        "MentalSliderControl",
+        "FlipMythCard",
+        "ChecklistTerminalCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "NotificationCascadeCard": {
+      "purpose": "Mostrar sobrecarga por notificaciones acumuladas.",
+      "source": "remotion/src/components/motion/NotificationCascadeCard.tsx",
+      "source_sha256": "2c520d6e5758e3f155473c4f438fe9e46a033969ba918e7ddaa9f01d053f684f",
+      "accepted_properties": [
+        "autoClear",
+        "bubbles",
+        "clearAtFrame",
+        "clearButtonLabel",
+        "complexity",
+        "directed",
+        "mode",
+        "nodes",
+        "notifications",
+        "palette",
+        "resolvedBadge",
+        "seed",
+        "showClearButton",
+        "state",
+        "statusLabel",
+        "strictContent",
+        "styleId",
+        "sublabel",
+        "title",
+        "transitionAtFrame"
+      ],
+      "required_property_groups": [
+        [
+          "notifications",
+          "nodes",
+          "title"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "CONTEXTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.0,
+        8.5
+      ],
+      "compatible_combinations": [
+        "InternalChatUI",
+        "MentalNoiseDistortion",
+        "OverTheShoulderHUD"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "OdometerMetricCard": {
+      "purpose": "Enfatizar una cifra mediante contador.",
+      "source": "remotion/src/components/motion/OdometerMetricCard.tsx",
+      "source_sha256": "0795ff103c1b8efbec88a8a9202f147efc5acf02199a11315cb304090ae1fa83",
+      "accepted_properties": [
+        "complexity",
+        "metricNumber",
+        "metricUnit",
+        "nodes",
+        "palette",
+        "seed",
+        "spokenText",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "DESCUBRIMIENTO",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": true,
+      "semantic_requirements": [
+        "quantitative_data"
+      ],
+      "ideal_duration_sec": [
+        4.0,
+        7.5
+      ],
+      "compatible_combinations": [
+        "IconGrid100Card",
+        "LineChart",
+        "StudyPaper3D"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "OnionLayersZoomCard": {
+      "purpose": "Revelar capas de una explicación.",
+      "source": "remotion/src/components/motion/OnionLayersZoomCard.tsx",
+      "source_sha256": "b4e0e19200f3f87ab19c8ffa6e94125510fd2146396e37799b80ac2a86635834",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "METAFORA",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "XRayLoupeCard",
+        "BrainVisualization",
+        "RedactedDossierCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "OrbitalConceptHub": {
+      "purpose": "Relacionar conceptos alrededor de un núcleo.",
+      "source": "remotion/src/components/motion/OrbitalConceptHub.tsx",
+      "source_sha256": "f69268262cf737aeb90c67fc975d5ea9556f3db95a6b35ad4e1293a62387143d",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONTEXTO",
+        "METAFORA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "InfiniteMindWall",
+        "IsometricBentoWall",
+        "MiroPostItBoard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "OutroEndScreen": {
+      "purpose": "Cerrar con una pregunta y destino de continuación.",
+      "source": "remotion/src/components/motion/OutroEndScreen.tsx",
+      "source_sha256": "d5fe522ef57d209bc9e15159211d9f94954e9f84a0d62b4385aaa7c9489aa375",
+      "accepted_properties": [
+        "bridgeLabel",
+        "channelHandle",
+        "channelTagline",
+        "complexity",
+        "directed",
+        "nextCardSubtext",
+        "outroVariant",
+        "palette",
+        "question",
+        "seed",
+        "segmentStartSec",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "question"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        8.0
+      ],
+      "compatible_combinations": [
+        "SceneResolution",
+        "CheatSheetSummaryCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "OverTheShoulderHUD": {
+      "purpose": "Presentar información junto a la perspectiva de un personaje.",
+      "source": "remotion/src/components/motion/OverTheShoulderHUD.tsx",
+      "source_sha256": "2479149b3c022343f33c87bdad9a3797dfae1552799ee58fd36616ca6230264f",
+      "accepted_properties": [
+        "cardTag",
+        "chipLabel",
+        "clockLabel",
+        "complexity",
+        "directed",
+        "footerBadge",
+        "nodes",
+        "palette",
+        "seed",
+        "statusBadge",
+        "strictContent",
+        "styleId",
+        "title",
+        "tone",
+        "visualTheme"
+      ],
+      "required_property_groups": [
+        [
+          "title",
+          "nodes"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "PROBLEMA",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "FreezeFrameAnnotation",
+        "NotificationCascadeCard",
+        "SceneNarrative"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "PaperHighlightCard": {
+      "purpose": "Destacar un pasaje de evidencia documental.",
+      "source": "remotion/src/components/motion/PaperHighlightCard.tsx",
+      "source_sha256": "0437ec7c63a7560b660cd10f459cff944fbb10efd81c3bcb569841edbd9ae0e0",
+      "accepted_properties": [
+        "complexity",
+        "directed",
+        "eyebrow",
+        "nodes",
+        "palette",
+        "quote",
+        "seed",
+        "strictContent",
+        "styleId",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "METAFORA",
+        "DESCUBRIMIENTO",
+        "RESOLUCION",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "dramatic_quote"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        9.5
+      ],
+      "compatible_combinations": [
+        "StudyPaper3D",
+        "SceneQuote",
+        "FrostedGlassCard"
+      ],
+      "safe_fallback": "FrostedGlassCard",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ProgressStairs": {
+      "purpose": "Representar progreso por escalones.",
+      "source": "remotion/src/components/motion/procedural/NarrativeAndWorldScenes.tsx",
+      "source_sha256": "faadf07eefcfde250f4b4feab0b21394c265702b8c55d02ac2af9d2aaf9dd123",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "RESOLUCION",
+        "CONSECUENCIA",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "ordered_steps"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "BlueprintStepLayout",
+        "WalkingCharacter",
+        "ChapterChecklistCard"
+      ],
+      "safe_fallback": "WalkingCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "QuickQuizCard": {
+      "purpose": "Plantear una elección o pregunta al espectador.",
+      "source": "remotion/src/components/motion/QuickQuizCard.tsx",
+      "source_sha256": "e1e15dc7d320df25c1b3f9ea48d047ea8c1558fe6337a14a932300c450e4f771",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "optionA",
+        "optionASub",
+        "optionB",
+        "optionBSub",
+        "palette",
+        "quizQuestion",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "CONTRASTE",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "quiz_question"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.0
+      ],
+      "compatible_combinations": [
+        "ForkPathViz",
+        "FlipMythCard",
+        "SearchAndTimerCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "RadarSkillsCard": {
+      "purpose": "Comparar dimensiones de una habilidad.",
+      "source": "remotion/src/components/motion/RadarSkillsCard.tsx",
+      "source_sha256": "492eb7f7abf86916337654d08038f33370ccfa05274d3f574f9a4d482dcb0172",
+      "accepted_properties": [
+        "complexity",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": true,
+      "semantic_requirements": [
+        "quantitative_data"
+      ],
+      "ideal_duration_sec": [
+        5.5,
+        10.0
+      ],
+      "compatible_combinations": [
+        "IsometricBentoWall",
+        "OrbitalConceptHub",
+        "SceneInfographic"
+      ],
+      "safe_fallback": "OrbitalConceptHub",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "RadialProgress": {
+      "purpose": "Mostrar avance proporcional en un anillo.",
+      "source": "remotion/src/components/motion/procedural/MindAndDataScenes.tsx",
+      "source_sha256": "54c02e5ea7315f00ca11c4b940ae813c816d4560acec57010fa0753aeeba2200",
+      "accepted_properties": [
+        "centerLabel",
+        "complexity",
+        "palette",
+        "seed",
+        "styleId",
+        "title",
+        "verifiedNumbers"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "RESOLUCION",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": true,
+      "semantic_requirements": [
+        "quantitative_data"
+      ],
+      "ideal_duration_sec": [
+        4.0,
+        8.5
+      ],
+      "compatible_combinations": [
+        "BioBatteryPulseCard",
+        "LineChart",
+        "MentalSliderControl"
+      ],
+      "safe_fallback": "BioBatteryPulseCard",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "RedactedDossierCard": {
+      "purpose": "Revelar información en un expediente.",
+      "source": "remotion/src/components/motion/RedactedDossierCard.tsx",
+      "source_sha256": "7e592e4b2ea8e400f5dd23150b7bdc454824e13e477d19b27ed5ba2c4c6f77a4",
+      "accepted_properties": [
+        "complexity",
+        "detail",
+        "nodes",
+        "palette",
+        "revealedLine",
+        "seed",
+        "stampWord",
+        "styleId",
+        "title",
+        "tone"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "DESCUBRIMIENTO",
+        "PROBLEMA",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "XRayLoupeCard",
+        "OnionLayersZoomCard",
+        "FlipMythCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneBeforeAfter": {
+      "purpose": "Comparar estados anterior y posterior.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "afterPoints",
+        "afterTag",
+        "afterTitle",
+        "badge",
+        "beforePoints",
+        "beforeTag",
+        "beforeTitle",
+        "complexity",
+        "eyebrow",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "beforeTitle"
+        ],
+        [
+          "afterTitle"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "CONSECUENCIA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "contrast_pair"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "SceneComparison",
+        "FlipMythCard",
+        "ForkPathViz"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneCharacterDialogue": {
+      "purpose": "Presentar diálogo de los personajes autorizados.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "complexity",
+        "dialogue",
+        "imageSrc",
+        "palette",
+        "seed",
+        "spokenText",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "CONTEXTO",
+        "CONTRASTE"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.5
+      ],
+      "compatible_combinations": [
+        "InternalChatUI",
+        "YoutubeCommentCard",
+        "SpotlightCharacter"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneComparison": {
+      "purpose": "Comparar dos lados explícitos.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "badge",
+        "compareCharacter",
+        "compareImageSrc",
+        "complexity",
+        "directed",
+        "eyebrow",
+        "imageSrc",
+        "leftItems",
+        "leftPoints",
+        "leftTag",
+        "leftTitle",
+        "nodes",
+        "palette",
+        "rightItems",
+        "rightPoints",
+        "rightTag",
+        "rightTitle",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "leftTitle"
+        ],
+        [
+          "rightTitle"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "EXPLICACION",
+        "PROBLEMA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "contrast_pair"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "BalanceScaleViz",
+        "SplitShadowMetaphor",
+        "Matrix2x2Card"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneExplanation": {
+      "purpose": "Relacionar una pregunta con sus nodos explicativos.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "badge",
+        "complexity",
+        "eyebrow",
+        "leftBranch",
+        "nodes",
+        "palette",
+        "rightBranch",
+        "rootQuestion",
+        "secondsTotal",
+        "seed",
+        "showTimer",
+        "styleId",
+        "timerLabel",
+        "title",
+        "typographyStyle"
+      ],
+      "required_property_groups": [
+        [
+          "nodes"
+        ],
+        [
+          "rootQuestion"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "PROBLEMA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "ForkPathViz",
+        "BlueprintStepLayout",
+        "OnionLayersZoomCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneImpact": {
+      "purpose": "Enfatizar una palabra de impacto.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "badge",
+        "cameraMotion",
+        "complexity",
+        "eyebrow",
+        "impactWord",
+        "palette",
+        "seed",
+        "styleId",
+        "title",
+        "visualIntensity"
+      ],
+      "required_property_groups": [
+        [
+          "impactWord",
+          "title"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "DESCUBRIMIENTO",
+        "CONTRASTE"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "explicit_title"
+      ],
+      "ideal_duration_sec": [
+        2.8,
+        5.5
+      ],
+      "compatible_combinations": [
+        "CoverDepthTitle",
+        "LiveReframingCard",
+        "SplitTypography"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneInfographic": {
+      "purpose": "Explicar cantidades mediante barras declaradas.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "bars",
+        "complexity",
+        "dataMode",
+        "highlightTag",
+        "metric1",
+        "metric1Label",
+        "metric1Suffix",
+        "metric2",
+        "metric2Label",
+        "metric2Suffix",
+        "metric3",
+        "metric3Label",
+        "metric3Suffix",
+        "nodes",
+        "palette",
+        "seed",
+        "sourceLabel",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "bars"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONSECUENCIA",
+        "CONTRASTE"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.0
+      ],
+      "compatible_combinations": [
+        "EnergyBudgetBars",
+        "LineChart",
+        "DistributionCurve"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneKineticTitle": {
+      "purpose": "Presentar un título con tipografía cinética.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "centerWord",
+        "complexity",
+        "eyebrow",
+        "leftSmall",
+        "palette",
+        "rightSmall",
+        "seed",
+        "styleId",
+        "subtext",
+        "subtitle",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "centerWord",
+          "title"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "DESCUBRIMIENTO",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "explicit_title"
+      ],
+      "ideal_duration_sec": [
+        3.0,
+        6.0
+      ],
+      "compatible_combinations": [
+        "CoverDepthTitle",
+        "SplitTypography",
+        "SceneNarrative"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneMetaphor": {
+      "purpose": "Explicar una metáfora mediante nodos o estados.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "afterText",
+        "badge",
+        "beforeText",
+        "complexity",
+        "eyebrow",
+        "myth",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title",
+        "truth"
+      ],
+      "required_property_groups": [
+        [
+          "nodes",
+          "beforeText"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "METAFORA",
+        "EXPLICACION",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "SplitShadowMetaphor",
+        "OnionLayersZoomCard",
+        "StudyPaper3D"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneNarrative": {
+      "purpose": "Acompañar una explicación narrativa con concepto y contexto.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "badge",
+        "cameraMotion",
+        "complexity",
+        "directed",
+        "explicitSubtext",
+        "eyebrow",
+        "imageSrc",
+        "palette",
+        "seed",
+        "statusLabel",
+        "styleId",
+        "title",
+        "visualIntensity",
+        "visualPauseFrames"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "CONTEXTO",
+        "PROBLEMA",
+        "METAFORA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "explicit_title"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        10.0
+      ],
+      "compatible_combinations": [
+        "PaperHighlightCard",
+        "FrostedGlassCard",
+        "SpotlightCharacter"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneQuote": {
+      "purpose": "Presentar una cita explícita.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "author",
+        "badge",
+        "complexity",
+        "eyebrow",
+        "palette",
+        "quote",
+        "seed",
+        "spokenText",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "quote"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "METAFORA",
+        "DESCUBRIMIENTO",
+        "RESOLUCION",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "dramatic_quote"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "PaperHighlightCard",
+        "StudyPaper3D",
+        "SpotlightCharacter"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneResolution": {
+      "purpose": "Cerrar el argumento con una conclusión aplicable.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "actionHighlight",
+        "badge",
+        "complexity",
+        "eyebrow",
+        "heroWord",
+        "palette",
+        "seed",
+        "spokenText",
+        "styleId",
+        "takeaway",
+        "title",
+        "typographyStyle"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "RESOLUCION",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "CheatSheetSummaryCard",
+        "ProgressStairs",
+        "SpotlightCharacter"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SceneTimeline": {
+      "purpose": "Ordenar hitos en una línea temporal.",
+      "source": "remotion/src/motion-system/SceneTemplates.tsx",
+      "source_sha256": "c7b5747067dc8ce5a3d6c04d76a16e00221ce0ea9b33b2299b198287f77ba65f",
+      "accepted_properties": [
+        "badge",
+        "complexity",
+        "eyebrow",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [
+        [
+          "nodes"
+        ]
+      ],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "EXPLICACION",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "ordered_steps"
+      ],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "DailyTimelineCard",
+        "TopoJourneyMap",
+        "BlueprintStepLayout"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ScrambleRevealCard": {
+      "purpose": "Revelar texto mediante sustitución de caracteres.",
+      "source": "remotion/src/components/motion/ScrambleRevealCard.tsx",
+      "source_sha256": "790a2c02c12460cc1b3cb940c016400333dd6ed65636eb8ec2d95b18ae4f0bfe",
+      "accepted_properties": [
+        "badgeSuffix",
+        "complexity",
+        "decodeAtFrame",
+        "directed",
+        "direction",
+        "eraseAtFrame",
+        "erasedBadge",
+        "initialBadge",
+        "lockedBadge",
+        "mode",
+        "nodes",
+        "palette",
+        "seed",
+        "showFlash",
+        "strictContent",
+        "styleId",
+        "sublabel",
+        "title",
+        "transitionAtFrame",
+        "unlockedBadge"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "DESCUBRIMIENTO",
+        "PROBLEMA",
+        "HOOK"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "explicit_title"
+      ],
+      "ideal_duration_sec": [
+        4.0,
+        8.0
+      ],
+      "compatible_combinations": [
+        "RedactedDossierCard",
+        "MentalNoiseDistortion",
+        "SplitTypography"
+      ],
+      "safe_fallback": "ThoughtLoop",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SearchAndTimerCard": {
+      "purpose": "Representar búsqueda y presión temporal.",
+      "source": "remotion/src/components/motion/SearchAndTimerCard.tsx",
+      "source_sha256": "ffa098fc9df34e62bf5e82e144d684cd82842d23242b3fecc394d11fa7252e2f",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "queryText",
+        "ruleMinutes",
+        "seed",
+        "styleId",
+        "title",
+        "uiMode"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "CONTEXTO",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "search_or_timer"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "QuickQuizCard",
+        "YoutubeCommentCard",
+        "AnimatedClock"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SplitShadowMetaphor": {
+      "purpose": "Contraponer dos facetas de un conflicto.",
+      "source": "remotion/src/components/motion/SplitShadowMetaphor.tsx",
+      "source_sha256": "e5987289eb6aa6cd0fa8bff45338a64728c37b1b77a7d52bae4b7f93144fc3c4",
+      "accepted_properties": [
+        "complexity",
+        "finale",
+        "leftSub",
+        "leftTag",
+        "leftTitle",
+        "palette",
+        "rightSub",
+        "rightTag",
+        "rightTitle",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "METAFORA",
+        "PROBLEMA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "contrast_pair"
+      ],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "SpotlightCharacter",
+        "SceneComparison",
+        "OnionLayersZoomCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SplitTypography": {
+      "purpose": "Contraponer dos expresiones tipográficas.",
+      "source": "remotion/src/components/motion/procedural/NarrativeAndWorldScenes.tsx",
+      "source_sha256": "faadf07eefcfde250f4b4feab0b21394c265702b8c55d02ac2af9d2aaf9dd123",
+      "accepted_properties": [
+        "complexity",
+        "headline",
+        "impactWord",
+        "leftText",
+        "palette",
+        "rightText",
+        "seed",
+        "styleId",
+        "sublabel",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "CONTRASTE",
+        "DESCUBRIMIENTO",
+        "PAYOFF"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "contrast_pair"
+      ],
+      "ideal_duration_sec": [
+        3.0,
+        6.5
+      ],
+      "compatible_combinations": [
+        "CoverDepthTitle",
+        "LiveReframingCard",
+        "SceneQuote"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SpotlightCharacter": {
+      "purpose": "Concentrar la atención sobre un personaje procedural.",
+      "source": "remotion/src/components/motion/procedural/CharacterScenes.tsx",
+      "source_sha256": "0a0fd84efb000b80e8d8f08e8f50848ab59439ac106f4fd2188b2376fbd21145",
+      "accepted_properties": [
+        "complexity",
+        "label",
+        "palette",
+        "seed",
+        "spokenText",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "CONTEXTO",
+        "PROBLEMA",
+        "METAFORA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        10.0
+      ],
+      "compatible_combinations": [
+        "WalkingCharacter",
+        "SplitShadowMetaphor",
+        "CrowdSimulation"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "StreakHeatmapCard": {
+      "purpose": "Mostrar continuidad de una práctica por días.",
+      "source": "remotion/src/components/motion/StreakHeatmapCard.tsx",
+      "source_sha256": "d2fcfb298478f654f4ddd0d2d1c80ae4bffe24e254c52c49313a2beca269fcac",
+      "accepted_properties": [
+        "complexity",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "CONSECUENCIA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        9.5
+      ],
+      "compatible_combinations": [
+        "DailyTimelineCard",
+        "ProgressStairs",
+        "LineChart"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "StudyPaper3D": {
+      "purpose": "Presentar evidencia como documento en perspectiva.",
+      "source": "remotion/src/components/motion/StudyPaper3D.tsx",
+      "source_sha256": "9949f05389a36931872cd79aa5b560a7ec4edd64be14bab36bbabad1f5730098",
+      "accepted_properties": [
+        "complexity",
+        "excerpt",
+        "footnote",
+        "nodes",
+        "palette",
+        "seed",
+        "segmentStartSec",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "EXPLICACION",
+        "METAFORA",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "PaperHighlightCard",
+        "ChalkboardSketchCard",
+        "RedactedDossierCard"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "SwarmToLaserViz": {
+      "purpose": "Contrastar dispersión y concentración.",
+      "source": "remotion/src/components/motion/SwarmToLaserViz.tsx",
+      "source_sha256": "d1f3f971a89ed35d2e07986f46391b9f75811837f0806807e1e523e31a1cb95c",
+      "accepted_properties": [
+        "afterBadge",
+        "alignAtFrame",
+        "beforeBadge",
+        "complexity",
+        "directed",
+        "palette",
+        "seed",
+        "strictContent",
+        "styleId",
+        "targetLabel",
+        "title",
+        "transitionAtFrame"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTRASTE",
+        "RESOLUCION",
+        "DESCUBRIMIENTO"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "MentalNoiseDistortion",
+        "NeuroToggleSwitch",
+        "SpotlightCharacter"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "ThoughtLoop": {
+      "purpose": "Representar repetición de pensamiento.",
+      "source": "remotion/src/components/motion/procedural/MindAndDataScenes.tsx",
+      "source_sha256": "54c02e5ea7315f00ca11c4b940ae813c816d4560acec57010fa0753aeeba2200",
+      "accepted_properties": [
+        "complexity",
+        "escapeLabel",
+        "loopLabel",
+        "nodes",
+        "palette",
+        "seed",
+        "showEscape",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "PROBLEMA",
+        "METAFORA",
+        "EXPLICACION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "HabitLoopEscapeViz",
+        "BrainVisualization",
+        "MentalNoiseDistortion"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "TopoJourneyMap": {
+      "purpose": "Situar un recorrido con hitos.",
+      "source": "remotion/src/components/motion/TopoJourneyMap.tsx",
+      "source_sha256": "73b2140eef3a21cafd725432e55fc06b9a8a20a32891861ea0822bc23e2b07d5",
+      "accepted_properties": [
+        "complexity",
+        "directed",
+        "nodes",
+        "palette",
+        "seed",
+        "strictContent",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "METAFORA",
+        "RESOLUCION",
+        "CONSECUENCIA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "ordered_steps"
+      ],
+      "ideal_duration_sec": [
+        5.5,
+        10.5
+      ],
+      "compatible_combinations": [
+        "WalkingCharacter",
+        "ProgressStairs",
+        "DailyTimelineCard"
+      ],
+      "safe_fallback": "WalkingCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "WalkingCharacter": {
+      "purpose": "Representar desplazamiento procedural de un personaje.",
+      "source": "remotion/src/components/motion/procedural/CharacterScenes.tsx",
+      "source_sha256": "0a0fd84efb000b80e8d8f08e8f50848ab59439ac106f4fd2188b2376fbd21145",
+      "accepted_properties": [
+        "complexity",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "CONTEXTO",
+        "METAFORA",
+        "CONSECUENCIA",
+        "RESOLUCION"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        5.0,
+        10.0
+      ],
+      "compatible_combinations": [
+        "TopoJourneyMap",
+        "ProgressStairs",
+        "SpotlightCharacter"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "XRayLoupeCard": {
+      "purpose": "Inspeccionar una capa oculta mediante lupa.",
+      "source": "remotion/src/components/motion/XRayLoupeCard.tsx",
+      "source_sha256": "739e15dd71cbc9155e971c601d397696276206bcbf31aafd32b523514c84fbfa",
+      "accepted_properties": [
+        "complexity",
+        "imageSrc",
+        "nodes",
+        "palette",
+        "seed",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "DESCUBRIMIENTO",
+        "EXPLICACION",
+        "METAFORA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [],
+      "ideal_duration_sec": [
+        4.5,
+        9.0
+      ],
+      "compatible_combinations": [
+        "OnionLayersZoomCard",
+        "RedactedDossierCard",
+        "FreezeFrameAnnotation"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    },
+    "YoutubeCommentCard": {
+      "purpose": "Representar una pregunta de audiencia como comentario.",
+      "source": "remotion/src/components/motion/YoutubeCommentCard.tsx",
+      "source_sha256": "3069daf1309f50a43ef9d0535111de98c96219055b239eab2b1a72d7711001da",
+      "accepted_properties": [
+        "authorHandle",
+        "badge",
+        "commentText",
+        "complexity",
+        "directed",
+        "dramatized",
+        "likes",
+        "nodes",
+        "palette",
+        "seed",
+        "strictContent",
+        "styleId",
+        "title"
+      ],
+      "required_property_groups": [],
+      "media_inputs_read": [],
+      "narrative_functions": [
+        "HOOK",
+        "CONTEXTO",
+        "PROBLEMA"
+      ],
+      "requires_quantitative_data": false,
+      "semantic_requirements": [
+        "authorized_comment"
+      ],
+      "ideal_duration_sec": [
+        4.5,
+        8.5
+      ],
+      "compatible_combinations": [
+        "InternalChatUI",
+        "SearchAndTimerCard",
+        "SceneCharacterDialogue"
+      ],
+      "safe_fallback": "SpotlightCharacter",
+      "notes": "Unified source-inspected + semantic contract; author explicit content without placeholders."
+    }
+  },
+  "unit_direction_forbidden_timing_fields": [
+    "start_sec",
+    "end_sec",
+    "start_ms",
+    "end_ms",
+    "duration_sec",
+    "start_frame",
+    "end_frame",
+    "duration_frames"
+  ],
+  "universal_fallback_discouraged": [
+    "SpotlightCharacter",
+    "WalkingCharacter",
+    "AnimatedClock",
+    "BrainVisualization",
+    "ThoughtLoop",
+    "CrowdSimulation"
+  ],
+  "property_shapes": {
+    "label": {
+      "type": "string"
+    },
+    "syncWord": {
+      "type": "string"
+    },
+    "strikeWord": {
+      "type": "string"
+    },
+    "rightTitle": {
+      "type": "string"
+    },
+    "impactWord": {
+      "type": "string"
+    },
+    "onStateLabel": {
+      "type": "string"
+    },
+    "flipWord": {
+      "type": "string"
+    },
+    "leftTitle": {
+      "type": "string"
+    },
+    "oldBelief": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "string"
+    },
+    "onLabel": {
+      "type": "string"
+    },
+    "unlockedBadge": {
+      "type": "string"
+    },
+    "eyebrow": {
+      "type": "string"
+    },
+    "reframePrefix": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string"
+    },
+    "clockLabel": {
+      "type": "string"
+    },
+    "afterText": {
+      "type": "string"
+    },
+    "offStateLabel": {
+      "type": "string"
+    },
+    "badgeSuffix": {
+      "type": "string"
+    },
+    "sublabel": {
+      "type": "string"
+    },
+    "takeaway": {
+      "type": "string"
+    },
+    "centerWord": {
+      "type": "string"
+    },
+    "footerBadge": {
+      "type": "string"
+    },
+    "targetLabel": {
+      "type": "string"
+    },
+    "beforeTitle": {
+      "type": "string"
+    },
+    "bridgeLabel": {
+      "type": "string"
+    },
+    "cleanTitle": {
+      "type": "string"
+    },
+    "offTag": {
+      "type": "string"
+    },
+    "filename": {
+      "type": "string"
+    },
+    "meterTitle": {
+      "type": "string"
+    },
+    "truth": {
+      "type": "string"
+    },
+    "newBelief": {
+      "type": "string"
+    },
+    "dialogue": {
+      "type": "string"
+    },
+    "myth": {
+      "type": "string"
+    },
+    "offBadge": {
+      "type": "string"
+    },
+    "erasedBadge": {
+      "type": "string"
+    },
+    "clearButtonLabel": {
+      "type": "string"
+    },
+    "chaosBadge": {
+      "type": "string"
+    },
+    "initialBadge": {
+      "type": "string"
+    },
+    "heroWord": {
+      "type": "string"
+    },
+    "statusLabel": {
+      "type": "string"
+    },
+    "onBadge": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "rightText": {
+      "type": "string"
+    },
+    "truthTag": {
+      "type": "string"
+    },
+    "chaosTitle": {
+      "type": "string"
+    },
+    "quote": {
+      "type": "string"
+    },
+    "punchline": {
+      "type": "string"
+    },
+    "cardTag": {
+      "type": "string"
+    },
+    "statusBadge": {
+      "type": "string"
+    },
+    "leftText": {
+      "type": "string"
+    },
+    "queryText": {
+      "type": "string"
+    },
+    "cleanBadge": {
+      "type": "string"
+    },
+    "afterTitle": {
+      "type": "string"
+    },
+    "afterBadge": {
+      "type": "string"
+    },
+    "rightBadge": {
+      "type": "string"
+    },
+    "levelLabel": {
+      "type": "string"
+    },
+    "beforeBadge": {
+      "type": "string"
+    },
+    "beforeText": {
+      "type": "string"
+    },
+    "frontBadge": {
+      "type": "string"
+    },
+    "ctaLabel": {
+      "type": "string"
+    },
+    "resolvedBadge": {
+      "type": "string"
+    },
+    "lockedBadge": {
+      "type": "string"
+    },
+    "newBadge": {
+      "type": "string"
+    },
+    "meterLabel": {
+      "type": "string"
+    },
+    "backBadge": {
+      "type": "string"
+    },
+    "visualTheme": {
+      "type": "string"
+    },
+    "truthSub": {
+      "type": "string"
+    },
+    "rootQuestion": {
+      "type": "string"
+    },
+    "explicitSubtext": {
+      "type": "string"
+    },
+    "singleLineText": {
+      "type": "string"
+    },
+    "onTag": {
+      "type": "string"
+    },
+    "actionHighlight": {
+      "type": "string"
+    },
+    "oldPrefix": {
+      "type": "string"
+    },
+    "newPrefix": {
+      "type": "string"
+    },
+    "offLabel": {
+      "type": "string"
+    },
+    "mythSub": {
+      "type": "string"
+    },
+    "chaosSublabel": {
+      "type": "string"
+    },
+    "transitionWord": {
+      "type": "string"
+    },
+    "mythTag": {
+      "type": "string"
+    },
+    "cleanSublabel": {
+      "type": "string"
+    },
+    "typeWord": {
+      "type": "string"
+    },
+    "oldBadge": {
+      "type": "string"
+    },
+    "chipLabel": {
+      "type": "string"
+    },
+    "stamp": {
+      "type": "string"
+    },
+    "showEscape": {
+      "type": "boolean"
+    },
+    "showUnderline": {
+      "type": "boolean"
+    },
+    "showBatteryPercent": {
+      "type": "boolean"
+    },
+    "showMeter": {
+      "type": "boolean"
+    },
+    "showFlash": {
+      "type": "boolean"
+    },
+    "showClearButton": {
+      "type": "boolean"
+    },
+    "hideOldAfterDrop": {
+      "type": "boolean"
+    },
+    "showPercent": {
+      "type": "boolean"
+    },
+    "showStamp": {
+      "type": "boolean"
+    },
+    "showCheckboxes": {
+      "type": "boolean"
+    },
+    "strictContent": {
+      "type": "boolean"
+    },
+    "showButton": {
+      "type": "boolean"
+    },
+    "showBpm": {
+      "type": "boolean"
+    },
+    "autoClear": {
+      "type": "boolean"
+    },
+    "eraseAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "transitionDurationFrames": {
+      "type": "number",
+      "minimum": 0
+    },
+    "startPct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "alignAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "flipDurationFrames": {
+      "type": "number",
+      "minimum": 0
+    },
+    "midLevel": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "calmAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "decodeAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ruleMinutes": {
+      "type": "number",
+      "minimum": 0
+    },
+    "flipAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "startBpm": {
+      "type": "number",
+      "minimum": 0
+    },
+    "typeAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "dropAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "endPct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "endBpm": {
+      "type": "number",
+      "minimum": 0
+    },
+    "startLevel": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "cutAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "endLevel": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "clearAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "strikeAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "transitionAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "stampAtFrame": {
+      "type": "number",
+      "minimum": 0
+    },
+    "leftPoints": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3
+    },
+    "beforePoints": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3
+    },
+    "afterPoints": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3
+    },
+    "rightPoints": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "chaos",
+        "checklist",
+        "clean",
+        "clear",
+        "decode",
+        "dissolve",
+        "distraction",
+        "drain",
+        "erase",
+        "hold_off",
+        "hold_on",
+        "noise",
+        "note",
+        "off_to_on",
+        "on_to_off",
+        "recover",
+        "resolved",
+        "single_line",
+        "stable",
+        "transition"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "clean",
+        "clear",
+        "distraction",
+        "drain",
+        "noise",
+        "recover",
+        "stable",
+        "transition"
+      ]
+    },
+    "trajectory": {
+      "type": "string",
+      "enum": [
+        "drain",
+        "recover",
+        "stable"
+      ]
+    },
+    "tone": {
+      "type": "string",
+      "enum": [
+        "alert",
+        "neutral",
+        "positive",
+        "rest"
+      ]
+    },
+    "initialFace": {
+      "type": "string",
+      "enum": [
+        "back",
+        "front"
+      ]
+    },
+    "uiMode": {
+      "type": "string",
+      "enum": [
+        "search",
+        "timer"
+      ]
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "decode",
+        "dissolve",
+        "erase"
+      ]
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6
+    },
+    "bars": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5
+    },
+    "palette": {
+      "type": "object"
+    },
+    "leftBranch": {
+      "type": "object"
+    },
+    "rightBranch": {
+      "type": "object"
+    },
+    "notifications": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5
+    }
+  },
+  "audiovisual_units_version": 1
+}

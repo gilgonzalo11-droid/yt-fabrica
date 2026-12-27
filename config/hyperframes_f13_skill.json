@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "skill_id": "hyperframes-f13",
+  "engine": "hyperframes",
+  "pinned_version": "0.9.104",
+  "license": "Apache-2.0",
+  "budget_usd": 0.0,
+  "telemetry_disabled": true,
+  "accessible_to_f13_agents": [
+    "montaje",
+    "direccion_visual",
+    "control_calidad"
+  ],
+  "local_free_commercial_capabilities": {
+    "hyperframes": {
+      "enabled": true,
+      "commercial_ok": true,
+      "scope": "Composición HTML5/CSS/SVG/GSAP determinista 1920x1080@30fps offline"
+    },
+    "hyperframes_cli": {
+      "enabled": true,
+      "commercial_ok": true,
+      "commands_allowed": ["render", "check", "lint", "snapshot", "measure", "doctor"],
+      "commands_blocked": ["publish", "login", "open"]
+    },
+    "hyperframes_registry_patterns": {
+      "enabled": true,
+      "commercial_ok": true,
+      "archetypes": [
+        "circuit_diagram",
+        "split_contrast_cards",
+        "kinetic_metaphor",
+        "progressive_gauge",
+        "timeline_evolution",
+        "spotlight_concept",
+        "articulated_trio_diagram"
+      ]
+    },
+    "media_use_local": {
+      "enabled": true,
+      "commercial_ok": true,
+      "scope": "Uso exclusivo de imágenes Flow/Nano Banana ya verificadas, voz maestra aprobada y SFX/música con derechos M2"
+    },
+    "gsap_local_vendored": {
+      "enabled": true,
+      "version": "3.15.0",
+      "commercial_ok": true,
+      "allowed_properties": ["opacity", "x", "y", "scale", "scaleX", "scaleY", "rotation", "width", "height", "visibility", "strokeDashoffset"]
+    }
+  },
+  "excluded_paid_or_cloud_features": [
+    "hyperframes publish / HeyGen cloud",
+    "Framey Pro / reverse-any-video Pro / style-sampling Pro",
+    "External CDN scripts or remote media fetches",
+    "Heavy local TTS (Kokoro) or MusicGen weights"
+  ],
+  "layout_safety_rules": {
+    "canvas": {"width": 1920, "height": 1080, "fps": 30},
+    "z_index_layers": {
+      "background": 1,
+      "scene_media_or_svg": 10,
+      "editorial_overlays": 30,
+      "subtitles_safe_layer": 60,
+      "closing_fade_overlay": 90
+    },
+    "subtitle_safe_zone": {
+      "bottom_px": 64,
+      "side_margin_px": 110,
+      "max_height_px": 156,
+      "never_stretch_full_height": true
+    },
+    "require_zero_lint_errors_for_production": true,
+    "deterministic_only": true
+  },
+  "hardware_limits": {
+    "max_workers": 2,
+    "frames_cache_dir": "off",
+    "max_scene_render_timeout_sec": 180,
+    "max_full_render_timeout_sec": 600,
+    "max_dom_nodes_per_generative_scene": 120
+  }
+}

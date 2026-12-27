@@ -1,0 +1,16 @@
+{
+  "name": "reinicia-remotion-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "frames": "bun run frames.js",
+    "make-sfx": "bun run scripts/make-sfx.mjs",
+    "validate-plan": "bun run scripts/validate-plan.ts",
+    "qa:stills": "bun run scripts/qa-stills.ts",
+    "qa:contact-sheet": "bun run scripts/contact-sheet.ts",
+    "render:thumbs": "bun run scripts/render-thumbnails.ts",
+    "studio": "bunx --bun remotion studio src/index.ts",
+    "render": "bunx --bun remotion render src/index.ts ReiniciaMaster --concurrency=2 --crf=22"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "regla_oro": "Usar SIEMPRE el bloque prompt_en exacto de cada personaje con vestimenta oscura completa de cuerpo entero (parte superior + pantalón largo oscuro) y cerrar con el sufijo cinematográfico oficial. Prohibido Pixar, Disney, torsos desnudos o ropa interior.",
+  "closing_suffix_en": ", fully dressed in dark sleeved top and dark long pants, clean text-free environment with zero written letters or words on walls or boards, cinematic moody rim lighting, minimalist dark studio aesthetic, 16:9 widescreen",
+  "negative_prompt": "text, watermark, letters, blurry, shirtless, bare chest, bare torso, naked, topless, underwear, boxers, shorts, Pixar, Disney, extra limbs, deformed hands",
+  "personajes": {
+    "EL_AHORA": {
+      "nombre": "El Ahora / El Ayer (Amarillo Sólido)",
+      "color_subtitulos_hex": "#FFD60A",
+      "prompt_en": "Stylized 3D CGI animation, cartoon CGI render, solid matte yellow-skinned male character fully dressed wearing a dark charcoal gray long-sleeve hoodie and dark gray long jogger pants, subtle tired under-eye circles, anxious and overwhelmed expression"
+    },
+    "EL_MANANA": {
+      "nombre": "El Mañana (Violeta Sólido)",
+      "color_subtitulos_hex": "#9D4EDD",
+      "prompt_en": "Stylized 3D CGI animation, cartoon CGI render, solid matte violet-purple-skinned male character fully dressed wearing a relaxed dark slate long-sleeve sweater and dark navy long trousers, charismatic persuasive smirk"
+    },
+    "EL_HOY": {
+      "nombre": "El Hoy (Verde Agua / Menta Sólido)",
+      "color_subtitulos_hex": "#00F5D4",
+      "prompt_en": "Stylized 3D CGI animation, cartoon CGI render, athletic solid matte teal-mint-skinned male character fully dressed wearing a fitted black crew-neck t-shirt and black long athletic trousers, calm, sharp and determined expression"
+    },
+    "PLANO_CONJUNTO": {
+      "nombre": "Trío Completo (Amarillo + Violeta + Verde Agua)",
+      "color_subtitulos_hex": "#00F5D4",
+      "prompt_en": "Stylized 3D CGI animation, cartoon CGI render, three stylized male characters fully dressed in dark minimalist tops and dark long pants: one solid matte yellow-skinned in a dark charcoal gray hoodie and gray joggers looking anxious, one solid matte violet-purple-skinned in a dark slate sweater and dark trousers with a persuasive smirk, and one athletic solid matte teal-mint-skinned in a fitted black crew-neck t-shirt and black long pants looking calm and determined"
+    }
+  }
+}

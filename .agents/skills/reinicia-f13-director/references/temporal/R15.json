@@ -1,0 +1,806 @@
+{
+ "id": 15,
+ "file": "8df065fed9cb36101f293c04f7ef3eb3.mp4",
+ "duration": 97.46666666666667,
+ "frames_expected": 2924,
+ "frames_decoded": 2924,
+ "fps": 30.0,
+ "decode_exit": 0,
+ "audio_exit": 0,
+ "audio_samples": 1558895,
+ "diff_median": 0.294,
+ "diff_p95": 5.693,
+ "cut_candidates": [
+  4.73,
+  12.53,
+  50.33,
+  93.47
+ ],
+ "seconds": [
+  {
+   "s": 0,
+   "diff_mean": 0.2,
+   "diff_p95": 0.474,
+   "audio_rms_dbfs": -11.61,
+   "audio_low_fraction": 0.1,
+   "audio_peak_dbfs": 0.79
+  },
+  {
+   "s": 1,
+   "diff_mean": 0.528,
+   "diff_p95": 0.709,
+   "audio_rms_dbfs": -12.6,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.48
+  },
+  {
+   "s": 2,
+   "diff_mean": 0.153,
+   "diff_p95": 0.218,
+   "audio_rms_dbfs": -13.16,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.44
+  },
+  {
+   "s": 3,
+   "diff_mean": 0.653,
+   "diff_p95": 1.356,
+   "audio_rms_dbfs": -13.99,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": 0.53
+  },
+  {
+   "s": 4,
+   "diff_mean": 4.568,
+   "diff_p95": 21.233,
+   "audio_rms_dbfs": -14.41,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -3.28
+  },
+  {
+   "s": 5,
+   "diff_mean": 0.713,
+   "diff_p95": 1.387,
+   "audio_rms_dbfs": -12.22,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.2
+  },
+  {
+   "s": 6,
+   "diff_mean": 0.631,
+   "diff_p95": 1.244,
+   "audio_rms_dbfs": -15.03,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -3.45
+  },
+  {
+   "s": 7,
+   "diff_mean": 0.356,
+   "diff_p95": 0.989,
+   "audio_rms_dbfs": -11.56,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": 0.63
+  },
+  {
+   "s": 8,
+   "diff_mean": 0.626,
+   "diff_p95": 1.496,
+   "audio_rms_dbfs": -11.61,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": 0.66
+  },
+  {
+   "s": 9,
+   "diff_mean": 1.568,
+   "diff_p95": 3.627,
+   "audio_rms_dbfs": -13.16,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -1.87
+  },
+  {
+   "s": 10,
+   "diff_mean": 0.688,
+   "diff_p95": 2.031,
+   "audio_rms_dbfs": -14.36,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.12
+  },
+  {
+   "s": 11,
+   "diff_mean": 0.402,
+   "diff_p95": 0.637,
+   "audio_rms_dbfs": -14.04,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.53
+  },
+  {
+   "s": 12,
+   "diff_mean": 6.501,
+   "diff_p95": 25.389,
+   "audio_rms_dbfs": -14.76,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -3.25
+  },
+  {
+   "s": 13,
+   "diff_mean": 0.176,
+   "diff_p95": 0.259,
+   "audio_rms_dbfs": -13.01,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.41
+  },
+  {
+   "s": 14,
+   "diff_mean": 0.421,
+   "diff_p95": 0.514,
+   "audio_rms_dbfs": -13.22,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -2.57
+  },
+  {
+   "s": 15,
+   "diff_mean": 0.677,
+   "diff_p95": 0.857,
+   "audio_rms_dbfs": -12.44,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.39
+  },
+  {
+   "s": 16,
+   "diff_mean": 0.396,
+   "diff_p95": 0.6,
+   "audio_rms_dbfs": -14.99,
+   "audio_low_fraction": 0.1,
+   "audio_peak_dbfs": -0.12
+  },
+  {
+   "s": 17,
+   "diff_mean": 0.813,
+   "diff_p95": 1.988,
+   "audio_rms_dbfs": -14.45,
+   "audio_low_fraction": 0.1,
+   "audio_peak_dbfs": -1.42
+  },
+  {
+   "s": 18,
+   "diff_mean": 2.452,
+   "diff_p95": 14.695,
+   "audio_rms_dbfs": -16.28,
+   "audio_low_fraction": 0.1,
+   "audio_peak_dbfs": -3.38
+  },
+  {
+   "s": 19,
+   "diff_mean": 1.07,
+   "diff_p95": 3.59,
+   "audio_rms_dbfs": -12.26,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -0.41
+  },
+  {
+   "s": 20,
+   "diff_mean": 0.124,
+   "diff_p95": 0.337,
+   "audio_rms_dbfs": -19.38,
+   "audio_low_fraction": 0.2,
+   "audio_peak_dbfs": -1.16
+  },
+  {
+   "s": 21,
+   "diff_mean": 3.15,
+   "diff_p95": 6.366,
+   "audio_rms_dbfs": -13.29,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": 0.83
+  },
+  {
+   "s": 22,
+   "diff_mean": 0.073,
+   "diff_p95": 0.178,
+   "audio_rms_dbfs": -19.22,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.81
+  },
+  {
+   "s": 23,
+   "diff_mean": 4.984,
+   "diff_p95": 9.405,
+   "audio_rms_dbfs": -17.5,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.47
+  },
+  {
+   "s": 24,
+   "diff_mean": 0.15,
+   "diff_p95": 0.561,
+   "audio_rms_dbfs": -18.23,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.58
+  },
+  {
+   "s": 25,
+   "diff_mean": 1.335,
+   "diff_p95": 4.461,
+   "audio_rms_dbfs": -19.41,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.61
+  },
+  {
+   "s": 26,
+   "diff_mean": 2.456,
+   "diff_p95": 6.491,
+   "audio_rms_dbfs": -17.32,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.78
+  },
+  {
+   "s": 27,
+   "diff_mean": 0.043,
+   "diff_p95": 0.075,
+   "audio_rms_dbfs": -19.08,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.52
+  },
+  {
+   "s": 28,
+   "diff_mean": 0.073,
+   "diff_p95": 0.266,
+   "audio_rms_dbfs": -23.06,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -9.16
+  },
+  {
+   "s": 29,
+   "diff_mean": 3.995,
+   "diff_p95": 16.236,
+   "audio_rms_dbfs": -19.69,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.18
+  },
+  {
+   "s": 30,
+   "diff_mean": 0.276,
+   "diff_p95": 0.355,
+   "audio_rms_dbfs": -20.08,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.24
+  },
+  {
+   "s": 31,
+   "diff_mean": 0.309,
+   "diff_p95": 0.708,
+   "audio_rms_dbfs": -20.11,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -7.68
+  },
+  {
+   "s": 32,
+   "diff_mean": 0.813,
+   "diff_p95": 2.611,
+   "audio_rms_dbfs": -20.66,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.92
+  },
+  {
+   "s": 33,
+   "diff_mean": 0.498,
+   "diff_p95": 1.782,
+   "audio_rms_dbfs": -18.63,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.99
+  },
+  {
+   "s": 34,
+   "diff_mean": 0.091,
+   "diff_p95": 0.122,
+   "audio_rms_dbfs": -17.92,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.21
+  },
+  {
+   "s": 35,
+   "diff_mean": 0.111,
+   "diff_p95": 0.381,
+   "audio_rms_dbfs": -17.05,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.84
+  },
+  {
+   "s": 36,
+   "diff_mean": 0.954,
+   "diff_p95": 1.8,
+   "audio_rms_dbfs": -18.81,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.6
+  },
+  {
+   "s": 37,
+   "diff_mean": 0.07,
+   "diff_p95": 0.304,
+   "audio_rms_dbfs": -20.32,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.11
+  },
+  {
+   "s": 38,
+   "diff_mean": 2.608,
+   "diff_p95": 7.512,
+   "audio_rms_dbfs": -15.94,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.65
+  },
+  {
+   "s": 39,
+   "diff_mean": 0.549,
+   "diff_p95": 0.777,
+   "audio_rms_dbfs": -19.06,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.05
+  },
+  {
+   "s": 40,
+   "diff_mean": 1.122,
+   "diff_p95": 5.703,
+   "audio_rms_dbfs": -19.92,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.72
+  },
+  {
+   "s": 41,
+   "diff_mean": 0.17,
+   "diff_p95": 0.386,
+   "audio_rms_dbfs": -17.5,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.28
+  },
+  {
+   "s": 42,
+   "diff_mean": 0.263,
+   "diff_p95": 0.374,
+   "audio_rms_dbfs": -17.94,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.55
+  },
+  {
+   "s": 43,
+   "diff_mean": 0.139,
+   "diff_p95": 0.35,
+   "audio_rms_dbfs": -20.72,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.6
+  },
+  {
+   "s": 44,
+   "diff_mean": 2.727,
+   "diff_p95": 5.779,
+   "audio_rms_dbfs": -17.57,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.08
+  },
+  {
+   "s": 45,
+   "diff_mean": 0.599,
+   "diff_p95": 2.907,
+   "audio_rms_dbfs": -19.79,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.76
+  },
+  {
+   "s": 46,
+   "diff_mean": 0.286,
+   "diff_p95": 0.855,
+   "audio_rms_dbfs": -17.32,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.55
+  },
+  {
+   "s": 47,
+   "diff_mean": 0.648,
+   "diff_p95": 1.154,
+   "audio_rms_dbfs": -15.86,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.37
+  },
+  {
+   "s": 48,
+   "diff_mean": 0.928,
+   "diff_p95": 1.602,
+   "audio_rms_dbfs": -18.2,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.16
+  },
+  {
+   "s": 49,
+   "diff_mean": 0.161,
+   "diff_p95": 0.386,
+   "audio_rms_dbfs": -23.74,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -10.08
+  },
+  {
+   "s": 50,
+   "diff_mean": 4.914,
+   "diff_p95": 19.259,
+   "audio_rms_dbfs": -18.4,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.99
+  },
+  {
+   "s": 51,
+   "diff_mean": 0.652,
+   "diff_p95": 0.82,
+   "audio_rms_dbfs": -18.63,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.84
+  },
+  {
+   "s": 52,
+   "diff_mean": 0.483,
+   "diff_p95": 0.774,
+   "audio_rms_dbfs": -17.76,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.81
+  },
+  {
+   "s": 53,
+   "diff_mean": 0.461,
+   "diff_p95": 0.652,
+   "audio_rms_dbfs": -19.8,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.05
+  },
+  {
+   "s": 54,
+   "diff_mean": 0.905,
+   "diff_p95": 1.506,
+   "audio_rms_dbfs": -17.81,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -7.76
+  },
+  {
+   "s": 55,
+   "diff_mean": 0.385,
+   "diff_p95": 1.328,
+   "audio_rms_dbfs": -19.22,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.84
+  },
+  {
+   "s": 56,
+   "diff_mean": 0.741,
+   "diff_p95": 5.723,
+   "audio_rms_dbfs": -22.35,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -7.15
+  },
+  {
+   "s": 57,
+   "diff_mean": 4.603,
+   "diff_p95": 22.556,
+   "audio_rms_dbfs": -17.61,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.37
+  },
+  {
+   "s": 58,
+   "diff_mean": 0.275,
+   "diff_p95": 0.573,
+   "audio_rms_dbfs": -19.29,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.76
+  },
+  {
+   "s": 59,
+   "diff_mean": 0.317,
+   "diff_p95": 0.838,
+   "audio_rms_dbfs": -20.61,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.04
+  },
+  {
+   "s": 60,
+   "diff_mean": 4.7,
+   "diff_p95": 12.718,
+   "audio_rms_dbfs": -18.57,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.33
+  },
+  {
+   "s": 61,
+   "diff_mean": 0.315,
+   "diff_p95": 1.953,
+   "audio_rms_dbfs": -14.97,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.45
+  },
+  {
+   "s": 62,
+   "diff_mean": 0.456,
+   "diff_p95": 0.674,
+   "audio_rms_dbfs": -18.42,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.48
+  },
+  {
+   "s": 63,
+   "diff_mean": 0.23,
+   "diff_p95": 0.583,
+   "audio_rms_dbfs": -20.7,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -8.21
+  },
+  {
+   "s": 64,
+   "diff_mean": 3.421,
+   "diff_p95": 14.437,
+   "audio_rms_dbfs": -18.82,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -3.99
+  },
+  {
+   "s": 65,
+   "diff_mean": 0.206,
+   "diff_p95": 0.32,
+   "audio_rms_dbfs": -15.69,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.69
+  },
+  {
+   "s": 66,
+   "diff_mean": 0.16,
+   "diff_p95": 0.292,
+   "audio_rms_dbfs": -17.61,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.42
+  },
+  {
+   "s": 67,
+   "diff_mean": 2.628,
+   "diff_p95": 9.787,
+   "audio_rms_dbfs": -18.15,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.42
+  },
+  {
+   "s": 68,
+   "diff_mean": 0.1,
+   "diff_p95": 0.181,
+   "audio_rms_dbfs": -17.7,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.5
+  },
+  {
+   "s": 69,
+   "diff_mean": 0.367,
+   "diff_p95": 0.565,
+   "audio_rms_dbfs": -17.89,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.29
+  },
+  {
+   "s": 70,
+   "diff_mean": 0.673,
+   "diff_p95": 0.907,
+   "audio_rms_dbfs": -19.33,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.87
+  },
+  {
+   "s": 71,
+   "diff_mean": 0.421,
+   "diff_p95": 0.673,
+   "audio_rms_dbfs": -18.6,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.9
+  },
+  {
+   "s": 72,
+   "diff_mean": 0.113,
+   "diff_p95": 0.234,
+   "audio_rms_dbfs": -18.74,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.35
+  },
+  {
+   "s": 73,
+   "diff_mean": 4.752,
+   "diff_p95": 20.639,
+   "audio_rms_dbfs": -18.95,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.47
+  },
+  {
+   "s": 74,
+   "diff_mean": 0.908,
+   "diff_p95": 1.625,
+   "audio_rms_dbfs": -20.26,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -8.76
+  },
+  {
+   "s": 75,
+   "diff_mean": 0.459,
+   "diff_p95": 1.021,
+   "audio_rms_dbfs": -16.78,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.45
+  },
+  {
+   "s": 76,
+   "diff_mean": 2.188,
+   "diff_p95": 2.997,
+   "audio_rms_dbfs": -16.44,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -3.83
+  },
+  {
+   "s": 77,
+   "diff_mean": 0.566,
+   "diff_p95": 1.367,
+   "audio_rms_dbfs": -22.54,
+   "audio_low_fraction": 0.1,
+   "audio_peak_dbfs": -7.04
+  },
+  {
+   "s": 78,
+   "diff_mean": 2.01,
+   "diff_p95": 8.292,
+   "audio_rms_dbfs": -15.2,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -2.9
+  },
+  {
+   "s": 79,
+   "diff_mean": 0.506,
+   "diff_p95": 0.662,
+   "audio_rms_dbfs": -18.51,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.45
+  },
+  {
+   "s": 80,
+   "diff_mean": 0.21,
+   "diff_p95": 0.418,
+   "audio_rms_dbfs": -17.72,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.12
+  },
+  {
+   "s": 81,
+   "diff_mean": 5.773,
+   "diff_p95": 27.537,
+   "audio_rms_dbfs": -16.63,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -2.62
+  },
+  {
+   "s": 82,
+   "diff_mean": 0.377,
+   "diff_p95": 0.547,
+   "audio_rms_dbfs": -17.13,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.65
+  },
+  {
+   "s": 83,
+   "diff_mean": 0.096,
+   "diff_p95": 0.216,
+   "audio_rms_dbfs": -16.63,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -3.1
+  },
+  {
+   "s": 84,
+   "diff_mean": 0.196,
+   "diff_p95": 0.581,
+   "audio_rms_dbfs": -17.24,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.02
+  },
+  {
+   "s": 85,
+   "diff_mean": 0.998,
+   "diff_p95": 1.395,
+   "audio_rms_dbfs": -15.67,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.52
+  },
+  {
+   "s": 86,
+   "diff_mean": 0.174,
+   "diff_p95": 0.541,
+   "audio_rms_dbfs": -17.24,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.04
+  },
+  {
+   "s": 87,
+   "diff_mean": 0.47,
+   "diff_p95": 0.89,
+   "audio_rms_dbfs": -16.64,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.36
+  },
+  {
+   "s": 88,
+   "diff_mean": 1.253,
+   "diff_p95": 1.656,
+   "audio_rms_dbfs": -16.84,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.36
+  },
+  {
+   "s": 89,
+   "diff_mean": 0.298,
+   "diff_p95": 0.764,
+   "audio_rms_dbfs": -20.22,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -6.4
+  },
+  {
+   "s": 90,
+   "diff_mean": 4.74,
+   "diff_p95": 17.819,
+   "audio_rms_dbfs": -18.03,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -4.22
+  },
+  {
+   "s": 91,
+   "diff_mean": 0.73,
+   "diff_p95": 1.087,
+   "audio_rms_dbfs": -18.3,
+   "audio_low_fraction": 0.0,
+   "audio_peak_dbfs": -5.34
+  },
+  {
+   "s": 92,
+   "diff_mean": 0.312,
+   "diff_p95": 0.508,
+   "audio_rms_dbfs": -32.58,
+   "audio_low_fraction": 0.7,
+   "audio_peak_dbfs": -18.07
+  },
+  {
+   "s": 93,
+   "diff_mean": 1.836,
+   "diff_p95": 7.139,
+   "audio_rms_dbfs": -6.13,
+   "audio_low_fraction": 0.4,
+   "audio_peak_dbfs": 2.96
+  },
+  {
+   "s": 94,
+   "diff_mean": 0.462,
+   "diff_p95": 1.768,
+   "audio_rms_dbfs": -18.87,
+   "audio_low_fraction": 0.5,
+   "audio_peak_dbfs": -0.86
+  },
+  {
+   "s": 95,
+   "diff_mean": 0.11,
+   "diff_p95": 0.295,
+   "audio_rms_dbfs": -160.0,
+   "audio_low_fraction": 1.0,
+   "audio_peak_dbfs": -160.0
+  },
+  {
+   "s": 96,
+   "diff_mean": 0.106,
+   "diff_p95": 0.294,
+   "audio_rms_dbfs": -160.0,
+   "audio_low_fraction": 1.0,
+   "audio_peak_dbfs": -160.0
+  },
+  {
+   "s": 97,
+   "diff_mean": 0.108,
+   "diff_p95": 0.29,
+   "audio_rms_dbfs": -160.0,
+   "audio_low_fraction": 1.0,
+   "audio_peak_dbfs": -160.0
+  }
+ ],
+ "notes": "Métricas a resolución reducida; candidatos de cambio brusco, no cortes confirmados. RMS mono, no LUFS ni evaluación perceptiva."
+}
